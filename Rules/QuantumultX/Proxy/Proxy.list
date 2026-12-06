@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
+# UPDATED: 2026-12-06
+# UPSTREAM: 2026-12-06
 # HOST: 98
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29108
+# HOST-SUFFIX: 29114
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29336
+# TOTAL: 29342
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 HOST,1password.drift.click,Proxy
@@ -5173,6 +5173,9 @@ HOST-SUFFIX,bybit-global.com,Proxy
 HOST-SUFFIX,bybit.biz,Proxy
 HOST-SUFFIX,bybit.cloud,Proxy
 HOST-SUFFIX,bybit.com,Proxy
+HOST-SUFFIX,bybit.eu,Proxy
+HOST-SUFFIX,bybit.kz,Proxy
+HOST-SUFFIX,bybit.org,Proxy
 HOST-SUFFIX,bybitglobal.com,Proxy
 HOST-SUFFIX,bycbe.com,Proxy
 HOST-SUFFIX,bycsi.com,Proxy
@@ -9580,7 +9583,9 @@ HOST-SUFFIX,fetlife.com,Proxy
 HOST-SUFFIX,fevernet.com,Proxy
 HOST-SUFFIX,ff.im,Proxy
 HOST-SUFFIX,ffacebook.com,Proxy
+HOST-SUFFIX,ffbbbdc6d3c353211fe2ba39c9f744cd.com,Proxy
 HOST-SUFFIX,ffddff.com,Proxy
+HOST-SUFFIX,ffe390afd658c19dcbf707e0597b846d.de,Proxy
 HOST-SUFFIX,fffdm.com,Proxy
 HOST-SUFFIX,fffff.at,Proxy
 HOST-SUFFIX,fffucked.com,Proxy
@@ -27577,6 +27582,7 @@ HOST-SUFFIX,wsjmediakit.com,Proxy
 HOST-SUFFIX,wsjplus.com,Proxy
 HOST-SUFFIX,wsjshop.com,Proxy
 HOST-SUFFIX,wsjwine.com,Proxy
+HOST-SUFFIX,wsot2022.com,Proxy
 HOST-SUFFIX,wtbn.org,Proxy
 HOST-SUFFIX,wtfpass.com,Proxy
 HOST-SUFFIX,wtfpeople.com,Proxy

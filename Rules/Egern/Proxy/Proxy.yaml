@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-05
-# UPSTREAM: 2026-12-05
+# UPDATED: 2026-12-06
+# UPSTREAM: 2026-12-06
 # DOMAIN: 98
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29108
+# DOMAIN-SUFFIX: 29114
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29336
+# TOTAL: 29342
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -5176,6 +5176,9 @@ domain_suffix_set:
   - bybit.biz
   - bybit.cloud
   - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
   - bybitglobal.com
   - bycbe.com
   - bycsi.com
@@ -9583,7 +9586,9 @@ domain_suffix_set:
   - fevernet.com
   - ff.im
   - ffacebook.com
+  - ffbbbdc6d3c353211fe2ba39c9f744cd.com
   - ffddff.com
+  - ffe390afd658c19dcbf707e0597b846d.de
   - fffdm.com
   - fffff.at
   - fffucked.com
@@ -27580,6 +27585,7 @@ domain_suffix_set:
   - wsjplus.com
   - wsjshop.com
   - wsjwine.com
+  - wsot2022.com
   - wtbn.org
   - wtfpass.com
   - wtfpeople.com

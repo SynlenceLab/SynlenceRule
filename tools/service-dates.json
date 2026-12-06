@@ -1315,9 +1315,9 @@
   "upstream": "2026-10-27"
  },
  "CN": {
-  "rules_hash": "237dbd72d1b9c60b",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "5b79f4107ac58ef1",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "CNKI": {
   "rules_hash": "bfb1c063d7ca5625",
@@ -1540,9 +1540,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "83960b56c5b61cfa",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "609a7be02daf1ad0",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "ChinaMaxNoIP": {
   "rules_hash": "4c0067d52111dc1d",
@@ -1550,9 +1550,9 @@
   "upstream": "2026-12-05"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "e863c2f4f4febc60",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "3eba1f144a1d9c36",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -3490,9 +3490,9 @@
   "upstream": "2026-10-27"
  },
  "HK": {
-  "rules_hash": "911ac527b270c4e3",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "281cf70b2368612f",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "HKBN": {
   "rules_hash": "6ff3e0a3e46bbc14",
@@ -4145,9 +4145,9 @@
   "upstream": "2026-10-27"
  },
  "JP": {
-  "rules_hash": "6124e7826d8a2b6a",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "65c00ff13601d1fd",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "Jable": {
   "rules_hash": "802aa0f71e880516",
@@ -4315,9 +4315,9 @@
   "upstream": "2026-11-21"
  },
  "KR": {
-  "rules_hash": "8b92b34f9af7caac",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "5d87b3afc8c33b4d",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "Kaggle": {
   "rules_hash": "a7b631e8607affa7",
@@ -6290,9 +6290,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "9bd466f22b2ee579",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "88e0a5abdf50ece2",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "ProxyGFWlist": {
   "rules_hash": "72b17b8def657a61",
@@ -6700,9 +6700,9 @@
   "upstream": "2026-10-27"
  },
  "SG": {
-  "rules_hash": "e3645f27cc578337",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "4be08a7e33ab5583",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "SMG": {
   "rules_hash": "f59ea812256e4416",
@@ -7470,9 +7470,9 @@
   "upstream": "2026-10-27"
  },
  "TW": {
-  "rules_hash": "585d9faadbf5ddd9",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "9910ffa8a223db94",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "Taboola": {
   "rules_hash": "47b8db4231979c07",
@@ -8035,9 +8035,9 @@
   "upstream": "2026-10-27"
  },
  "US": {
-  "rules_hash": "ee4f62dd7c09a4fb",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-08"
+  "rules_hash": "cc169e74bb6c077d",
+  "updated": "2026-12-06",
+  "upstream": "2026-12-06"
  },
  "USMedia": {
   "rules_hash": "08e2e9ef2809a751",
