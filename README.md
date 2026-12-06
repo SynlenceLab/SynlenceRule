@@ -187,8 +187,6 @@ rules:
 | `gfwlist/gfwlist` | GFW 服务精修叠加 | LGPL-2.1 |
 | 本仓库 `source/` 手工清单 | 人工维护的补充条目（AI、China、Proxy、BlackList、GFW） | GPL-3.0（与本仓库相同） |
 
-> 注：`SukkaW/ruleset.skk.moe` 已于 2026-12-03 下线（先生决定接受损失 10,214 条规则），不再作为数据来源；CDN、Download、Speedtest、Gamedownload 四个服务规则大幅减少。
-
 > 背景：本规则集的方法与基地源自 `blackmatrix7/ios_rule_script`。
 > blackmatrix7 长期维护该仓库，建成按服务分文件、按平台输出的规则集
 > 体系，确立 7 项去重与合并操作及文件格式约定，最终规模 8,844 个文件
