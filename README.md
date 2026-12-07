@@ -2,7 +2,9 @@
 
 # SynlenceRule
 
-Automated, deduplicated proxy rulesets with clean &amp; stable links. 静默构建的纯净规则集
+Automated, deduplicated proxy rulesets with clean &amp; stable links. 
+
+静默构建的纯净规则集
 
 > SynlenceRule 是一套为 Shadowrocket、Surge、Loon、QuantumultX、Clash、
 > Stash、Sing-box、Egern
