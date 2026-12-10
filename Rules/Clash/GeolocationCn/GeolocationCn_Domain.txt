@@ -5627,6 +5627,7 @@
 +.qingstor.com
 +.qingting.fm
 +.qingtingai.net
++.qingtingfm.com
 +.qingtingtrip.com
 +.qingzhouip.com
 +.qiniu.com
@@ -5716,8 +5717,6 @@
 +.qweather.com
 +.qweather.net
 +.qweatherapi.com
-+.qwen.ai
-+.qwenlm.ai
 +.qwps.cn
 +.qy.net
 +.qyer.com

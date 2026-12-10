@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "801992aaa91d7655",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "09624ab485fdf83f",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -330,9 +330,9 @@
   "upstream": "2026-10-27"
  },
  "AiCn": {
-  "rules_hash": "4e114710247d5dba",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-30"
+  "rules_hash": "d844ef0092fd8863",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "AiQiCha": {
   "rules_hash": "f1507b6b30e3a0f1",
@@ -2595,9 +2595,9 @@
   "upstream": "2026-10-22"
  },
  "EntertainmentCn": {
-  "rules_hash": "8e9bffa4f956e0ab",
-  "updated": "2026-12-02",
-  "upstream": "2026-12-01"
+  "rules_hash": "7a7a3cb7c8cc044a",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "EntertainmentRu": {
   "rules_hash": "6f3eb63233f65b9f",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "72282ca33671a487",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "e39c23773af177d7",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "GeolocationCn": {
-  "rules_hash": "e6028a772823ff60",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "f6b429254fb10c5b",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -5695,9 +5695,9 @@
   "upstream": "2026-10-27"
  },
  "Ntp": {
-  "rules_hash": "480496c0fad64350",
-  "updated": "2026-12-01",
-  "upstream": "2026-04-09"
+  "rules_hash": "ce3293242b1dda24",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "NtpCn": {
   "rules_hash": "21cfbef0f671233d",
@@ -6290,9 +6290,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "88e0a5abdf50ece2",
-  "updated": "2026-12-06",
-  "upstream": "2026-12-06"
+  "rules_hash": "6f82217ffbb43ae6",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "ProxyGFWlist": {
   "rules_hash": "72b17b8def657a61",
@@ -6390,9 +6390,9 @@
   "upstream": "2026-10-27"
  },
  "Qingtingfm": {
-  "rules_hash": "a7f324b314a2d4fd",
-  "updated": "2026-12-01",
-  "upstream": "2024-03-24"
+  "rules_hash": "d8b49c2f5d296432",
+  "updated": "2026-12-10",
+  "upstream": "2026-12-10"
  },
  "Qiniu": {
   "rules_hash": "885e27d35e52940d",
