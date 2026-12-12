@@ -3,18 +3,23 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-23
-# HOST: 16
-# HOST-SUFFIX: 34
-# TOTAL: 50
+# UPDATED: 2026-12-12
+# UPSTREAM: 2026-12-12
+# HOST: 22
+# HOST-SUFFIX: 35
+# TOTAL: 57
 # SOURCES: dlc
 
 HOST,ai.google.dev,Gemini
+HOST,aicode.clients.google.com,Gemini
+HOST,aicode.clients6.google.com,Gemini
+HOST,alkalicore-pa.clients.google.com,Gemini
 HOST,alkalicore-pa.clients6.google.com,Gemini
+HOST,alkalimakersuite-pa.clients.google.com,Gemini
 HOST,alkalimakersuite-pa.clients6.google.com,Gemini
 HOST,antigravity-pa.googleapis.com,Gemini
 HOST,antigravity.googleapis.com,Gemini
+HOST,antigravity.static.usercontent.goog,Gemini
 HOST,appsgenaiserver-pa.clients.google.com,Gemini
 HOST,appsgenaiserver-pa.clients6.google.com,Gemini
 HOST,appsgenaiserver-pa.googleapis.com,Gemini
@@ -25,6 +30,7 @@ HOST,geminiweb-pa.clients.google.com,Gemini
 HOST,geminiweb-pa.clients6.google.com,Gemini
 HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
 HOST-SUFFIX,ai.studio,Gemini
 HOST-SUFFIX,aicode.googleapis.com,Gemini
@@ -33,6 +39,7 @@ HOST-SUFFIX,aisandbox-pa.googleapis.com,Gemini
 HOST-SUFFIX,aistudio.google.com,Gemini
 HOST-SUFFIX,antigravity-unleash.goog,Gemini
 HOST-SUFFIX,antigravity.google,Gemini
+HOST-SUFFIX,antigravity.google.com,Gemini
 HOST-SUFFIX,bard.google.com,Gemini
 HOST-SUFFIX,deepmind.com,Gemini
 HOST-SUFFIX,deepmind.google,Gemini

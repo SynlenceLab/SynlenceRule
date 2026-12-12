@@ -2,22 +2,27 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
-# DOMAIN: 52
-# DOMAIN-SUFFIX: 207
-# TOTAL: 259
+# UPDATED: 2026-12-12
+# UPSTREAM: 2026-12-12
+# DOMAIN: 58
+# DOMAIN-SUFFIX: 208
+# TOTAL: 266
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
   - 'ai.google.dev'
+  - 'aicode.clients.google.com'
+  - 'aicode.clients6.google.com'
+  - 'alkalicore-pa.clients.google.com'
   - 'alkalicore-pa.clients6.google.com'
+  - 'alkalimakersuite-pa.clients.google.com'
   - 'alkalimakersuite-pa.clients6.google.com'
   - 'anthropic-com.ghost.io'
   - 'anthropic.auth0.com'
   - 'anthropic.com.cdn.cloudflare.net'
   - 'antigravity-pa.googleapis.com'
   - 'antigravity.googleapis.com'
+  - 'antigravity.static.usercontent.goog'
   - 'api.together.xyz'
   - 'appsgenaiserver-pa.clients.google.com'
   - 'appsgenaiserver-pa.clients6.google.com'
@@ -61,6 +66,7 @@ payload:
   - 'production.museai.com'
   - 'servd-anthropic-website.b-cdn.net'
   - 'sydney.bing.com'
+  - 'webchannel-alkalimakersuite-pa.clients.google.com'
   - 'webchannel-alkalimakersuite-pa.clients6.google.com'
   - '+.agentclientprotocol.com'
   - '+.ai.azure.com'
@@ -77,6 +83,7 @@ payload:
   - '+.anthropic.team'
   - '+.antigravity-unleash.goog'
   - '+.antigravity.google'
+  - '+.antigravity.google.com'
   - '+.antspace.dev'
   - '+.anythingllm.com'
   - '+.api.statsig.com'

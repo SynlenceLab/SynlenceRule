@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "09624ab485fdf83f",
-  "updated": "2026-12-10",
-  "upstream": "2026-12-10"
+  "rules_hash": "15267679ff2ab8f3",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "ba518affd66f32fe",
-  "updated": "2026-12-11",
-  "upstream": "2026-12-11"
+  "rules_hash": "f1250f0bfc05dd75",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "758a018fd186125d",
-  "updated": "2026-12-11",
-  "upstream": "2026-12-11"
+  "rules_hash": "edd0f098d99b1a0c",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "2091bc365f6fba51",
-  "updated": "2026-12-11",
-  "upstream": "2026-12-11"
+  "rules_hash": "c44d8c00cbb39c2f",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "5bb829c4c7bd5a11",
-  "updated": "2026-12-11",
-  "upstream": "2026-12-11"
+  "rules_hash": "7b31ca87b88bb5ef",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "0b2f485b772deb46",
-  "updated": "2026-12-11",
-  "upstream": "2026-12-11"
+  "rules_hash": "f827f8f4bdec7402",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -2115,9 +2115,9 @@
   "upstream": "2020-07-29"
  },
  "Dev": {
-  "rules_hash": "da1a31ebb74c7170",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-21"
+  "rules_hash": "126c95d1c4b31d97",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "DevCn": {
   "rules_hash": "4c78086b4dc835ce",
@@ -3070,9 +3070,9 @@
   "upstream": "2021-07-27"
  },
  "GFW": {
-  "rules_hash": "06e39781c5301236",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "a7ebd1de965cd5f0",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "Gaijin": {
   "rules_hash": "8ecebd2dd623582a",
@@ -3165,9 +3165,9 @@
   "upstream": "2020-09-02"
  },
  "Gemini": {
-  "rules_hash": "3f453dc9fd301e6f",
-  "updated": "2026-12-02",
-  "upstream": "2026-11-23"
+  "rules_hash": "92db9c526ebf0d44",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "GenotekRu": {
   "rules_hash": "fc038a7bdf03ac0f",
@@ -6290,14 +6290,14 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "6f82217ffbb43ae6",
-  "updated": "2026-12-10",
-  "upstream": "2026-12-10"
+  "rules_hash": "acafe27a1a1b2559",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ProxyGFWlist": {
-  "rules_hash": "72b17b8def657a61",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "338d783429d34eb7",
+  "updated": "2026-12-12",
+  "upstream": "2026-12-12"
  },
  "ProxyTunnels": {
   "rules_hash": "b4a6d933576b3c85",

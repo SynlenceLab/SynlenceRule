@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-12
+# UPSTREAM: 2026-12-12
 # DOMAIN: 100
-# DOMAIN-SUFFIX: 29114
-# TOTAL: 29214
+# DOMAIN-SUFFIX: 29115
+# TOTAL: 29215
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -5127,6 +5127,7 @@ payload:
   - '+.buycheapbeatsdreuk.com'
   - '+.buydrdrebeatbox.com'
   - '+.buyfast-paysmart.net'
+  - '+.buygpt.pro'
   - '+.buyingfacebooklikes.com'
   - '+.buyitnow.com'
   - '+.buyitnow.net'
