@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # DOMAIN: 100
-# DOMAIN-SUFFIX: 29115
-# TOTAL: 29215
+# DOMAIN-SUFFIX: 29116
+# TOTAL: 29216
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -21182,6 +21182,7 @@ payload:
   - '+.qwant.fr'
   - '+.qwant.it'
   - '+.qwen.ai'
+  - '+.qwen.com'
   - '+.qwenlm.ai'
   - '+.qx.net'
   - '+.qxbbs.org'

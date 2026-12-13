@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # HOST: 100
 # HOST-KEYWORD: 22
-# HOST-SUFFIX: 29115
+# HOST-SUFFIX: 29116
 # IP-CIDR: 96
 # IP6-CIDR: 4
 # USER-AGENT: 8
-# TOTAL: 29345
+# TOTAL: 29346
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 HOST,1password.drift.click,Proxy
@@ -21185,6 +21185,7 @@ HOST-SUFFIX,qwant.de,Proxy
 HOST-SUFFIX,qwant.fr,Proxy
 HOST-SUFFIX,qwant.it,Proxy
 HOST-SUFFIX,qwen.ai,Proxy
+HOST-SUFFIX,qwen.com,Proxy
 HOST-SUFFIX,qwenlm.ai,Proxy
 HOST-SUFFIX,qx.net,Proxy
 HOST-SUFFIX,qxbbs.org,Proxy

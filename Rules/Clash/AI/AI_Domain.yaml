@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryAi!cn、CategoryAiChat!cn（DLC 的 AI 分类）
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # DOMAIN: 58
-# DOMAIN-SUFFIX: 208
-# TOTAL: 266
+# DOMAIN-SUFFIX: 209
+# TOTAL: 267
 # SOURCES: acl4ssr, dlc, fmz200, fork, handmade
 
 payload:
@@ -253,6 +253,7 @@ payload:
   - '+.proactivebackend-pa.googleapis.com'
   - '+.qoder.com'
   - '+.qwen.ai'
+  - '+.qwen.com'
   - '+.qwenlm.ai'
   - '+.robinfrontend-pa.googleapis.com'
   - '+.searchgpt.com'

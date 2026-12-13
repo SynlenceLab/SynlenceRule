@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "15267679ff2ab8f3",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "60d81af5f8f8d0e1",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "f1250f0bfc05dd75",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "f90bac2e555b5cf7",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "edd0f098d99b1a0c",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "68080490ce19e972",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "c44d8c00cbb39c2f",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "35896c9f7d78f3c5",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "7b31ca87b88bb5ef",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "d526ee20ee761d05",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "f827f8f4bdec7402",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "39216f36ce74494d",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -3175,9 +3175,9 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "e39c23773af177d7",
-  "updated": "2026-12-10",
-  "upstream": "2026-12-10"
+  "rules_hash": "b4499e6be6898d44",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "GeolocationCn": {
   "rules_hash": "f6b429254fb10c5b",
@@ -6290,9 +6290,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "acafe27a1a1b2559",
-  "updated": "2026-12-12",
-  "upstream": "2026-12-12"
+  "rules_hash": "e1ac5d76e5635979",
+  "updated": "2026-12-13",
+  "upstream": "2026-12-13"
  },
  "ProxyGFWlist": {
   "rules_hash": "338d783429d34eb7",

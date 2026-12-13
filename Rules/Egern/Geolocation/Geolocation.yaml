@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24097
+# DOMAIN-SUFFIX: 24098
 # URL-REGEX: 158
-# TOTAL: 24394
+# TOTAL: 24395
 # SOURCES: dlc
 
 domain_set:
@@ -17896,6 +17896,7 @@ domain_suffix_set:
   - qwant.it
   - qwapi.com
   - qwen.ai
+  - qwen.com
   - qwenlm.ai
   - qysg.cc
   - qysg7.buzz

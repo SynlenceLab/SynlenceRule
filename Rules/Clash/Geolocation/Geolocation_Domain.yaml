@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-13
+# UPSTREAM: 2026-12-13
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24097
-# TOTAL: 24236
+# DOMAIN-SUFFIX: 24098
+# TOTAL: 24237
 # SOURCES: dlc
 
 payload:
@@ -17894,6 +17894,7 @@ payload:
   - '+.qwant.it'
   - '+.qwapi.com'
   - '+.qwen.ai'
+  - '+.qwen.com'
   - '+.qwenlm.ai'
   - '+.qysg.cc'
   - '+.qysg7.buzz'
