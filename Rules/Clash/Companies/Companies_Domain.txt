@@ -2462,6 +2462,7 @@
 +.doubleclick-cn.net
 +.doubleclick.cn
 +.doubleclick.com
++.doubleclick.ne.jp
 +.doubleclick.net
 +.douwriteright.com
 +.downloadsforipod.com
@@ -3108,6 +3109,7 @@
 +.g-ib.us
 +.g-technology.com
 +.g-tun.com
++.g.ai
 +.g.cn
 +.g.co
 +.g.dev
@@ -7308,6 +7310,7 @@
 +.yourvserver.net
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.ae
 +.youtube.al

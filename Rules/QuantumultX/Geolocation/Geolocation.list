@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # HOST: 139
-# HOST-SUFFIX: 24098
+# HOST-SUFFIX: 24104
 # URL-REGEX: 158
-# TOTAL: 24395
+# TOTAL: 24401
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -1383,6 +1383,7 @@ HOST-SUFFIX,alexafund.com.cn,Geolocation
 HOST-SUFFIX,alexanderstreet.com,Geolocation
 HOST-SUFFIX,alfa.me,Geolocation
 HOST-SUFFIX,alfabank.ru,Geolocation
+HOST-SUFFIX,alfabank.sale,Geolocation
 HOST-SUFFIX,alfabank.st,Geolocation
 HOST-SUFFIX,alfadirect.ru,Geolocation
 HOST-SUFFIX,alfera.com.hk,Geolocation
@@ -6784,6 +6785,7 @@ HOST-SUFFIX,dotmac.de,Geolocation
 HOST-SUFFIX,doubleclick-cn.net,Geolocation
 HOST-SUFFIX,doubleclick.cn,Geolocation
 HOST-SUFFIX,doubleclick.com,Geolocation
+HOST-SUFFIX,doubleclick.ne.jp,Geolocation
 HOST-SUFFIX,doubleclick.net,Geolocation
 HOST-SUFFIX,doufurufabu.xyz,Geolocation
 HOST-SUFFIX,doujin-eromanga.com,Geolocation
@@ -9065,6 +9067,7 @@ HOST-SUFFIX,g-technology.com,Geolocation
 HOST-SUFFIX,g-tun.com,Geolocation
 HOST-SUFFIX,g-tvapp.com,Geolocation
 HOST-SUFFIX,g-xxxhub.com,Geolocation
+HOST-SUFFIX,g.ai,Geolocation
 HOST-SUFFIX,g.cn,Geolocation
 HOST-SUFFIX,g.co,Geolocation
 HOST-SUFFIX,g.dev,Geolocation
@@ -20220,6 +20223,7 @@ HOST-SUFFIX,t-msedge.net,Geolocation
 HOST-SUFFIX,t-ofp.ru,Geolocation
 HOST-SUFFIX,t-pulse.ru,Geolocation
 HOST-SUFFIX,t-splines.com,Geolocation
+HOST-SUFFIX,t-static-wv.ru,Geolocation
 HOST-SUFFIX,t-static.ru,Geolocation
 HOST-SUFFIX,t-stekovka.ru,Geolocation
 HOST-SUFFIX,t-tech.dev,Geolocation
@@ -20303,6 +20307,7 @@ HOST-SUFFIX,taylorandfrancis.com,Geolocation
 HOST-SUFFIX,taylorfrancis.com,Geolocation
 HOST-SUFFIX,tb-esim.ru,Geolocation
 HOST-SUFFIX,tb.pro,Geolocation
+HOST-SUFFIX,tb.ru,Geolocation
 HOST-SUFFIX,tbank-online.com,Geolocation
 HOST-SUFFIX,tbank.ru,Geolocation
 HOST-SUFFIX,tbib.org,Geolocation
@@ -23868,6 +23873,7 @@ HOST-SUFFIX,youtrack.cloud,Geolocation
 HOST-SUFFIX,youtrannytube.com,Geolocation
 HOST-SUFFIX,youtu.be,Geolocation
 HOST-SUFFIX,youtube,Geolocation
+HOST-SUFFIX,youtube-3rd-party.com,Geolocation
 HOST-SUFFIX,youtube-nocookie.com,Geolocation
 HOST-SUFFIX,youtube.ae,Geolocation
 HOST-SUFFIX,youtube.al,Geolocation

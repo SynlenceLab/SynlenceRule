@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-06-14
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # HOST: 53
-# HOST-SUFFIX: 7503
+# HOST-SUFFIX: 7506
 # URL-REGEX: 6
-# TOTAL: 7562
+# TOTAL: 7565
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -2527,6 +2527,7 @@ HOST-SUFFIX,dotmac.de,Companies
 HOST-SUFFIX,doubleclick-cn.net,Companies
 HOST-SUFFIX,doubleclick.cn,Companies
 HOST-SUFFIX,doubleclick.com,Companies
+HOST-SUFFIX,doubleclick.ne.jp,Companies
 HOST-SUFFIX,doubleclick.net,Companies
 HOST-SUFFIX,douwriteright.com,Companies
 HOST-SUFFIX,downloadsforipod.com,Companies
@@ -3173,6 +3174,7 @@ HOST-SUFFIX,g-ib.sg,Companies
 HOST-SUFFIX,g-ib.us,Companies
 HOST-SUFFIX,g-technology.com,Companies
 HOST-SUFFIX,g-tun.com,Companies
+HOST-SUFFIX,g.ai,Companies
 HOST-SUFFIX,g.cn,Companies
 HOST-SUFFIX,g.co,Companies
 HOST-SUFFIX,g.dev,Companies
@@ -7373,6 +7375,7 @@ HOST-SUFFIX,yourmonsterbeats.com,Companies
 HOST-SUFFIX,yourvserver.net,Companies
 HOST-SUFFIX,youtu.be,Companies
 HOST-SUFFIX,youtube,Companies
+HOST-SUFFIX,youtube-3rd-party.com,Companies
 HOST-SUFFIX,youtube-nocookie.com,Companies
 HOST-SUFFIX,youtube.ae,Companies
 HOST-SUFFIX,youtube.al,Companies

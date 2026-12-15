@@ -1232,6 +1232,7 @@
 +.alexanderstreet.com
 +.alfa.me
 +.alfabank.ru
++.alfabank.sale
 +.alfabank.st
 +.alfadirect.ru
 +.alfera.com.hk
@@ -6633,6 +6634,7 @@
 +.doubleclick-cn.net
 +.doubleclick.cn
 +.doubleclick.com
++.doubleclick.ne.jp
 +.doubleclick.net
 +.doufurufabu.xyz
 +.doujin-eromanga.com
@@ -8914,6 +8916,7 @@
 +.g-tun.com
 +.g-tvapp.com
 +.g-xxxhub.com
++.g.ai
 +.g.cn
 +.g.co
 +.g.dev
@@ -20069,6 +20072,7 @@
 +.t-ofp.ru
 +.t-pulse.ru
 +.t-splines.com
++.t-static-wv.ru
 +.t-static.ru
 +.t-stekovka.ru
 +.t-tech.dev
@@ -20152,6 +20156,7 @@
 +.taylorfrancis.com
 +.tb-esim.ru
 +.tb.pro
++.tb.ru
 +.tbank-online.com
 +.tbank.ru
 +.tbib.org
@@ -23717,6 +23722,7 @@
 +.youtrannytube.com
 +.youtu.be
 +.youtube
++.youtube-3rd-party.com
 +.youtube-nocookie.com
 +.youtube.ae
 +.youtube.al

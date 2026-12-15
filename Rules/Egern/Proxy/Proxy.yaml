@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-13
-# UPSTREAM: 2026-12-13
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
 # DOMAIN: 100
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29116
+# DOMAIN-SUFFIX: 29119
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29346
+# TOTAL: 29349
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -1538,6 +1538,7 @@ domain_suffix_set:
   - alexlur.org
   - alfa.me
   - alfabank.ru
+  - alfabank.sale
   - alfabank.st
   - alfadirect.ru
   - alfera.com.hk
@@ -24041,6 +24042,7 @@ domain_suffix_set:
   - t-ofp.ru
   - t-pulse.ru
   - t-splines.com
+  - t-static-wv.ru
   - t-static.ru
   - t-stekovka.ru
   - t-tech.dev
@@ -24184,6 +24186,7 @@ domain_suffix_set:
   - taylorfrancis.com
   - tb-esim.ru
   - tb.pro
+  - tb.ru
   - tbank-online.com
   - tbank.ru
   - tbcollege.org
