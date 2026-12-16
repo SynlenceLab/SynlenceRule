@@ -2,15 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 2
-# HOST-SUFFIX: 899
-# TOTAL: 901
+# HOST-SUFFIX: 903
+# TOTAL: 905
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Russia
+HOST-SUFFIX,1440.space,Russia
 HOST-SUFFIX,1917live.red,Russia
 HOST-SUFFIX,24h.tv,Russia
 HOST-SUFFIX,2gis.ae,Russia
@@ -297,6 +298,7 @@ HOST-SUFFIX,icqtoday.com,Russia
 HOST-SUFFIX,icqtutor.com,Russia
 HOST-SUFFIX,icqvideo.com,Russia
 HOST-SUFFIX,ideco.dev,Russia
+HOST-SUFFIX,imob.is,Russia
 HOST-SUFFIX,it-territory.com,Russia
 HOST-SUFFIX,ivi.tv,Russia
 HOST-SUFFIX,ivicdn.tv,Russia
@@ -677,6 +679,7 @@ HOST-SUFFIX,tildacdn.com,Russia
 HOST-SUFFIX,tildacdn.net,Russia
 HOST-SUFFIX,timeweb.cloud,Russia
 HOST-SUFFIX,timeweb.com,Russia
+HOST-SUFFIX,timeweb.org,Russia
 HOST-SUFFIX,timeweb.tech,Russia
 HOST-SUFFIX,timewebcloud.kz,Russia
 HOST-SUFFIX,tinkoff-group.com,Russia
@@ -692,6 +695,7 @@ HOST-SUFFIX,tomyo.app,Russia
 HOST-SUFFIX,trbcdn.net,Russia
 HOST-SUFFIX,turbopages.org,Russia
 HOST-SUFFIX,tvoyodbo.online,Russia
+HOST-SUFFIX,twc1.net,Russia
 HOST-SUFFIX,ubs.com,Russia
 HOST-SUFFIX,ucoz.ae,Russia
 HOST-SUFFIX,ucoz.club,Russia

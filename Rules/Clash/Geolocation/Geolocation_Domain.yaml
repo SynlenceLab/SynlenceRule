@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24104
-# TOTAL: 24243
+# DOMAIN-SUFFIX: 24110
+# TOTAL: 24249
 # SOURCES: dlc
 
 payload:
@@ -20721,6 +20721,7 @@ payload:
   - '+.timestalks.com'
   - '+.timeweb.cloud'
   - '+.timeweb.com'
+  - '+.timeweb.org'
   - '+.timeweb.tech'
   - '+.timewebcloud.kz'
   - '+.timi1.me'
@@ -21109,8 +21110,11 @@ payload:
   - '+.tvnaviweb.jp'
   - '+.tvoyodbo.online'
   - '+.tvpromise.com'
+  - '+.tw1.ru'
+  - '+.tw1.su'
   - '+.tw985.com'
   - '+.twavking.com'
+  - '+.twc1.net'
   - '+.twca.com.tw'
   - '+.twcomix.com'
   - '+.twcstorage.ru'
@@ -21289,6 +21293,7 @@ payload:
   - '+.uncensoredsexparties.com'
   - '+.underhentai.net'
   - '+.underlords.com'
+  - '+.undetectable.ai'
   - '+.unext-info.jp'
   - '+.unext.co.jp'
   - '+.unext.jp'
@@ -22514,6 +22519,7 @@ payload:
   - '+.webpkgcache.com'
   - '+.webrtc.org'
   - '+.website-files.com'
+  - '+.webtm.ru'
   - '+.webtoons.com'
   - '+.webtoonscorp.com'
   - '+.webtype.com'

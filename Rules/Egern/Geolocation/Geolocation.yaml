@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24104
-# URL-REGEX: 158
-# TOTAL: 24401
+# DOMAIN-SUFFIX: 24110
+# URL-REGEX: 157
+# TOTAL: 24406
 # SOURCES: dlc
 
 domain_set:
@@ -20723,6 +20723,7 @@ domain_suffix_set:
   - timestalks.com
   - timeweb.cloud
   - timeweb.com
+  - timeweb.org
   - timeweb.tech
   - timewebcloud.kz
   - timi1.me
@@ -21111,8 +21112,11 @@ domain_suffix_set:
   - tvnaviweb.jp
   - tvoyodbo.online
   - tvpromise.com
+  - tw1.ru
+  - tw1.su
   - tw985.com
   - twavking.com
+  - twc1.net
   - twca.com.tw
   - twcomix.com
   - twcstorage.ru
@@ -21291,6 +21295,7 @@ domain_suffix_set:
   - uncensoredsexparties.com
   - underhentai.net
   - underlords.com
+  - undetectable.ai
   - unext-info.jp
   - unext.co.jp
   - unext.jp
@@ -22516,6 +22521,7 @@ domain_suffix_set:
   - webpkgcache.com
   - webrtc.org
   - website-files.com
+  - webtm.ru
   - webtoons.com
   - webtoonscorp.com
   - webtype.com
@@ -24256,7 +24262,6 @@ domain_suffix_set:
   - zzgays.com
   - zzycdz.com
 url_regex_set:
-  - "^https?://(.+\\.)*zh\\.okaapps\\.com(?::\\d+)?(?:/|$)"
   - "^https?://[0-9]+vod-adaptive\\.akamaized\\.net(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)13mei[5-7]\\.buzz(?::\\d+)?(?:/|$)"
   - "^https?://[^/:]*(^|\\.)18j[efg]\\.life(?::\\d+)?(?:/|$)"

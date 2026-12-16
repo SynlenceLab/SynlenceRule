@@ -2,16 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 899
-# TOTAL: 901
+# DOMAIN-SUFFIX: 903
+# TOTAL: 905
 # SOURCES: dlc
 
 payload:
   - 'kp-config-smart-tv.akamaized.net'
   - 'kp-configs-smart-tv.s3.eu-central-1.amazonaws.com'
+  - '+.1440.space'
   - '+.1917live.red'
   - '+.24h.tv'
   - '+.2gis.ae'
@@ -298,6 +299,7 @@ payload:
   - '+.icqtutor.com'
   - '+.icqvideo.com'
   - '+.ideco.dev'
+  - '+.imob.is'
   - '+.it-territory.com'
   - '+.ivi.tv'
   - '+.ivicdn.tv'
@@ -678,6 +680,7 @@ payload:
   - '+.tildacdn.net'
   - '+.timeweb.cloud'
   - '+.timeweb.com'
+  - '+.timeweb.org'
   - '+.timeweb.tech'
   - '+.timewebcloud.kz'
   - '+.tinkoff-group.com'
@@ -693,6 +696,7 @@ payload:
   - '+.trbcdn.net'
   - '+.turbopages.org'
   - '+.tvoyodbo.online'
+  - '+.twc1.net'
   - '+.ubs.com'
   - '+.ucoz.ae'
   - '+.ucoz.club'

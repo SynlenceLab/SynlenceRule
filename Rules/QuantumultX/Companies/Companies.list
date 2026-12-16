@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # HOST: 53
-# HOST-SUFFIX: 7506
+# HOST-SUFFIX: 7511
 # URL-REGEX: 6
-# TOTAL: 7565
+# TOTAL: 7570
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -6508,6 +6508,7 @@ HOST-SUFFIX,timefxapp.com,Companies
 HOST-SUFFIX,timelinestoryteller.com,Companies
 HOST-SUFFIX,timeweb.cloud,Companies
 HOST-SUFFIX,timeweb.com,Companies
+HOST-SUFFIX,timeweb.org,Companies
 HOST-SUFFIX,timeweb.tech,Companies
 HOST-SUFFIX,timewebcloud.kz,Companies
 HOST-SUFFIX,tinkerboxapp.com,Companies
@@ -6567,6 +6568,9 @@ HOST-SUFFIX,tusco.ru,Companies
 HOST-SUFFIX,tvappstore.net,Companies
 HOST-SUFFIX,tvoyodbo.online,Companies
 HOST-SUFFIX,tvpromise.com,Companies
+HOST-SUFFIX,tw1.ru,Companies
+HOST-SUFFIX,tw1.su,Companies
+HOST-SUFFIX,twc1.net,Companies
 HOST-SUFFIX,twcstorage.ru,Companies
 HOST-SUFFIX,tweakadmin.com,Companies
 HOST-SUFFIX,tweakfilms.com,Companies
@@ -6908,6 +6912,7 @@ HOST-SUFFIX,webobjects.net,Companies
 HOST-SUFFIX,webpass.net,Companies
 HOST-SUFFIX,webpkgcache.com,Companies
 HOST-SUFFIX,webrtc.org,Companies
+HOST-SUFFIX,webtm.ru,Companies
 HOST-SUFFIX,webtoons.com,Companies
 HOST-SUFFIX,webtoonscorp.com,Companies
 HOST-SUFFIX,webvisor.com,Companies

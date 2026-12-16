@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7506
-# TOTAL: 7559
+# DOMAIN-SUFFIX: 7511
+# TOTAL: 7564
 # SOURCES: dlc
 
 payload:
@@ -6508,6 +6508,7 @@ payload:
   - '+.timelinestoryteller.com'
   - '+.timeweb.cloud'
   - '+.timeweb.com'
+  - '+.timeweb.org'
   - '+.timeweb.tech'
   - '+.timewebcloud.kz'
   - '+.tinkerboxapp.com'
@@ -6567,6 +6568,9 @@ payload:
   - '+.tvappstore.net'
   - '+.tvoyodbo.online'
   - '+.tvpromise.com'
+  - '+.tw1.ru'
+  - '+.tw1.su'
+  - '+.twc1.net'
   - '+.twcstorage.ru'
   - '+.tweakadmin.com'
   - '+.tweakfilms.com'
@@ -6908,6 +6912,7 @@ payload:
   - '+.webpass.net'
   - '+.webpkgcache.com'
   - '+.webrtc.org'
+  - '+.webtm.ru'
   - '+.webtoons.com'
   - '+.webtoonscorp.com'
   - '+.webvisor.com'

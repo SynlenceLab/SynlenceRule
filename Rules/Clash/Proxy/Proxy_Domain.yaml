@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
 # DOMAIN: 100
-# DOMAIN-SUFFIX: 29119
-# TOTAL: 29219
+# DOMAIN-SUFFIX: 29126
+# TOTAL: 29226
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -24805,6 +24805,7 @@ payload:
   - '+.timestalks.com'
   - '+.timeweb.cloud'
   - '+.timeweb.com'
+  - '+.timeweb.org'
   - '+.timeweb.tech'
   - '+.timewebcloud.kz'
   - '+.timi1.me'
@@ -25347,6 +25348,8 @@ payload:
   - '+.tw-blog.com'
   - '+.tw-npo.org'
   - '+.tw01.org'
+  - '+.tw1.ru'
+  - '+.tw1.su'
   - '+.tw985.com'
   - '+.twaitter.com'
   - '+.twapperkeeper.com'
@@ -25357,6 +25360,7 @@ payload:
   - '+.twbbs.org'
   - '+.twbbs.tw'
   - '+.twblogger.com'
+  - '+.twc1.net'
   - '+.twca.com.tw'
   - '+.twcomix.com'
   - '+.twcstorage.ru'
@@ -25667,6 +25671,7 @@ payload:
   - '+.underhentai.net'
   - '+.underlords.com'
   - '+.underwoodammo.com'
+  - '+.undetectable.ai'
   - '+.unext-info.jp'
   - '+.unext.co.jp'
   - '+.unext.jp'
@@ -27128,6 +27133,7 @@ payload:
   - '+.website.new'
   - '+.websitepulse.com'
   - '+.websnapr.com'
+  - '+.webtm.ru'
   - '+.webtoons.com'
   - '+.webtoonscorp.com'
   - '+.webtype.com'
@@ -28752,6 +28758,7 @@ payload:
   - '+.youtrannytube.com'
   - '+.youtu.be'
   - '+.youtube'
+  - '+.youtube-3rd-party.com'
   - '+.youtube-nocookie.com'
   - '+.youtube.ae'
   - '+.youtube.al'
