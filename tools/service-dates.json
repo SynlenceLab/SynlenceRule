@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "c0de9d8ce9d4262f",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "febf9d95576d0b7b",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -330,9 +330,9 @@
   "upstream": "2026-10-27"
  },
  "AiCn": {
-  "rules_hash": "d844ef0092fd8863",
-  "updated": "2026-12-10",
-  "upstream": "2026-12-10"
+  "rules_hash": "f8fbef445b69fdb7",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "AiQiCha": {
   "rules_hash": "f1507b6b30e3a0f1",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "ee54165046f07c75",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "0dca2da0419b15ee",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "d75a74f278a394ab",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "2762e73d2e9fb454",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "78a01903494552a2",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "bd3cb5de85678af8",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "3fb3cc12fbc4e1c0",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "b0dba52d6b1900c3",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "23e007dd902b87d1",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "1a7e119a29c0b220",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -2120,9 +2120,9 @@
   "upstream": "2026-12-12"
  },
  "DevCn": {
-  "rules_hash": "4c78086b4dc835ce",
-  "updated": "2026-12-01",
-  "upstream": "2026-07-31"
+  "rules_hash": "1ea84e4bc87c5464",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Developer": {
   "rules_hash": "64378e69789d6133",
@@ -3175,14 +3175,14 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "a8e4f3fa4fa3c813",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "5ac3c0fb48148453",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "GeolocationCn": {
-  "rules_hash": "c4cbcb12c36a7347",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "24384d8d03dd5541",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Gettyimages": {
   "rules_hash": "00c658f8c44a8e2d",
@@ -3245,9 +3245,9 @@
   "upstream": "2026-10-27"
  },
  "Gitee": {
-  "rules_hash": "54e4c8599c922450",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-30"
+  "rules_hash": "b58f7f8bd5c2750f",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Github1s": {
   "rules_hash": "9d74949b0da1c381",
@@ -4070,9 +4070,9 @@
   "upstream": "2025-11-15"
  },
  "IpGeoDetect": {
-  "rules_hash": "36ff3a57fdab85e2",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "c51e53837947203f",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Ipfs": {
   "rules_hash": "c3903d895d6485a6",
@@ -5820,9 +5820,9 @@
   "upstream": "2026-10-23"
  },
  "OpenAI": {
-  "rules_hash": "b51e54ceaf029f43",
-  "updated": "2026-12-05",
-  "upstream": "2026-12-05"
+  "rules_hash": "5ccd1f9142b438a3",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Opencollective": {
   "rules_hash": "10059e4dc5783e5c",
@@ -5900,9 +5900,9 @@
   "upstream": "2026-10-27"
  },
  "Oschina": {
-  "rules_hash": "c2e99a27a98b4224",
-  "updated": "2026-12-01",
-  "upstream": "2020-07-29"
+  "rules_hash": "fe98908721ecb0ff",
+  "updated": "2026-12-17",
+  "upstream": "2026-12-17"
  },
  "Oskelly": {
   "rules_hash": "7b3f61f0799d16b0",
