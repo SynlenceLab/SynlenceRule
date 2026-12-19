@@ -9742,6 +9742,8 @@
 +.gopivotal.com
 +.gopivotal.net
 +.goporngate.com
++.goq.co.jp
++.goqsystem.com
 +.goragay.com
 +.gordonmoore.com
 +.gorin.jp
@@ -18907,6 +18909,7 @@
 +.sh-xuxingda.com
 +.sh83.xyz
 +.shadbase.com
++.shadcn.com
 +.shadowcomplex.com
 +.shadowlaunch.com
 +.shadowslaves.com

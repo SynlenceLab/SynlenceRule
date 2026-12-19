@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 597
-# TOTAL: 672
+# DOMAIN-SUFFIX: 598
+# TOTAL: 673
 # SOURCES: dlc
 
 payload:
@@ -549,6 +549,7 @@ payload:
   - DOMAIN-SUFFIX,serverfault.com
   - DOMAIN-SUFFIX,servicetalk.io
   - DOMAIN-SUFFIX,sf.net
+  - DOMAIN-SUFFIX,shadcn.com
   - DOMAIN-SUFFIX,shellcheck.net
   - DOMAIN-SUFFIX,shields.io
   - DOMAIN-SUFFIX,snap-telemetry.io

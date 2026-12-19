@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-17
-# UPSTREAM: 2026-12-17
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # HOST: 139
-# HOST-SUFFIX: 24112
+# HOST-SUFFIX: 24115
 # URL-REGEX: 157
-# TOTAL: 24408
+# TOTAL: 24411
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -9893,6 +9893,8 @@ HOST-SUFFIX,gopayments.com,Geolocation
 HOST-SUFFIX,gopivotal.com,Geolocation
 HOST-SUFFIX,gopivotal.net,Geolocation
 HOST-SUFFIX,goporngate.com,Geolocation
+HOST-SUFFIX,goq.co.jp,Geolocation
+HOST-SUFFIX,goqsystem.com,Geolocation
 HOST-SUFFIX,goragay.com,Geolocation
 HOST-SUFFIX,gordonmoore.com,Geolocation
 HOST-SUFFIX,gorin.jp,Geolocation
@@ -19058,6 +19060,7 @@ HOST-SUFFIX,sgspt.buzz,Geolocation
 HOST-SUFFIX,sh-xuxingda.com,Geolocation
 HOST-SUFFIX,sh83.xyz,Geolocation
 HOST-SUFFIX,shadbase.com,Geolocation
+HOST-SUFFIX,shadcn.com,Geolocation
 HOST-SUFFIX,shadowcomplex.com,Geolocation
 HOST-SUFFIX,shadowlaunch.com,Geolocation
 HOST-SUFFIX,shadowslaves.com,Geolocation

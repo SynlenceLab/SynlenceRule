@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 597
+# DOMAIN-SUFFIX: 598
 # URL-REGEX: 1
-# TOTAL: 673
+# TOTAL: 674
 # SOURCES: dlc
 
 domain_set:
@@ -551,6 +551,7 @@ domain_suffix_set:
   - serverfault.com
   - servicetalk.io
   - sf.net
+  - shadcn.com
   - shellcheck.net
   - shields.io
   - snap-telemetry.io

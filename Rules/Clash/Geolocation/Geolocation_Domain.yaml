@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-17
-# UPSTREAM: 2026-12-17
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24112
-# TOTAL: 24251
+# DOMAIN-SUFFIX: 24115
+# TOTAL: 24254
 # SOURCES: dlc
 
 payload:
@@ -9893,6 +9893,8 @@ payload:
   - '+.gopivotal.com'
   - '+.gopivotal.net'
   - '+.goporngate.com'
+  - '+.goq.co.jp'
+  - '+.goqsystem.com'
   - '+.goragay.com'
   - '+.gordonmoore.com'
   - '+.gorin.jp'
@@ -19058,6 +19060,7 @@ payload:
   - '+.sh-xuxingda.com'
   - '+.sh83.xyz'
   - '+.shadbase.com'
+  - '+.shadcn.com'
   - '+.shadowcomplex.com'
   - '+.shadowlaunch.com'
   - '+.shadowslaves.com'

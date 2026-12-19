@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-12
-# UPSTREAM: 2026-12-12
+# UPDATED: 2026-12-19
+# UPSTREAM: 2026-12-19
 # HOST: 75
-# HOST-SUFFIX: 597
+# HOST-SUFFIX: 598
 # URL-REGEX: 1
-# TOTAL: 673
+# TOTAL: 674
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -549,6 +549,7 @@ HOST-SUFFIX,sentry.io,Dev
 HOST-SUFFIX,serverfault.com,Dev
 HOST-SUFFIX,servicetalk.io,Dev
 HOST-SUFFIX,sf.net,Dev
+HOST-SUFFIX,shadcn.com,Dev
 HOST-SUFFIX,shellcheck.net,Dev
 HOST-SUFFIX,shields.io,Dev
 HOST-SUFFIX,snap-telemetry.io,Dev
