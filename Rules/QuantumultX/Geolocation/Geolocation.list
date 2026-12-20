@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
 # HOST: 139
-# HOST-SUFFIX: 24115
+# HOST-SUFFIX: 24136
 # URL-REGEX: 157
-# TOTAL: 24411
+# TOTAL: 24432
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -3132,7 +3132,9 @@ HOST-SUFFIX,bdsmstreak.com,Geolocation
 HOST-SUFFIX,bdsmtubexxx.com,Geolocation
 HOST-SUFFIX,bdsmtv.cc,Geolocation
 HOST-SUFFIX,beascoremodel.com,Geolocation
+HOST-SUFFIX,beastgames.com,Geolocation
 HOST-SUFFIX,beastiegals.com,Geolocation
+HOST-SUFFIX,beastphilanthropy.org,Geolocation
 HOST-SUFFIX,beastysexlinks.com,Geolocation
 HOST-SUFFIX,beastythumbs.com,Geolocation
 HOST-SUFFIX,beatbd.com,Geolocation
@@ -4345,6 +4347,7 @@ HOST-SUFFIX,bokepseks.org,Geolocation
 HOST-SUFFIX,bokepvidz.com,Geolocation
 HOST-SUFFIX,boldgrid.com,Geolocation
 HOST-SUFFIX,bollywoodlife.com,Geolocation
+HOST-SUFFIX,bolt.new,Geolocation
 HOST-SUFFIX,boltdns.net,Geolocation
 HOST-SUFFIX,bondagecomixxx.net,Geolocation
 HOST-SUFFIX,bondagesex-xxx.com,Geolocation
@@ -8301,6 +8304,7 @@ HOST-SUFFIX,feacbook.com,Geolocation
 HOST-SUFFIX,feacbooke.com,Geolocation
 HOST-SUFFIX,feacebook.com,Geolocation
 HOST-SUFFIX,feanonlinear.com,Geolocation
+HOST-SUFFIX,feastables.com,Geolocation
 HOST-SUFFIX,featurecam.com,Geolocation
 HOST-SUFFIX,fecbbok.com,Geolocation
 HOST-SUFFIX,fecbooc.com,Geolocation
@@ -12812,6 +12816,7 @@ HOST-SUFFIX,kktix.com,Geolocation
 HOST-SUFFIX,kktv.com.tw,Geolocation
 HOST-SUFFIX,kktv.me,Geolocation
 HOST-SUFFIX,klik.me,Geolocation
+HOST-SUFFIX,kling.ai,Geolocation
 HOST-SUFFIX,kmdhyy.com,Geolocation
 HOST-SUFFIX,kmeleonbrowser.org,Geolocation
 HOST-SUFFIX,kmff17.com,Geolocation
@@ -13279,6 +13284,9 @@ HOST-SUFFIX,lostbetsgames.com,Geolocation
 HOST-SUFFIX,lotcrap.com,Geolocation
 HOST-SUFFIX,louisvuitton.cn,Geolocation
 HOST-SUFFIX,louisvuitton.com,Geolocation
+HOST-SUFFIX,lovable.app,Geolocation
+HOST-SUFFIX,lovable.dev,Geolocation
+HOST-SUFFIX,lovableproject.com,Geolocation
 HOST-SUFFIX,lovart.ai,Geolocation
 HOST-SUFFIX,love-sextoys.co.uk,Geolocation
 HOST-SUFFIX,love4porn.com,Geolocation
@@ -13339,6 +13347,7 @@ HOST-SUFFIX,lucasentertainment.com,Geolocation
 HOST-SUFFIX,lucasfilm.com,Geolocation
 HOST-SUFFIX,luckysrv.de,Geolocation
 HOST-SUFFIX,lululu.one,Geolocation
+HOST-SUFFIX,lunchly.com,Geolocation
 HOST-SUFFIX,lunchwithpype.com,Geolocation
 HOST-SUFFIX,luoli.info,Geolocation
 HOST-SUFFIX,luotihg-tv.buzz,Geolocation
@@ -14797,6 +14806,9 @@ HOST-SUFFIX,mr-tireman.jp,Geolocation
 HOST-SUFFIX,mradx.net,Geolocation
 HOST-SUFFIX,mray.club,Geolocation
 HOST-SUFFIX,mrbdsm.com,Geolocation
+HOST-SUFFIX,mrbeast.store,Geolocation
+HOST-SUFFIX,mrbeastburger.com,Geolocation
+HOST-SUFFIX,mrbeastjobs.com,Geolocation
 HOST-SUFFIX,mrchewsasianbeaver.com,Geolocation
 HOST-SUFFIX,mrcong.com,Geolocation
 HOST-SUFFIX,mrdeepfakes.com,Geolocation
@@ -20066,6 +20078,8 @@ HOST-SUFFIX,sun.com,Geolocation
 HOST-SUFFIX,sunbingo.co.uk,Geolocation
 HOST-SUFFIX,sundanceignite2016.com,Geolocation
 HOST-SUFFIX,sundayready.com,Geolocation
+HOST-SUFFIX,suno.ai,Geolocation
+HOST-SUFFIX,suno.com,Geolocation
 HOST-SUFFIX,sunporno.com,Geolocation
 HOST-SUFFIX,supadou.blogism.jp,Geolocation
 HOST-SUFFIX,supanimegames.com,Geolocation
@@ -20552,6 +20566,7 @@ HOST-SUFFIX,themeforest.net,Geolocation
 HOST-SUFFIX,themercury.com.au,Geolocation
 HOST-SUFFIX,themessengeradelaide.com.au,Geolocation
 HOST-SUFFIX,themilfmovies.com,Geolocation
+HOST-SUFFIX,themostdangerousgames.com,Geolocation
 HOST-SUFFIX,themoviedb.org,Geolocation
 HOST-SUFFIX,thenationalpulse.com,Geolocation
 HOST-SUFFIX,thenewgirlspooping.com,Geolocation
@@ -21085,6 +21100,7 @@ HOST-SUFFIX,tunsafe.com,Geolocation
 HOST-SUFFIX,turbo.com,Geolocation
 HOST-SUFFIX,turbogvideos.com,Geolocation
 HOST-SUFFIX,turbopages.org,Geolocation
+HOST-SUFFIX,turborepo.dev,Geolocation
 HOST-SUFFIX,turborepo.org,Geolocation
 HOST-SUFFIX,turbotax.com,Geolocation
 HOST-SUFFIX,turkeyblocks.org,Geolocation
@@ -21420,6 +21436,9 @@ HOST-SUFFIX,uxzw.club,Geolocation
 HOST-SUFFIX,v-av.com,Geolocation
 HOST-SUFFIX,v.gd,Geolocation
 HOST-SUFFIX,v.ps,Geolocation
+HOST-SUFFIX,v0.app,Geolocation
+HOST-SUFFIX,v0.com,Geolocation
+HOST-SUFFIX,v0.dev,Geolocation
 HOST-SUFFIX,v2ex.co,Geolocation
 HOST-SUFFIX,v2ex.com,Geolocation
 HOST-SUFFIX,v2fly.org,Geolocation
@@ -21581,7 +21600,9 @@ HOST-SUFFIX,veporn.com,Geolocation
 HOST-SUFFIX,vepornhd.club,Geolocation
 HOST-SUFFIX,veporno.net,Geolocation
 HOST-SUFFIX,vercel-dns.com,Geolocation
+HOST-SUFFIX,vercel-insights.com,Geolocation
 HOST-SUFFIX,vercel-status.com,Geolocation
+HOST-SUFFIX,vercel-storage.com,Geolocation
 HOST-SUFFIX,vercel.app,Geolocation
 HOST-SUFFIX,vercel.blog,Geolocation
 HOST-SUFFIX,vercel.com,Geolocation

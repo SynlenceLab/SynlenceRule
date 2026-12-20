@@ -20,6 +20,7 @@
 +.arena.ai
 +.artificialanalysis.ai
 +.bard.google.com
++.bolt.new
 +.cerebras.ai
 +.challenges.cloudflare.com
 +.chat.com
@@ -125,6 +126,7 @@
 +.jules.google.com
 +.kimi.ai
 +.kiro.dev
++.kling.ai
 +.labs.google
 +.labs.google.com
 +.labstailwind.pa.googleapis.com
@@ -133,6 +135,9 @@
 +.llama.com
 +.llamameta.net
 +.lmstudio.ai
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.magnific.com
@@ -193,6 +198,8 @@
 +.sora.com
 +.spicywriter.com
 +.stitch.withgoogle.com
++.suno.ai
++.suno.com
 +.syntx.ai
 +.tabbit.ai
 +.talkai.info
@@ -203,6 +210,8 @@
 +.turn.livekit.cloud
 +.typesafe.ai
 +.undetectable.ai
++.v0.app
++.v0.dev
 +.vibes.ai
 +.windsurf.build
 +.windsurf.com
