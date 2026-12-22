@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-22
+# UPSTREAM: 2026-12-22
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24157
-# TOTAL: 24296
+# DOMAIN-SUFFIX: 24158
+# TOTAL: 24297
 # SOURCES: dlc
 
 payload:
@@ -22137,6 +22137,7 @@ payload:
   - DOMAIN-SUFFIX,vodafoneziggo.nl
   - DOMAIN-SUFFIX,vokevr.com
   - DOMAIN-SUFFIX,vol.moe
+  - DOMAIN-SUFFIX,volna.top
   - DOMAIN-SUFFIX,volvo
   - DOMAIN-SUFFIX,volvo-truck.nl
   - DOMAIN-SUFFIX,volvo.ca

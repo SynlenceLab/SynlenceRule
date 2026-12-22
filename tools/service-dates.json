@@ -2590,9 +2590,9 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "c2cfb691161240a2",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "c19c4a69464cfc99",
+  "updated": "2026-12-22",
+  "upstream": "2026-12-22"
  },
  "EntertainmentCn": {
   "rules_hash": "7a7a3cb7c8cc044a",
@@ -2600,9 +2600,9 @@
   "upstream": "2026-12-10"
  },
  "EntertainmentRu": {
-  "rules_hash": "6f3eb63233f65b9f",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-28"
+  "rules_hash": "87018deb17196198",
+  "updated": "2026-12-22",
+  "upstream": "2026-12-22"
  },
  "Entrust": {
   "rules_hash": "505378e303c49182",
@@ -3175,9 +3175,9 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "cb02d36d323d4a95",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "3aa79690933435a3",
+  "updated": "2026-12-22",
+  "upstream": "2026-12-22"
  },
  "GeolocationCn": {
   "rules_hash": "48f8cff4296b2631",
@@ -6300,9 +6300,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "6151cca46a47781e",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "dfc4f89239a72118",
+  "updated": "2026-12-22",
+  "upstream": "2026-12-22"
  },
  "ProxyGFWlist": {
   "rules_hash": "0c7dce6cfe0cd114",
@@ -6680,9 +6680,9 @@
   "upstream": "2021-01-15"
  },
  "Russia": {
-  "rules_hash": "cd9bb277543952e5",
-  "updated": "2026-12-16",
-  "upstream": "2026-12-16"
+  "rules_hash": "17d7ee410361321f",
+  "updated": "2026-12-22",
+  "upstream": "2026-12-22"
  },
  "Rust": {
   "rules_hash": "0a8ea93f1ef1e752",

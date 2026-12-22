@@ -1603,6 +1603,7 @@
 +.viu.tv
 +.vod360.net
 +.vol.moe
++.volna.top
 +.vrchat.cloud
 +.vrchat.com
 +.vrchat.net
