@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "1fa85e9d4a063d58",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "c1e9fa1c5bc7054b",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "68589edf1690b9a7",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "809b60a8fcb63e63",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "3a031fb4912d2040",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "2e9026387dc6cf75",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "53e6cf486d2ccf9b",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "b6d1bb73147e698b",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "237708f692a6e6e4",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "ef5065f6ea469d1e",
+  "updated": "2026-12-23",
+  "upstream": "2026-12-23"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
