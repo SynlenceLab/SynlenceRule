@@ -365,6 +365,7 @@ SERVICE_DESCRIPTIONS = {
     "CBS": "合并自 ParamountPlus（内容相同，仅保留 CBS）",
     "CableTV": "合并自 HKOpenTV（内容相同，仅保留 CableTV）",
     "4399": "4399小游戏；合并自 ChunYou（内容相同，仅保留 4399）",
+    "friDay": "friDay影音；合并自 Fareastone（内容相同，仅保留 friDay）",
     "Voip": "合并自 CategoryVoip、Talkatone（内容相同，仅保留 Voip）",
     # Colliding Category pairs merged into one file (different content,
     # union of both sources).
@@ -977,6 +978,12 @@ SERVICE_ALIASES = {
     "hkopentv": "CableTV",
     "paramountplus": "CBS",
     "chunyou": "4399",
+    # Fareastone (2026-12-24): upstream DLC added category-fareastone
+    # whose rule set is identical to friDay (fetnet.net + friday.tw);
+    # merge into the existing friDay service, one file per rule set.
+    "fareastone": "friDay",
+    "category-fareastone": "friDay",
+    "categoryfareastone": "friDay",
 }
 
 # Two-letter country suffixes used to detect sub-services
