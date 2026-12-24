@@ -430,9 +430,9 @@
   "upstream": "2026-11-28"
  },
  "AmazonPrimeVideo": {
-  "rules_hash": "9f504af495d73b6f",
-  "updated": "2026-10-27",
-  "upstream": "2026-10-27"
+  "rules_hash": "c908ea929b86f40f",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "AmazonTrust": {
   "rules_hash": "835d81e8f51b445e",
@@ -845,9 +845,9 @@
   "upstream": "2026-12-16"
  },
  "Baidu": {
-  "rules_hash": "16238552c2334fe0",
-  "updated": "2026-12-02",
-  "upstream": "2026-10-27"
+  "rules_hash": "27436c7a335cb1a5",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "Baishancloud": {
   "rules_hash": "324afac3f302d687",
@@ -3770,9 +3770,9 @@
   "upstream": "2024-08-07"
  },
  "HuYa": {
-  "rules_hash": "41d95e696e734c0a",
-  "updated": "2026-12-01",
-  "upstream": "2026-10-27"
+  "rules_hash": "18f3a96e08d9fadc",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "HuaShuTV": {
   "rules_hash": "f2713e1db398a4f7",
@@ -6335,9 +6335,9 @@
   "upstream": "2026-01-17"
  },
  "PublicTracker": {
-  "rules_hash": "1bf12dc717af3805",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-29"
+  "rules_hash": "86f1af8c44b5e7f8",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "Publicdirectcdn": {
   "rules_hash": "f220399dc469bbd8",
@@ -6385,9 +6385,9 @@
   "upstream": "2026-04-28"
  },
  "Qihoo360": {
-  "rules_hash": "84841528020bc97d",
-  "updated": "2026-12-04",
-  "upstream": "2026-12-04"
+  "rules_hash": "064656c6468c8837",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "Qimao": {
   "rules_hash": "21910ef67ff1ab84",
@@ -7505,9 +7505,9 @@
   "upstream": "2026-06-16"
  },
  "TaiheMusic": {
-  "rules_hash": "9e2de9d3334c0bd9",
-  "updated": "2026-10-27",
-  "upstream": "2026-10-27"
+  "rules_hash": "7ce499f6fdaaed54",
+  "updated": "2026-12-24",
+  "upstream": "2026-12-24"
  },
  "Tailscale": {
   "rules_hash": "b3426b72805a6a2e",

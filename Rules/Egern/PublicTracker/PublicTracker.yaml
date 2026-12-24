@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: PublicTracker 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-29
-# DOMAIN: 190
+# UPDATED: 2026-12-24
+# UPSTREAM: 2026-12-24
+# DOMAIN: 197
 # DOMAIN-SUFFIX: 72
-# TOTAL: 262
+# TOTAL: 269
 # SOURCES: dlc
 
 domain_set:
@@ -32,6 +32,10 @@ domain_set:
   - chihaya.toss.li
   - data-bg.net
   - dht.bt251.com
+  - dht.ftorrent.com
+  - dht.libtorrent.org
+  - dht.transmissionbt.com
+  - dht.wifi.pps.univ-paris-diderot.fr
   - evan.im
   - exodus.desync.com
   - glotorrents.pw
@@ -70,6 +74,9 @@ domain_set:
   - retracker.telecom.by
   - retracker.x2k.ru
   - retracker01-msk-virt.corbina.net
+  - router.bittorrent.com
+  - router.bt.ouinet.work
+  - router.utorrent.com
   - seedpeer.net
   - share.hkg-fansub.info
   - su-data.com

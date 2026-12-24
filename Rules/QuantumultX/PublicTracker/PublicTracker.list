@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: PublicTracker 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-29
-# HOST: 190
+# UPDATED: 2026-12-24
+# UPSTREAM: 2026-12-24
+# HOST: 197
 # HOST-SUFFIX: 72
-# TOTAL: 262
+# TOTAL: 269
 # SOURCES: dlc
 
 HOST,0d.kebhana.mx,PublicTracker
@@ -31,6 +31,10 @@ HOST,bttracker.debian.org,PublicTracker
 HOST,chihaya.toss.li,PublicTracker
 HOST,data-bg.net,PublicTracker
 HOST,dht.bt251.com,PublicTracker
+HOST,dht.ftorrent.com,PublicTracker
+HOST,dht.libtorrent.org,PublicTracker
+HOST,dht.transmissionbt.com,PublicTracker
+HOST,dht.wifi.pps.univ-paris-diderot.fr,PublicTracker
 HOST,evan.im,PublicTracker
 HOST,exodus.desync.com,PublicTracker
 HOST,glotorrents.pw,PublicTracker
@@ -69,6 +73,9 @@ HOST,retracker.spark-rostov.ru,PublicTracker
 HOST,retracker.telecom.by,PublicTracker
 HOST,retracker.x2k.ru,PublicTracker
 HOST,retracker01-msk-virt.corbina.net,PublicTracker
+HOST,router.bittorrent.com,PublicTracker
+HOST,router.bt.ouinet.work,PublicTracker
+HOST,router.utorrent.com,PublicTracker
 HOST,seedpeer.net,PublicTracker
 HOST,share.hkg-fansub.info,PublicTracker
 HOST,su-data.com,PublicTracker
