@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 2
-# DOMAIN-SUFFIX: 904
-# TOTAL: 906
+# DOMAIN-SUFFIX: 905
+# TOTAL: 907
 # SOURCES: dlc
 
 payload:
@@ -136,6 +136,7 @@ payload:
   - '+.de-rt.org'
   - '+.de-rtnews.com'
   - '+.de-rtnews.net'
+  - '+.delta-dubbing.online'
   - '+.dert.online'
   - '+.dert.site'
   - '+.dert.tech'

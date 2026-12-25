@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 103
-# DOMAIN-SUFFIX: 29229
-# TOTAL: 29332
+# DOMAIN-SUFFIX: 29234
+# TOTAL: 29337
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -3995,6 +3995,7 @@ payload:
   - '+.binance.vision'
   - '+.binanceapi.com'
   - '+.binancecnt.com'
+  - '+.binancefuture.com'
   - '+.binanceru.net'
   - '+.binancezh.be'
   - '+.binancezh.biz'
@@ -7207,6 +7208,7 @@ payload:
   - '+.delltechnologies.com'
   - '+.delltechnologiescapital.com'
   - '+.delltechnologiesworld.com'
+  - '+.delta-dubbing.online'
   - '+.deltacredit.ru'
   - '+.deluxe.com.hk'
   - '+.delvenetworks.com'
@@ -21545,6 +21547,7 @@ payload:
   - '+.redditspace.com'
   - '+.redditstatic.com'
   - '+.redditstatus.com'
+  - '+.reddituploads.com'
   - '+.redfaptube.com'
   - '+.redgifs.com'
   - '+.redhat.com'
@@ -26147,6 +26150,7 @@ payload:
   - '+.veporn.com'
   - '+.vepornhd.club'
   - '+.veporno.net'
+  - '+.vercel-analytics.com'
   - '+.vercel-dns.com'
   - '+.vercel-insights.com'
   - '+.vercel-status.com'
@@ -26156,6 +26160,7 @@ payload:
   - '+.vercel.com'
   - '+.vercel.dev'
   - '+.vercel.events'
+  - '+.vercel.link'
   - '+.vercel.live'
   - '+.vercel.pub'
   - '+.vercel.sh'

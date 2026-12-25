@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 630
-# TOTAL: 705
+# DOMAIN-SUFFIX: 632
+# TOTAL: 707
 # SOURCES: dlc
 
 payload:
@@ -637,6 +637,7 @@ payload:
   - DOMAIN-SUFFIX,vagrantcloud.com
   - DOMAIN-SUFFIX,vagrantup.com
   - DOMAIN-SUFFIX,vaultproject.io
+  - DOMAIN-SUFFIX,vercel-analytics.com
   - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,vercel-insights.com
   - DOMAIN-SUFFIX,vercel-status.com
@@ -646,6 +647,7 @@ payload:
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,vercel.dev
   - DOMAIN-SUFFIX,vercel.events
+  - DOMAIN-SUFFIX,vercel.link
   - DOMAIN-SUFFIX,vercel.live
   - DOMAIN-SUFFIX,vercel.pub
   - DOMAIN-SUFFIX,vercel.sh

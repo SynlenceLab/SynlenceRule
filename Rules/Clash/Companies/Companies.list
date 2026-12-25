@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7519
-# TOTAL: 7572
+# DOMAIN-SUFFIX: 7520
+# TOTAL: 7573
 # SOURCES: dlc
 
 DOMAIN,adobeereg.com
@@ -288,6 +288,7 @@ DOMAIN-SUFFIX,aesworkshops.com
 DOMAIN-SUFFIX,affinity.api.serifservices.com
 DOMAIN-SUFFIX,affinity.studio
 DOMAIN-SUFFIX,aggresmart.com
+DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,air-watch.com
 DOMAIN-SUFFIX,airgonetworks.com

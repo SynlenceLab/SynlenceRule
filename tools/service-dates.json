@@ -180,9 +180,9 @@
   "upstream": "2026-10-27"
  },
  "AI": {
-  "rules_hash": "7654560565e1c2af",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "31a7cb152e58df3a",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ALJazeera": {
   "rules_hash": "d60741d94edce55e",
@@ -415,9 +415,9 @@
   "upstream": "2026-10-27"
  },
  "Alphabet": {
-  "rules_hash": "9a40f27b2bd0b0cc",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "b3d3897900840527",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "Amazon": {
   "rules_hash": "a2be69098920e64e",
@@ -1515,9 +1515,9 @@
   "upstream": "2026-07-30"
  },
  "China": {
-  "rules_hash": "c1e9fa1c5bc7054b",
-  "updated": "2026-12-23",
-  "upstream": "2026-12-23"
+  "rules_hash": "eebe30011c82eb18",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ChinaASN": {
   "rules_hash": "b65d1468bf5d88af",
@@ -1540,19 +1540,19 @@
   "upstream": "2026-10-27"
  },
  "ChinaMax": {
-  "rules_hash": "809b60a8fcb63e63",
-  "updated": "2026-12-23",
-  "upstream": "2026-12-23"
+  "rules_hash": "4f4857745f5920d7",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ChinaMaxNoIP": {
-  "rules_hash": "2e9026387dc6cf75",
-  "updated": "2026-12-23",
-  "upstream": "2026-12-23"
+  "rules_hash": "8d045df541994693",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ChinaMaxNoMedia": {
-  "rules_hash": "b6d1bb73147e698b",
-  "updated": "2026-12-23",
-  "upstream": "2026-12-23"
+  "rules_hash": "03cd39989572d652",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ChinaMedia": {
   "rules_hash": "cadf2c3f54722f69",
@@ -1570,9 +1570,9 @@
   "upstream": "2026-10-27"
  },
  "ChinaNoMedia": {
-  "rules_hash": "ef5065f6ea469d1e",
-  "updated": "2026-12-23",
-  "upstream": "2026-12-23"
+  "rules_hash": "7383576b6e40ee68",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ChinaTelecom": {
   "rules_hash": "86515603ea447da2",
@@ -1845,9 +1845,9 @@
   "upstream": "2026-10-27"
  },
  "Companies": {
-  "rules_hash": "0abe89da04861f76",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "4eefd6ae02f98766",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "Comssone": {
   "rules_hash": "30c3ea0695c1fc4c",
@@ -1935,9 +1935,9 @@
   "upstream": "2020-08-06"
  },
  "Crypto": {
-  "rules_hash": "61080de82557ab79",
-  "updated": "2026-12-21",
-  "upstream": "2026-12-21"
+  "rules_hash": "b9764ed6762aa5ff",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "Csis": {
   "rules_hash": "87036d1d6bb4c6e2",
@@ -2115,9 +2115,9 @@
   "upstream": "2020-07-29"
  },
  "Dev": {
-  "rules_hash": "fb724d0323e0163c",
-  "updated": "2026-12-20",
-  "upstream": "2026-12-20"
+  "rules_hash": "d55907c145491f79",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "DevCn": {
   "rules_hash": "1ea84e4bc87c5464",
@@ -2590,9 +2590,9 @@
   "upstream": "2026-02-05"
  },
  "Entertainment": {
-  "rules_hash": "c19c4a69464cfc99",
-  "updated": "2026-12-22",
-  "upstream": "2026-12-22"
+  "rules_hash": "08aa95a8955e471a",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "EntertainmentCn": {
   "rules_hash": "7a7a3cb7c8cc044a",
@@ -2600,9 +2600,9 @@
   "upstream": "2026-12-10"
  },
  "EntertainmentRu": {
-  "rules_hash": "87018deb17196198",
-  "updated": "2026-12-22",
-  "upstream": "2026-12-22"
+  "rules_hash": "97a1f7e7f4558bdf",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "Entrust": {
   "rules_hash": "505378e303c49182",
@@ -2985,9 +2985,9 @@
   "upstream": "2026-07-20"
  },
  "Forums": {
-  "rules_hash": "e2f0606d50b59b0e",
-  "updated": "2026-12-01",
-  "upstream": "2026-11-10"
+  "rules_hash": "40fcabe8d46a51f3",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ForumsIr": {
   "rules_hash": "f7514e1ee8ed39a0",
@@ -3165,9 +3165,9 @@
   "upstream": "2020-09-02"
  },
  "Gemini": {
-  "rules_hash": "bb0ba9c55a122bfa",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "ada31f80e02a6051",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "GenotekRu": {
   "rules_hash": "fc038a7bdf03ac0f",
@@ -3175,9 +3175,9 @@
   "upstream": "2026-07-14"
  },
  "Geolocation": {
-  "rules_hash": "3aa79690933435a3",
-  "updated": "2026-12-22",
-  "upstream": "2026-12-22"
+  "rules_hash": "e36067601a851f7d",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "GeolocationCn": {
   "rules_hash": "48f8cff4296b2631",
@@ -3325,9 +3325,9 @@
   "upstream": "2022-04-13"
  },
  "Google": {
-  "rules_hash": "615af670b12dcac1",
-  "updated": "2026-12-15",
-  "upstream": "2026-12-15"
+  "rules_hash": "d5f72b0679c1a67c",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "GoogleDrive": {
   "rules_hash": "9301a0ec1e561fc8",
@@ -6300,9 +6300,9 @@
   "upstream": "2026-10-27"
  },
  "Proxy": {
-  "rules_hash": "dfc4f89239a72118",
-  "updated": "2026-12-22",
-  "upstream": "2026-12-22"
+  "rules_hash": "30d628110de4031a",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "ProxyGFWlist": {
   "rules_hash": "0c7dce6cfe0cd114",
@@ -6680,9 +6680,9 @@
   "upstream": "2021-01-15"
  },
  "Russia": {
-  "rules_hash": "17d7ee410361321f",
-  "updated": "2026-12-22",
-  "upstream": "2026-12-22"
+  "rules_hash": "297b43188967f717",
+  "updated": "2026-12-25",
+  "upstream": "2026-12-25"
  },
  "Rust": {
   "rules_hash": "0a8ea93f1ef1e752",

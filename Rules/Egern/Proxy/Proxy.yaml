@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29229
+# DOMAIN-SUFFIX: 29234
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29462
+# TOTAL: 29467
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -4001,6 +4001,7 @@ domain_suffix_set:
   - binance.vision
   - binanceapi.com
   - binancecnt.com
+  - binancefuture.com
   - binanceru.net
   - binancezh.be
   - binancezh.biz
@@ -7213,6 +7214,7 @@ domain_suffix_set:
   - delltechnologies.com
   - delltechnologiescapital.com
   - delltechnologiesworld.com
+  - delta-dubbing.online
   - deltacredit.ru
   - deluxe.com.hk
   - delvenetworks.com
@@ -21551,6 +21553,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - redfaptube.com
   - redgifs.com
   - redhat.com
@@ -26153,6 +26156,7 @@ domain_suffix_set:
   - veporn.com
   - vepornhd.club
   - veporno.net
+  - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
@@ -26162,6 +26166,7 @@ domain_suffix_set:
   - vercel.com
   - vercel.dev
   - vercel.events
+  - vercel.link
   - vercel.live
   - vercel.pub
   - vercel.sh

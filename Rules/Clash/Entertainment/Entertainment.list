@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 224
-# DOMAIN-SUFFIX: 1895
-# TOTAL: 2119
+# DOMAIN-SUFFIX: 1896
+# TOTAL: 2120
 # SOURCES: dlc
 
 DOMAIN,a.ppy.sh
@@ -515,6 +515,7 @@ DOMAIN-SUFFIX,daznplayer.com
 DOMAIN-SUFFIX,daznservices.com
 DOMAIN-SUFFIX,deadspacegame.com
 DOMAIN-SUFFIX,deezer.com
+DOMAIN-SUFFIX,delta-dubbing.online
 DOMAIN-SUFFIX,demonware.net
 DOMAIN-SUFFIX,denfaminicogamer.jp
 DOMAIN-SUFFIX,dengekionline.com

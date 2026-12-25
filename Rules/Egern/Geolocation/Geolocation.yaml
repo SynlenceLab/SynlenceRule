@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24158
+# DOMAIN-SUFFIX: 24164
 # URL-REGEX: 157
-# TOTAL: 24454
+# TOTAL: 24460
 # SOURCES: dlc
 
 domain_set:
@@ -1139,6 +1139,7 @@ domain_suffix_set:
   - ahxxx.club
   - ai-bank.ru
   - ai-sdk.dev
+  - ai.dev
   - ai.studio
   - ai7995.site
   - ai91porn.cc
@@ -3662,6 +3663,7 @@ domain_suffix_set:
   - binance.vision
   - binanceapi.com
   - binancecnt.com
+  - binancefuture.com
   - binanceru.net
   - binancezh.be
   - binancezh.biz
@@ -6288,6 +6290,7 @@ domain_suffix_set:
   - delltechnologies.com.cn
   - delltechnologiescapital.com
   - delltechnologiesworld.com
+  - delta-dubbing.online
   - deltacredit.ru
   - deluxe.com.hk
   - delvenetworks.com
@@ -18153,6 +18156,7 @@ domain_suffix_set:
   - redditspace.com
   - redditstatic.com
   - redditstatus.com
+  - reddituploads.com
   - redfaptube.com
   - redgifs.com
   - redhat.com
@@ -21621,6 +21625,7 @@ domain_suffix_set:
   - veporn.com
   - vepornhd.club
   - veporno.net
+  - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
@@ -21630,6 +21635,7 @@ domain_suffix_set:
   - vercel.com
   - vercel.dev
   - vercel.events
+  - vercel.link
   - vercel.live
   - vercel.pub
   - vercel.sh

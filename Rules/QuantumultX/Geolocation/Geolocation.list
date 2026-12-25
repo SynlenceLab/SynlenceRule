@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # HOST: 139
-# HOST-SUFFIX: 24158
+# HOST-SUFFIX: 24164
 # URL-REGEX: 157
-# TOTAL: 24454
+# TOTAL: 24460
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -1137,6 +1137,7 @@ HOST-SUFFIX,ahvideosexe.com,Geolocation
 HOST-SUFFIX,ahxxx.club,Geolocation
 HOST-SUFFIX,ai-bank.ru,Geolocation
 HOST-SUFFIX,ai-sdk.dev,Geolocation
+HOST-SUFFIX,ai.dev,Geolocation
 HOST-SUFFIX,ai.studio,Geolocation
 HOST-SUFFIX,ai7995.site,Geolocation
 HOST-SUFFIX,ai91porn.cc,Geolocation
@@ -3660,6 +3661,7 @@ HOST-SUFFIX,binance.us,Geolocation
 HOST-SUFFIX,binance.vision,Geolocation
 HOST-SUFFIX,binanceapi.com,Geolocation
 HOST-SUFFIX,binancecnt.com,Geolocation
+HOST-SUFFIX,binancefuture.com,Geolocation
 HOST-SUFFIX,binanceru.net,Geolocation
 HOST-SUFFIX,binancezh.be,Geolocation
 HOST-SUFFIX,binancezh.biz,Geolocation
@@ -6286,6 +6288,7 @@ HOST-SUFFIX,delltechnologies.com,Geolocation
 HOST-SUFFIX,delltechnologies.com.cn,Geolocation
 HOST-SUFFIX,delltechnologiescapital.com,Geolocation
 HOST-SUFFIX,delltechnologiesworld.com,Geolocation
+HOST-SUFFIX,delta-dubbing.online,Geolocation
 HOST-SUFFIX,deltacredit.ru,Geolocation
 HOST-SUFFIX,deluxe.com.hk,Geolocation
 HOST-SUFFIX,delvenetworks.com,Geolocation
@@ -18151,6 +18154,7 @@ HOST-SUFFIX,redditmedia.com,Geolocation
 HOST-SUFFIX,redditspace.com,Geolocation
 HOST-SUFFIX,redditstatic.com,Geolocation
 HOST-SUFFIX,redditstatus.com,Geolocation
+HOST-SUFFIX,reddituploads.com,Geolocation
 HOST-SUFFIX,redfaptube.com,Geolocation
 HOST-SUFFIX,redgifs.com,Geolocation
 HOST-SUFFIX,redhat.com,Geolocation
@@ -21619,6 +21623,7 @@ HOST-SUFFIX,venmo.org,Geolocation
 HOST-SUFFIX,veporn.com,Geolocation
 HOST-SUFFIX,vepornhd.club,Geolocation
 HOST-SUFFIX,veporno.net,Geolocation
+HOST-SUFFIX,vercel-analytics.com,Geolocation
 HOST-SUFFIX,vercel-dns.com,Geolocation
 HOST-SUFFIX,vercel-insights.com,Geolocation
 HOST-SUFFIX,vercel-status.com,Geolocation
@@ -21628,6 +21633,7 @@ HOST-SUFFIX,vercel.blog,Geolocation
 HOST-SUFFIX,vercel.com,Geolocation
 HOST-SUFFIX,vercel.dev,Geolocation
 HOST-SUFFIX,vercel.events,Geolocation
+HOST-SUFFIX,vercel.link,Geolocation
 HOST-SUFFIX,vercel.live,Geolocation
 HOST-SUFFIX,vercel.pub,Geolocation
 HOST-SUFFIX,vercel.sh,Geolocation

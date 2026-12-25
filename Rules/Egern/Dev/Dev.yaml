@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 75
-# DOMAIN-SUFFIX: 630
+# DOMAIN-SUFFIX: 632
 # URL-REGEX: 1
-# TOTAL: 706
+# TOTAL: 708
 # SOURCES: dlc
 
 domain_set:
@@ -639,6 +639,7 @@ domain_suffix_set:
   - vagrantcloud.com
   - vagrantup.com
   - vaultproject.io
+  - vercel-analytics.com
   - vercel-dns.com
   - vercel-insights.com
   - vercel-status.com
@@ -648,6 +649,7 @@ domain_suffix_set:
   - vercel.com
   - vercel.dev
   - vercel.events
+  - vercel.link
   - vercel.live
   - vercel.pub
   - vercel.sh

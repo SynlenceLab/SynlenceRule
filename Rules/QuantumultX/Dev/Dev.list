@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # HOST: 75
-# HOST-SUFFIX: 630
+# HOST-SUFFIX: 632
 # URL-REGEX: 1
-# TOTAL: 706
+# TOTAL: 708
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -637,6 +637,7 @@ HOST-SUFFIX,v8project.org,Dev
 HOST-SUFFIX,vagrantcloud.com,Dev
 HOST-SUFFIX,vagrantup.com,Dev
 HOST-SUFFIX,vaultproject.io,Dev
+HOST-SUFFIX,vercel-analytics.com,Dev
 HOST-SUFFIX,vercel-dns.com,Dev
 HOST-SUFFIX,vercel-insights.com,Dev
 HOST-SUFFIX,vercel-status.com,Dev
@@ -646,6 +647,7 @@ HOST-SUFFIX,vercel.blog,Dev
 HOST-SUFFIX,vercel.com,Dev
 HOST-SUFFIX,vercel.dev,Dev
 HOST-SUFFIX,vercel.events,Dev
+HOST-SUFFIX,vercel.link,Dev
 HOST-SUFFIX,vercel.live,Dev
 HOST-SUFFIX,vercel.pub,Dev
 HOST-SUFFIX,vercel.sh,Dev

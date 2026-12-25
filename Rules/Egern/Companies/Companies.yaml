@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 53
-# DOMAIN-SUFFIX: 7519
+# DOMAIN-SUFFIX: 7520
 # URL-REGEX: 6
-# TOTAL: 7578
+# TOTAL: 7579
 # SOURCES: dlc
 
 domain_set:
@@ -291,6 +291,7 @@ domain_suffix_set:
   - affinity.api.serifservices.com
   - affinity.studio
   - aggresmart.com
+  - ai.dev
   - ai.studio
   - air-watch.com
   - airgonetworks.com

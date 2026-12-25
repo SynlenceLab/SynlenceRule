@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-22
-# UPSTREAM: 2026-12-22
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # HOST: 2
-# HOST-SUFFIX: 904
-# TOTAL: 906
+# HOST-SUFFIX: 905
+# TOTAL: 907
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
@@ -135,6 +135,7 @@ HOST-SUFFIX,de-rt.com,Russia
 HOST-SUFFIX,de-rt.org,Russia
 HOST-SUFFIX,de-rtnews.com,Russia
 HOST-SUFFIX,de-rtnews.net,Russia
+HOST-SUFFIX,delta-dubbing.online,Russia
 HOST-SUFFIX,dert.online,Russia
 HOST-SUFFIX,dert.site,Russia
 HOST-SUFFIX,dert.tech,Russia

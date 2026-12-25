@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Alphabet 集团
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
 # DOMAIN: 19
-# DOMAIN-SUFFIX: 842
-# TOTAL: 861
+# DOMAIN-SUFFIX: 843
+# TOTAL: 862
 # SOURCES: dlc
 
 payload:
@@ -50,6 +50,7 @@ payload:
   - '+.adwords-community.com'
   - '+.adwords.com'
   - '+.adwordsexpress.com'
+  - '+.ai.dev'
   - '+.ai.studio'
   - '+.android'
   - '+.android.com'
