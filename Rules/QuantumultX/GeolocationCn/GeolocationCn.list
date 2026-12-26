@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
 # HOST: 14
-# HOST-SUFFIX: 8132
+# HOST-SUFFIX: 8134
 # URL-REGEX: 3
-# TOTAL: 8149
+# TOTAL: 8151
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -3059,6 +3059,7 @@ HOST-SUFFIX,geekpark.net,GeolocationCn
 HOST-SUFFIX,geektool.top,GeolocationCn
 HOST-SUFFIX,geely.com,GeolocationCn
 HOST-SUFFIX,geetest.com,GeolocationCn
+HOST-SUFFIX,geevisit.com,GeolocationCn
 HOST-SUFFIX,gefund.com.cn,GeolocationCn
 HOST-SUFFIX,gei6.com,GeolocationCn
 HOST-SUFFIX,geilicdn.com,GeolocationCn
@@ -3191,6 +3192,7 @@ HOST-SUFFIX,grzq.com,GeolocationCn
 HOST-SUFFIX,gsadds.com,GeolocationCn
 HOST-SUFFIX,gsctyiptv.cn,GeolocationCn
 HOST-SUFFIX,gseen.com,GeolocationCn
+HOST-SUFFIX,gsensebot.com,GeolocationCn
 HOST-SUFFIX,gsgh.cn,GeolocationCn
 HOST-SUFFIX,gsjtyiptv.cn,GeolocationCn
 HOST-SUFFIX,gslbdns.com,GeolocationCn

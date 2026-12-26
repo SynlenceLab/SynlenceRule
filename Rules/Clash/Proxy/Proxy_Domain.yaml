@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
 # DOMAIN: 103
-# DOMAIN-SUFFIX: 29234
-# TOTAL: 29337
+# DOMAIN-SUFFIX: 29235
+# TOTAL: 29338
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -27270,6 +27270,7 @@ payload:
   - '+.weldberies.ru'
   - '+.weldberres.ru'
   - '+.weldberric.ru'
+  - '+.welib.gl'
   - '+.wellberes.ru'
   - '+.wellberies.ru'
   - '+.wellfuckedwife.com'

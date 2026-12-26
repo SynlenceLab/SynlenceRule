@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-19
-# UPSTREAM: 2026-12-19
-# DOMAIN-SUFFIX: 4475
-# TOTAL: 4475
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
+# DOMAIN-SUFFIX: 4476
+# TOTAL: 4476
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 domain_suffix_set:
@@ -4146,6 +4146,7 @@ domain_suffix_set:
   - weijingsheng.org
   - weiming.info
   - weisuo.ws
+  - welib.gl
   - welt.de
   - wemigrate.org
   - wengewang.org
