@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ProxyGFWlist 相关域名规则
-# UPDATED: 2026-12-26
-# UPSTREAM: 2026-12-26
-# HOST-SUFFIX: 4400
-# TOTAL: 4400
+# UPDATED: 2026-12-27
+# UPSTREAM: 2026-12-27
+# HOST-SUFFIX: 4440
+# TOTAL: 4440
 # SOURCES: acl4ssr
 
 HOST-SUFFIX,000webhost.com,ProxyGFWlist
@@ -209,6 +209,7 @@ HOST-SUFFIX,aniscartujo.com,ProxyGFWlist
 HOST-SUFFIX,annas-archive.gd,ProxyGFWlist
 HOST-SUFFIX,annas-archive.gl,ProxyGFWlist
 HOST-SUFFIX,annas-archive.pk,ProxyGFWlist
+HOST-SUFFIX,anntw.com,ProxyGFWlist
 HOST-SUFFIX,anobii.com,ProxyGFWlist
 HOST-SUFFIX,anonfiles.com,ProxyGFWlist
 HOST-SUFFIX,anonymouse.org,ProxyGFWlist
@@ -293,6 +294,7 @@ HOST-SUFFIX,asianfanfics.com,ProxyGFWlist
 HOST-SUFFIX,asiansexdiary.com,ProxyGFWlist
 HOST-SUFFIX,asiaone.com,ProxyGFWlist
 HOST-SUFFIX,asiasociety.org,ProxyGFWlist
+HOST-SUFFIX,asiatimes.com,ProxyGFWlist
 HOST-SUFFIX,ask.com,ProxyGFWlist
 HOST-SUFFIX,askstudent.com,ProxyGFWlist
 HOST-SUFFIX,askynz.net,ProxyGFWlist
@@ -547,10 +549,12 @@ HOST-SUFFIX,bullog.org,ProxyGFWlist
 HOST-SUFFIX,bullogger.com,ProxyGFWlist
 HOST-SUFFIX,bumingbai.net,ProxyGFWlist
 HOST-SUFFIX,bunbunhk.com,ProxyGFWlist
+HOST-SUFFIX,bunshun.jp,ProxyGFWlist
 HOST-SUFFIX,busayari.com,ProxyGFWlist
 HOST-SUFFIX,business-humanrights.org,ProxyGFWlist
 HOST-SUFFIX,business.page,ProxyGFWlist
 HOST-SUFFIX,businessinsider.com,ProxyGFWlist
+HOST-SUFFIX,businessinsider.jp,ProxyGFWlist
 HOST-SUFFIX,businesstoday.com.tw,ProxyGFWlist
 HOST-SUFFIX,busu.org,ProxyGFWlist
 HOST-SUFFIX,buygpt.pro,ProxyGFWlist
@@ -632,6 +636,7 @@ HOST-SUFFIX,cdn.seatguru.com,ProxyGFWlist
 HOST-SUFFIX,cdn.softlayer.net,ProxyGFWlist
 HOST-SUFFIX,cdn.statically.io,ProxyGFWlist
 HOST-SUFFIX,cdninstagram.com,ProxyGFWlist
+HOST-SUFFIX,cdns.com.tw,ProxyGFWlist
 HOST-SUFFIX,cdp1998.org,ProxyGFWlist
 HOST-SUFFIX,cdp2006.org,ProxyGFWlist
 HOST-SUFFIX,cdpeu.org,ProxyGFWlist
@@ -672,6 +677,8 @@ HOST-SUFFIX,chenpokong.com,ProxyGFWlist
 HOST-SUFFIX,chenpokongvip.com,ProxyGFWlist
 HOST-SUFFIX,cherrysave.com,ProxyGFWlist
 HOST-SUFFIX,chhongbi.org,ProxyGFWlist
+HOST-SUFFIX,chiangraitimes.com,ProxyGFWlist
+HOST-SUFFIX,chibanippo.co.jp,ProxyGFWlist
 HOST-SUFFIX,chii.in,ProxyGFWlist
 HOST-SUFFIX,china-mmm.net,ProxyGFWlist
 HOST-SUFFIX,china-review.com.ua,ProxyGFWlist
@@ -728,6 +735,7 @@ HOST-SUFFIX,chromecast.com,ProxyGFWlist
 HOST-SUFFIX,chromeexperiments.com,ProxyGFWlist
 HOST-SUFFIX,chromestatus.com,ProxyGFWlist
 HOST-SUFFIX,cht.com.tw,ProxyGFWlist
+HOST-SUFFIX,chugoku-np.co.jp,ProxyGFWlist
 HOST-SUFFIX,ci-en.jp,ProxyGFWlist
 HOST-SUFFIX,cia.gov,ProxyGFWlist
 HOST-SUFFIX,cici.com,ProxyGFWlist
@@ -783,6 +791,7 @@ HOST-SUFFIX,cn.theaustralian.com.au,ProxyGFWlist
 HOST-SUFFIX,cna.com.tw,ProxyGFWlist
 HOST-SUFFIX,cnbeta.com.tw,ProxyGFWlist
 HOST-SUFFIX,cnd.org,ProxyGFWlist
+HOST-SUFFIX,cnews.com.tw,ProxyGFWlist
 HOST-SUFFIX,cnnews.chosun.com,ProxyGFWlist
 HOST-SUFFIX,cnpolitics.org,ProxyGFWlist
 HOST-SUFFIX,cnyes.com,ProxyGFWlist
@@ -948,6 +957,7 @@ HOST-SUFFIX,devio.us,ProxyGFWlist
 HOST-SUFFIX,devpn.com,ProxyGFWlist
 HOST-SUFFIX,devv.ai,ProxyGFWlist
 HOST-SUFFIX,dh.net,ProxyGFWlist
+HOST-SUFFIX,diamond.jp,ProxyGFWlist
 HOST-SUFFIX,diaoyuislands.org,ProxyGFWlist
 HOST-SUFFIX,digiland.tw,ProxyGFWlist
 HOST-SUFFIX,digisfera.com,ProxyGFWlist
@@ -1468,6 +1478,7 @@ HOST-SUFFIX,gle,ProxyGFWlist
 HOST-SUFFIX,global.bing.com,ProxyGFWlist
 HOST-SUFFIX,global.ssl.fastly.net,ProxyGFWlist
 HOST-SUFFIX,globaljihad.net,ProxyGFWlist
+HOST-SUFFIX,globalnewstv.com.tw,ProxyGFWlist
 HOST-SUFFIX,globalrescue.net,ProxyGFWlist
 HOST-SUFFIX,globalvoices.org,ProxyGFWlist
 HOST-SUFFIX,globalvoicesonline.org,ProxyGFWlist
@@ -1779,6 +1790,7 @@ HOST-SUFFIX,guaguass.com,ProxyGFWlist
 HOST-SUFFIX,guangming.com.my,ProxyGFWlist
 HOST-SUFFIX,guishan.org,ProxyGFWlist
 HOST-SUFFIX,gumroad.com,ProxyGFWlist
+HOST-SUFFIX,gunosy.com,ProxyGFWlist
 HOST-SUFFIX,gunsamerica.com,ProxyGFWlist
 HOST-SUFFIX,gutteruncensored.com,ProxyGFWlist
 HOST-SUFFIX,gvlib.com,ProxyGFWlist
@@ -1883,6 +1895,7 @@ HOST-SUFFIX,hmvdigital.ca,ProxyGFWlist
 HOST-SUFFIX,hmvdigital.com,ProxyGFWlist
 HOST-SUFFIX,hnjhj.com,ProxyGFWlist
 HOST-SUFFIX,hojemacau.com.mo,ProxyGFWlist
+HOST-SUFFIX,hokkaido-np.co.jp,ProxyGFWlist
 HOST-SUFFIX,hola.com,ProxyGFWlist
 HOST-SUFFIX,hola.org,ProxyGFWlist
 HOST-SUFFIX,hole.thu.monster,ProxyGFWlist
@@ -1958,6 +1971,7 @@ HOST-SUFFIX,hybrid-analysis.com,ProxyGFWlist
 HOST-SUFFIX,hyperbeam.com,ProxyGFWlist
 HOST-SUFFIX,hyperrate.com,ProxyGFWlist
 HOST-SUFFIX,hypothes.is,ProxyGFWlist
+HOST-SUFFIX,i-meihua.com,ProxyGFWlist
 HOST-SUFFIX,i.111666.best,ProxyGFWlist
 HOST-SUFFIX,i.lithium.com,ProxyGFWlist
 HOST-SUFFIX,i2p2.de,ProxyGFWlist
@@ -2098,6 +2112,7 @@ HOST-SUFFIX,iwara.tv,ProxyGFWlist
 HOST-SUFFIX,ixquick.com,ProxyGFWlist
 HOST-SUFFIX,iyouport.com,ProxyGFWlist
 HOST-SUFFIX,iyouport.org,ProxyGFWlist
+HOST-SUFFIX,j-cast.com,ProxyGFWlist
 HOST-SUFFIX,j.mp,ProxyGFWlist
 HOST-SUFFIX,jable.tv,ProxyGFWlist
 HOST-SUFFIX,jamestown.org,ProxyGFWlist
@@ -2119,6 +2134,7 @@ HOST-SUFFIX,javhuge.com,ProxyGFWlist
 HOST-SUFFIX,javlibrary.com,ProxyGFWlist
 HOST-SUFFIX,javmobile.net,ProxyGFWlist
 HOST-SUFFIX,javseen.com,ProxyGFWlist
+HOST-SUFFIX,jbpress.ismedia.jp,ProxyGFWlist
 HOST-SUFFIX,jcpenney.com,ProxyGFWlist
 HOST-SUFFIX,jex.com,ProxyGFWlist
 HOST-SUFFIX,jgoodies.com,ProxyGFWlist
@@ -2164,6 +2180,7 @@ HOST-SUFFIX,kagyuoffice.org,ProxyGFWlist
 HOST-SUFFIX,kagyuoffice.org.tw,ProxyGFWlist
 HOST-SUFFIX,kakao.com,ProxyGFWlist
 HOST-SUFFIX,kanald.com.tr,ProxyGFWlist
+HOST-SUFFIX,kanaloco.jp,ProxyGFWlist
 HOST-SUFFIX,kannewyork.com,ProxyGFWlist
 HOST-SUFFIX,kanshifang.com,ProxyGFWlist
 HOST-SUFFIX,kantie.org,ProxyGFWlist
@@ -2201,6 +2218,7 @@ HOST-SUFFIX,kk-whys.co.jp,ProxyGFWlist
 HOST-SUFFIX,kkbox.com,ProxyGFWlist
 HOST-SUFFIX,kknews.cc,ProxyGFWlist
 HOST-SUFFIX,knowyourmeme.com,ProxyGFWlist
+HOST-SUFFIX,kobe-np.co.jp,ProxyGFWlist
 HOST-SUFFIX,kobo.com,ProxyGFWlist
 HOST-SUFFIX,kobobooks.com,ProxyGFWlist
 HOST-SUFFIX,kompozer.net,ProxyGFWlist
@@ -2220,6 +2238,7 @@ HOST-SUFFIX,kurtmunger.com,ProxyGFWlist
 HOST-SUFFIX,kwcg.ca,ProxyGFWlist
 HOST-SUFFIX,kwongwah.com.my,ProxyGFWlist
 HOST-SUFFIX,kxsw.life,ProxyGFWlist
+HOST-SUFFIX,kyoto-np.co.jp,ProxyGFWlist
 HOST-SUFFIX,kzaobao.com,ProxyGFWlist
 HOST-SUFFIX,kzeng.info,ProxyGFWlist
 HOST-SUFFIX,lab.skk.moe,ProxyGFWlist
@@ -2362,6 +2381,7 @@ HOST-SUFFIX,madrau.com,ProxyGFWlist
 HOST-SUFFIX,madthumbs.com,ProxyGFWlist
 HOST-SUFFIX,mahjongsoul.com,ProxyGFWlist
 HOST-SUFFIX,main-ecnpaper-economist.content.pugpig.com,ProxyGFWlist
+HOST-SUFFIX,mainichi.jp,ProxyGFWlist
 HOST-SUFFIX,maiplus.com,ProxyGFWlist
 HOST-SUFFIX,makemymood.com,ProxyGFWlist
 HOST-SUFFIX,mandiant.com,ProxyGFWlist
@@ -2622,7 +2642,9 @@ HOST-SUFFIX,newhighlandvision.com,ProxyGFWlist
 HOST-SUFFIX,newindianexpress.com,ProxyGFWlist
 HOST-SUFFIX,newmitbbs.com,ProxyGFWlist
 HOST-SUFFIX,news.ebc.net.tw,ProxyGFWlist
+HOST-SUFFIX,news.livedoor.com,ProxyGFWlist
 HOST-SUFFIX,news.mt.co.kr,ProxyGFWlist
+HOST-SUFFIX,news.ntv.co.jp,ProxyGFWlist
 HOST-SUFFIX,news.seehua.com,ProxyGFWlist
 HOST-SUFFIX,news.tvbs.com.tw,ProxyGFWlist
 HOST-SUFFIX,news.ycombinator.com,ProxyGFWlist
@@ -2630,8 +2652,10 @@ HOST-SUFFIX,news1.kr,ProxyGFWlist
 HOST-SUFFIX,news18.com,ProxyGFWlist
 HOST-SUFFIX,newsancai.com,ProxyGFWlist
 HOST-SUFFIX,newsblur.com,ProxyGFWlist
+HOST-SUFFIX,newsdig.tbs.co.jp,ProxyGFWlist
 HOST-SUFFIX,newshub.co.nz,ProxyGFWlist
 HOST-SUFFIX,newsmax.com,ProxyGFWlist
+HOST-SUFFIX,newspicks.com,ProxyGFWlist
 HOST-SUFFIX,newstamago.com,ProxyGFWlist
 HOST-SUFFIX,newstapa.org,ProxyGFWlist
 HOST-SUFFIX,newstatesman.com,ProxyGFWlist
@@ -2661,6 +2685,7 @@ HOST-SUFFIX,nic.cz.cc,ProxyGFWlist
 HOST-SUFFIX,nic.gov,ProxyGFWlist
 HOST-SUFFIX,nicoseiga.jp,ProxyGFWlist
 HOST-SUFFIX,nicovideo.jp,ProxyGFWlist
+HOST-SUFFIX,nifty.com,ProxyGFWlist
 HOST-SUFFIX,nightswatch.top,ProxyGFWlist
 HOST-SUFFIX,nikke-en.com,ProxyGFWlist
 HOST-SUFFIX,nikke-jp.com,ProxyGFWlist
@@ -2669,6 +2694,7 @@ HOST-SUFFIX,nikke.hotcool.tw,ProxyGFWlist
 HOST-SUFFIX,nikkei.com,ProxyGFWlist
 HOST-SUFFIX,ninjaproxy.ninja,ProxyGFWlist
 HOST-SUFFIX,nirsoft.net,ProxyGFWlist
+HOST-SUFFIX,nishinippon.co.jp,ProxyGFWlist
 HOST-SUFFIX,nitter.cc,ProxyGFWlist
 HOST-SUFFIX,nitter.net,ProxyGFWlist
 HOST-SUFFIX,niu.moe,ProxyGFWlist
@@ -2745,6 +2771,7 @@ HOST-SUFFIX,ok.ru,ProxyGFWlist
 HOST-SUFFIX,okayfreedom.com,ProxyGFWlist
 HOST-SUFFIX,okcoin.com,ProxyGFWlist
 HOST-SUFFIX,okex.com,ProxyGFWlist
+HOST-SUFFIX,okinawatimes.co.jp,ProxyGFWlist
 HOST-SUFFIX,okk.tw,ProxyGFWlist
 HOST-SUFFIX,oklink.com,ProxyGFWlist
 HOST-SUFFIX,okpool.me,ProxyGFWlist
@@ -2911,6 +2938,7 @@ HOST-SUFFIX,pinterest.nz,ProxyGFWlist
 HOST-SUFFIX,pinterest.ph,ProxyGFWlist
 HOST-SUFFIX,pinterest.pt,ProxyGFWlist
 HOST-SUFFIX,pinterest.se,ProxyGFWlist
+HOST-SUFFIX,pinview.com.tw,ProxyGFWlist
 HOST-SUFFIX,pixeldrain.com,ProxyGFWlist
 HOST-SUFFIX,pixelqi.com,ProxyGFWlist
 HOST-SUFFIX,pixiv.net,ProxyGFWlist
@@ -2979,6 +3007,7 @@ HOST-SUFFIX,premproxy.com,ProxyGFWlist
 HOST-SUFFIX,presentation.new,ProxyGFWlist
 HOST-SUFFIX,presentationzen.com,ProxyGFWlist
 HOST-SUFFIX,president.ir,ProxyGFWlist
+HOST-SUFFIX,president.jp,ProxyGFWlist
 HOST-SUFFIX,presidentlee.tw,ProxyGFWlist
 HOST-SUFFIX,prestige-av.com,ProxyGFWlist
 HOST-SUFFIX,primevideo.com,ProxyGFWlist
@@ -3314,9 +3343,11 @@ HOST-SUFFIX,slickvpn.com,ProxyGFWlist
 HOST-SUFFIX,slides.com,ProxyGFWlist
 HOST-SUFFIX,slides.new,ProxyGFWlist
 HOST-SUFFIX,slideshare.net,ProxyGFWlist
+HOST-SUFFIX,slownews.com,ProxyGFWlist
 HOST-SUFFIX,slutmoonbeam.com,ProxyGFWlist
 HOST-SUFFIX,sm-miracle.com,ProxyGFWlist
 HOST-SUFFIX,smartdnsproxy.com,ProxyGFWlist
+HOST-SUFFIX,smartnews.com,ProxyGFWlist
 HOST-SUFFIX,smh.com.au,ProxyGFWlist
 HOST-SUFFIX,smn.news,ProxyGFWlist
 HOST-SUFFIX,snapseed.com,ProxyGFWlist
@@ -3497,6 +3528,7 @@ HOST-SUFFIX,taiwanjustice.net,ProxyGFWlist
 HOST-SUFFIX,taiwanncf.org.tw,ProxyGFWlist
 HOST-SUFFIX,taiwannews.com.tw,ProxyGFWlist
 HOST-SUFFIX,taiwanonline.cc,ProxyGFWlist
+HOST-SUFFIX,taiwantimes.com.tw,ProxyGFWlist
 HOST-SUFFIX,taiwantoday.tw,ProxyGFWlist
 HOST-SUFFIX,taiwantt.org.tw,ProxyGFWlist
 HOST-SUFFIX,talkatone.com,ProxyGFWlist
@@ -3511,6 +3543,7 @@ HOST-SUFFIX,tapanwap.com,ProxyGFWlist
 HOST-SUFFIX,tapatalk.com,ProxyGFWlist
 HOST-SUFFIX,taptap.io,ProxyGFWlist
 HOST-SUFFIX,tardigrade.io,ProxyGFWlist
+HOST-SUFFIX,taronews.tw,ProxyGFWlist
 HOST-SUFFIX,tarr.uspto.gov,ProxyGFWlist
 HOST-SUFFIX,taup.net,ProxyGFWlist
 HOST-SUFFIX,taweet.com,ProxyGFWlist
@@ -3552,6 +3585,9 @@ HOST-SUFFIX,tfiflve.com,ProxyGFWlist
 HOST-SUFFIX,tg-me.com,ProxyGFWlist
 HOST-SUFFIX,tg.dev,ProxyGFWlist
 HOST-SUFFIX,tgstat.com,ProxyGFWlist
+HOST-SUFFIX,thaiexaminer.com,ProxyGFWlist
+HOST-SUFFIX,thaipbsworld.com,ProxyGFWlist
+HOST-SUFFIX,thaipublica.org,ProxyGFWlist
 HOST-SUFFIX,the-sun.com,ProxyGFWlist
 HOST-SUFFIX,theatlantic.com,ProxyGFWlist
 HOST-SUFFIX,theatrum-belli.com,ProxyGFWlist
@@ -3702,6 +3738,7 @@ HOST-SUFFIX,togetter.com,ProxyGFWlist
 HOST-SUFFIX,token.im,ProxyGFWlist
 HOST-SUFFIX,tokenlon.im,ProxyGFWlist
 HOST-SUFFIX,tokenplus.app,ProxyGFWlist
+HOST-SUFFIX,tokyo-np.co.jp,ProxyGFWlist
 HOST-SUFFIX,tokyo-porn-tube.com,ProxyGFWlist
 HOST-SUFFIX,tokyocn.com,ProxyGFWlist
 HOST-SUFFIX,tomp3.cc,ProxyGFWlist
@@ -3840,6 +3877,7 @@ HOST-SUFFIX,twt.tl,ProxyGFWlist
 HOST-SUFFIX,twtkr.com,ProxyGFWlist
 HOST-SUFFIX,twttr.com,ProxyGFWlist
 HOST-SUFFIX,tx.me,ProxyGFWlist
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,ProxyGFWlist
 HOST-SUFFIX,tybio.com.tw,ProxyGFWlist
 HOST-SUFFIX,tycool.com,ProxyGFWlist
 HOST-SUFFIX,typepad.com,ProxyGFWlist
@@ -4204,6 +4242,7 @@ HOST-SUFFIX,www.powerpointninja.com,ProxyGFWlist
 HOST-SUFFIX,www.shadowsocks.com,ProxyGFWlist
 HOST-SUFFIX,www.wan-press.org,ProxyGFWlist
 HOST-SUFFIX,www.xicons.org,ProxyGFWlist
+HOST-SUFFIX,www3.nhk.or.jp,ProxyGFWlist
 HOST-SUFFIX,wxw.cat,ProxyGFWlist
 HOST-SUFFIX,wxw.moe,ProxyGFWlist
 HOST-SUFFIX,x-art.com,ProxyGFWlist
@@ -4309,6 +4348,7 @@ HOST-SUFFIX,yizhihongxing.com,ProxyGFWlist
 HOST-SUFFIX,yobit.net,ProxyGFWlist
 HOST-SUFFIX,yobt.tv,ProxyGFWlist
 HOST-SUFFIX,yogichen.org,ProxyGFWlist
+HOST-SUFFIX,yomiuri.co.jp,ProxyGFWlist
 HOST-SUFFIX,you-get.org,ProxyGFWlist
 HOST-SUFFIX,you.com,ProxyGFWlist
 HOST-SUFFIX,youjizz.com,ProxyGFWlist

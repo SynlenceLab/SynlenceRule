@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: GFW 封锁的域名
-# UPDATED: 2026-12-26
-# UPSTREAM: 2026-12-26
-# HOST-SUFFIX: 4476
-# TOTAL: 4476
+# UPDATED: 2026-12-27
+# UPSTREAM: 2026-12-27
+# HOST-SUFFIX: 4516
+# TOTAL: 4516
 # SOURCES: gfwlist, handmade, loyalsoldier
 
 HOST-SUFFIX,000webhost.com,GFW
@@ -213,6 +213,7 @@ HOST-SUFFIX,aniscartujo.com,GFW
 HOST-SUFFIX,annas-archive.gd,GFW
 HOST-SUFFIX,annas-archive.gl,GFW
 HOST-SUFFIX,annas-archive.pk,GFW
+HOST-SUFFIX,anntw.com,GFW
 HOST-SUFFIX,anobii.com,GFW
 HOST-SUFFIX,anonfiles.com,GFW
 HOST-SUFFIX,anonymouse.org,GFW
@@ -296,6 +297,7 @@ HOST-SUFFIX,asianfanfics.com,GFW
 HOST-SUFFIX,asiansexdiary.com,GFW
 HOST-SUFFIX,asiaone.com,GFW
 HOST-SUFFIX,asiasociety.org,GFW
+HOST-SUFFIX,asiatimes.com,GFW
 HOST-SUFFIX,ask.com,GFW
 HOST-SUFFIX,askstudent.com,GFW
 HOST-SUFFIX,askynz.net,GFW
@@ -613,10 +615,12 @@ HOST-SUFFIX,bullog.org,GFW
 HOST-SUFFIX,bullogger.com,GFW
 HOST-SUFFIX,bumingbai.net,GFW
 HOST-SUFFIX,bunbunhk.com,GFW
+HOST-SUFFIX,bunshun.jp,GFW
 HOST-SUFFIX,busayari.com,GFW
 HOST-SUFFIX,business-humanrights.org,GFW
 HOST-SUFFIX,business.page,GFW
 HOST-SUFFIX,businessinsider.com,GFW
+HOST-SUFFIX,businessinsider.jp,GFW
 HOST-SUFFIX,businesstoday.com.tw,GFW
 HOST-SUFFIX,busu.org,GFW
 HOST-SUFFIX,buygpt.pro,GFW
@@ -698,6 +702,7 @@ HOST-SUFFIX,cdn.seatguru.com,GFW
 HOST-SUFFIX,cdn.softlayer.net,GFW
 HOST-SUFFIX,cdn.statically.io,GFW
 HOST-SUFFIX,cdninstagram.com,GFW
+HOST-SUFFIX,cdns.com.tw,GFW
 HOST-SUFFIX,cdp1998.org,GFW
 HOST-SUFFIX,cdp2006.org,GFW
 HOST-SUFFIX,cdpeu.org,GFW
@@ -738,6 +743,8 @@ HOST-SUFFIX,chenpokong.com,GFW
 HOST-SUFFIX,chenpokongvip.com,GFW
 HOST-SUFFIX,cherrysave.com,GFW
 HOST-SUFFIX,chhongbi.org,GFW
+HOST-SUFFIX,chiangraitimes.com,GFW
+HOST-SUFFIX,chibanippo.co.jp,GFW
 HOST-SUFFIX,chii.in,GFW
 HOST-SUFFIX,china-mmm.net,GFW
 HOST-SUFFIX,china-review.com.ua,GFW
@@ -794,6 +801,7 @@ HOST-SUFFIX,chromecast.com,GFW
 HOST-SUFFIX,chromeexperiments.com,GFW
 HOST-SUFFIX,chromestatus.com,GFW
 HOST-SUFFIX,cht.com.tw,GFW
+HOST-SUFFIX,chugoku-np.co.jp,GFW
 HOST-SUFFIX,ci-en.jp,GFW
 HOST-SUFFIX,cia.gov,GFW
 HOST-SUFFIX,cici.com,GFW
@@ -848,6 +856,7 @@ HOST-SUFFIX,cn.theaustralian.com.au,GFW
 HOST-SUFFIX,cna.com.tw,GFW
 HOST-SUFFIX,cnbeta.com.tw,GFW
 HOST-SUFFIX,cnd.org,GFW
+HOST-SUFFIX,cnews.com.tw,GFW
 HOST-SUFFIX,cnnews.chosun.com,GFW
 HOST-SUFFIX,cnpolitics.org,GFW
 HOST-SUFFIX,cnyes.com,GFW
@@ -1013,6 +1022,7 @@ HOST-SUFFIX,devio.us,GFW
 HOST-SUFFIX,devpn.com,GFW
 HOST-SUFFIX,devv.ai,GFW
 HOST-SUFFIX,dh.net,GFW
+HOST-SUFFIX,diamond.jp,GFW
 HOST-SUFFIX,diaoyuislands.org,GFW
 HOST-SUFFIX,digiland.tw,GFW
 HOST-SUFFIX,digisfera.com,GFW
@@ -1531,6 +1541,7 @@ HOST-SUFFIX,gle,GFW
 HOST-SUFFIX,global.bing.com,GFW
 HOST-SUFFIX,global.ssl.fastly.net,GFW
 HOST-SUFFIX,globaljihad.net,GFW
+HOST-SUFFIX,globalnewstv.com.tw,GFW
 HOST-SUFFIX,globalrescue.net,GFW
 HOST-SUFFIX,globalvoices.org,GFW
 HOST-SUFFIX,globalvoicesonline.org,GFW
@@ -1842,6 +1853,7 @@ HOST-SUFFIX,guaguass.com,GFW
 HOST-SUFFIX,guangming.com.my,GFW
 HOST-SUFFIX,guishan.org,GFW
 HOST-SUFFIX,gumroad.com,GFW
+HOST-SUFFIX,gunosy.com,GFW
 HOST-SUFFIX,gunsamerica.com,GFW
 HOST-SUFFIX,gutteruncensored.com,GFW
 HOST-SUFFIX,gvlib.com,GFW
@@ -1946,6 +1958,7 @@ HOST-SUFFIX,hmvdigital.ca,GFW
 HOST-SUFFIX,hmvdigital.com,GFW
 HOST-SUFFIX,hnjhj.com,GFW
 HOST-SUFFIX,hojemacau.com.mo,GFW
+HOST-SUFFIX,hokkaido-np.co.jp,GFW
 HOST-SUFFIX,hola.com,GFW
 HOST-SUFFIX,hola.org,GFW
 HOST-SUFFIX,hole.thu.monster,GFW
@@ -2021,6 +2034,7 @@ HOST-SUFFIX,hybrid-analysis.com,GFW
 HOST-SUFFIX,hyperbeam.com,GFW
 HOST-SUFFIX,hyperrate.com,GFW
 HOST-SUFFIX,hypothes.is,GFW
+HOST-SUFFIX,i-meihua.com,GFW
 HOST-SUFFIX,i-scmp.com,GFW
 HOST-SUFFIX,i.111666.best,GFW
 HOST-SUFFIX,i.lithium.com,GFW
@@ -2162,6 +2176,7 @@ HOST-SUFFIX,iwara.tv,GFW
 HOST-SUFFIX,ixquick.com,GFW
 HOST-SUFFIX,iyouport.com,GFW
 HOST-SUFFIX,iyouport.org,GFW
+HOST-SUFFIX,j-cast.com,GFW
 HOST-SUFFIX,j.mp,GFW
 HOST-SUFFIX,jable.tv,GFW
 HOST-SUFFIX,jamestown.org,GFW
@@ -2183,6 +2198,7 @@ HOST-SUFFIX,javhuge.com,GFW
 HOST-SUFFIX,javlibrary.com,GFW
 HOST-SUFFIX,javmobile.net,GFW
 HOST-SUFFIX,javseen.com,GFW
+HOST-SUFFIX,jbpress.ismedia.jp,GFW
 HOST-SUFFIX,jcpenney.com,GFW
 HOST-SUFFIX,jex.com,GFW
 HOST-SUFFIX,jgoodies.com,GFW
@@ -2228,6 +2244,7 @@ HOST-SUFFIX,kagyuoffice.org,GFW
 HOST-SUFFIX,kagyuoffice.org.tw,GFW
 HOST-SUFFIX,kakao.com,GFW
 HOST-SUFFIX,kanald.com.tr,GFW
+HOST-SUFFIX,kanaloco.jp,GFW
 HOST-SUFFIX,kannewyork.com,GFW
 HOST-SUFFIX,kanshifang.com,GFW
 HOST-SUFFIX,kantie.org,GFW
@@ -2265,6 +2282,7 @@ HOST-SUFFIX,kk-whys.co.jp,GFW
 HOST-SUFFIX,kkbox.com,GFW
 HOST-SUFFIX,kknews.cc,GFW
 HOST-SUFFIX,knowyourmeme.com,GFW
+HOST-SUFFIX,kobe-np.co.jp,GFW
 HOST-SUFFIX,kobo.com,GFW
 HOST-SUFFIX,kobobooks.com,GFW
 HOST-SUFFIX,kompozer.net,GFW
@@ -2284,6 +2302,7 @@ HOST-SUFFIX,kurtmunger.com,GFW
 HOST-SUFFIX,kwcg.ca,GFW
 HOST-SUFFIX,kwongwah.com.my,GFW
 HOST-SUFFIX,kxsw.life,GFW
+HOST-SUFFIX,kyoto-np.co.jp,GFW
 HOST-SUFFIX,kzaobao.com,GFW
 HOST-SUFFIX,kzeng.info,GFW
 HOST-SUFFIX,lab.skk.moe,GFW
@@ -2425,6 +2444,7 @@ HOST-SUFFIX,madrau.com,GFW
 HOST-SUFFIX,madthumbs.com,GFW
 HOST-SUFFIX,mahjongsoul.com,GFW
 HOST-SUFFIX,main-ecnpaper-economist.content.pugpig.com,GFW
+HOST-SUFFIX,mainichi.jp,GFW
 HOST-SUFFIX,maiplus.com,GFW
 HOST-SUFFIX,makemymood.com,GFW
 HOST-SUFFIX,mandiant.com,GFW
@@ -2684,7 +2704,9 @@ HOST-SUFFIX,newhighlandvision.com,GFW
 HOST-SUFFIX,newindianexpress.com,GFW
 HOST-SUFFIX,newmitbbs.com,GFW
 HOST-SUFFIX,news.ebc.net.tw,GFW
+HOST-SUFFIX,news.livedoor.com,GFW
 HOST-SUFFIX,news.mt.co.kr,GFW
+HOST-SUFFIX,news.ntv.co.jp,GFW
 HOST-SUFFIX,news.seehua.com,GFW
 HOST-SUFFIX,news.tvbs.com.tw,GFW
 HOST-SUFFIX,news.ycombinator.com,GFW
@@ -2692,8 +2714,10 @@ HOST-SUFFIX,news1.kr,GFW
 HOST-SUFFIX,news18.com,GFW
 HOST-SUFFIX,newsancai.com,GFW
 HOST-SUFFIX,newsblur.com,GFW
+HOST-SUFFIX,newsdig.tbs.co.jp,GFW
 HOST-SUFFIX,newshub.co.nz,GFW
 HOST-SUFFIX,newsmax.com,GFW
+HOST-SUFFIX,newspicks.com,GFW
 HOST-SUFFIX,newstamago.com,GFW
 HOST-SUFFIX,newstapa.org,GFW
 HOST-SUFFIX,newstatesman.com,GFW
@@ -2723,6 +2747,7 @@ HOST-SUFFIX,nic.cz.cc,GFW
 HOST-SUFFIX,nic.gov,GFW
 HOST-SUFFIX,nicoseiga.jp,GFW
 HOST-SUFFIX,nicovideo.jp,GFW
+HOST-SUFFIX,nifty.com,GFW
 HOST-SUFFIX,nightswatch.top,GFW
 HOST-SUFFIX,nikke-en.com,GFW
 HOST-SUFFIX,nikke-jp.com,GFW
@@ -2731,6 +2756,7 @@ HOST-SUFFIX,nikke.hotcool.tw,GFW
 HOST-SUFFIX,nikkei.com,GFW
 HOST-SUFFIX,ninjaproxy.ninja,GFW
 HOST-SUFFIX,nirsoft.net,GFW
+HOST-SUFFIX,nishinippon.co.jp,GFW
 HOST-SUFFIX,nitter.cc,GFW
 HOST-SUFFIX,nitter.net,GFW
 HOST-SUFFIX,niu.moe,GFW
@@ -2807,6 +2833,7 @@ HOST-SUFFIX,ok.ru,GFW
 HOST-SUFFIX,okayfreedom.com,GFW
 HOST-SUFFIX,okcoin.com,GFW
 HOST-SUFFIX,okex.com,GFW
+HOST-SUFFIX,okinawatimes.co.jp,GFW
 HOST-SUFFIX,okk.tw,GFW
 HOST-SUFFIX,oklink.com,GFW
 HOST-SUFFIX,okpool.me,GFW
@@ -2973,6 +3000,7 @@ HOST-SUFFIX,pinterest.nz,GFW
 HOST-SUFFIX,pinterest.ph,GFW
 HOST-SUFFIX,pinterest.pt,GFW
 HOST-SUFFIX,pinterest.se,GFW
+HOST-SUFFIX,pinview.com.tw,GFW
 HOST-SUFFIX,pixeldrain.com,GFW
 HOST-SUFFIX,pixelqi.com,GFW
 HOST-SUFFIX,pixiv.net,GFW
@@ -3041,6 +3069,7 @@ HOST-SUFFIX,premproxy.com,GFW
 HOST-SUFFIX,presentation.new,GFW
 HOST-SUFFIX,presentationzen.com,GFW
 HOST-SUFFIX,president.ir,GFW
+HOST-SUFFIX,president.jp,GFW
 HOST-SUFFIX,presidentlee.tw,GFW
 HOST-SUFFIX,prestige-av.com,GFW
 HOST-SUFFIX,primevideo.com,GFW
@@ -3375,9 +3404,11 @@ HOST-SUFFIX,slickvpn.com,GFW
 HOST-SUFFIX,slides.com,GFW
 HOST-SUFFIX,slides.new,GFW
 HOST-SUFFIX,slideshare.net,GFW
+HOST-SUFFIX,slownews.com,GFW
 HOST-SUFFIX,slutmoonbeam.com,GFW
 HOST-SUFFIX,sm-miracle.com,GFW
 HOST-SUFFIX,smartdnsproxy.com,GFW
+HOST-SUFFIX,smartnews.com,GFW
 HOST-SUFFIX,smh.com.au,GFW
 HOST-SUFFIX,smn.news,GFW
 HOST-SUFFIX,snapseed.com,GFW
@@ -3556,6 +3587,7 @@ HOST-SUFFIX,taiwanhot.net,GFW
 HOST-SUFFIX,taiwanjustice.net,GFW
 HOST-SUFFIX,taiwanncf.org.tw,GFW
 HOST-SUFFIX,taiwannews.com.tw,GFW
+HOST-SUFFIX,taiwantimes.com.tw,GFW
 HOST-SUFFIX,taiwantoday.tw,GFW
 HOST-SUFFIX,taiwantt.org.tw,GFW
 HOST-SUFFIX,talkatone.com,GFW
@@ -3570,6 +3602,7 @@ HOST-SUFFIX,tapanwap.com,GFW
 HOST-SUFFIX,tapatalk.com,GFW
 HOST-SUFFIX,taptap.io,GFW
 HOST-SUFFIX,tardigrade.io,GFW
+HOST-SUFFIX,taronews.tw,GFW
 HOST-SUFFIX,tarr.uspto.gov,GFW
 HOST-SUFFIX,taup.net,GFW
 HOST-SUFFIX,taweet.com,GFW
@@ -3611,6 +3644,9 @@ HOST-SUFFIX,tfiflve.com,GFW
 HOST-SUFFIX,tg-me.com,GFW
 HOST-SUFFIX,tg.dev,GFW
 HOST-SUFFIX,tgstat.com,GFW
+HOST-SUFFIX,thaiexaminer.com,GFW
+HOST-SUFFIX,thaipbsworld.com,GFW
+HOST-SUFFIX,thaipublica.org,GFW
 HOST-SUFFIX,the-sun.com,GFW
 HOST-SUFFIX,theatlantic.com,GFW
 HOST-SUFFIX,theatrum-belli.com,GFW
@@ -3761,6 +3797,7 @@ HOST-SUFFIX,togetter.com,GFW
 HOST-SUFFIX,token.im,GFW
 HOST-SUFFIX,tokenlon.im,GFW
 HOST-SUFFIX,tokenplus.app,GFW
+HOST-SUFFIX,tokyo-np.co.jp,GFW
 HOST-SUFFIX,tokyo-porn-tube.com,GFW
 HOST-SUFFIX,tokyocn.com,GFW
 HOST-SUFFIX,tomp3.cc,GFW
@@ -3900,6 +3937,7 @@ HOST-SUFFIX,twt.tl,GFW
 HOST-SUFFIX,twtkr.com,GFW
 HOST-SUFFIX,twttr.com,GFW
 HOST-SUFFIX,tx.me,GFW
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,GFW
 HOST-SUFFIX,tybio.com.tw,GFW
 HOST-SUFFIX,tycool.com,GFW
 HOST-SUFFIX,typepad.com,GFW
@@ -4281,6 +4319,7 @@ HOST-SUFFIX,www.wan-press.org,GFW
 HOST-SUFFIX,www.websnapr.com,GFW
 HOST-SUFFIX,www.xicons.org,GFW
 HOST-SUFFIX,www.zensur.freerk.com,GFW
+HOST-SUFFIX,www3.nhk.or.jp,GFW
 HOST-SUFFIX,wxw.cat,GFW
 HOST-SUFFIX,wxw.moe,GFW
 HOST-SUFFIX,x-art.com,GFW
@@ -4386,6 +4425,7 @@ HOST-SUFFIX,yizhihongxing.com,GFW
 HOST-SUFFIX,yobit.net,GFW
 HOST-SUFFIX,yobt.tv,GFW
 HOST-SUFFIX,yogichen.org,GFW
+HOST-SUFFIX,yomiuri.co.jp,GFW
 HOST-SUFFIX,you-get.org,GFW
 HOST-SUFFIX,you.com,GFW
 HOST-SUFFIX,youjizz.com,GFW
