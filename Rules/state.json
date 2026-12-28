@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "files": [
     {
       "path": "Clash/115/115.list",
@@ -10049,23 +10049,23 @@
     },
     {
       "path": "Clash/EducationRu/EducationRu.list",
-      "size": 807,
-      "sha256": "778886574b01a4a91dc3ec5aaf2663012a3f70606935e9c27e772691ee432b77"
+      "size": 830,
+      "sha256": "76e8b4011760932319c3b547d6f73c98917da3a0f43b8f18aea46193b6601553"
     },
     {
       "path": "Clash/EducationRu/EducationRu.yaml",
-      "size": 900,
-      "sha256": "f6f46daf2564f205359f26d20a92484d1f4c46ea48d12b68c8fc0c515f16ce82"
+      "size": 927,
+      "sha256": "12cafc1458a10f87731c08a3820b982a9beff440532245839c032e99627071cf"
     },
     {
       "path": "Clash/EducationRu/EducationRu_Domain.txt",
-      "size": 335,
-      "sha256": "b31a106d14fc11e33b46b1972960131b8c0ae7a98c9b9654acde4a52c93d3823"
+      "size": 346,
+      "sha256": "8824c09a29583d51ca12e4340926ce95b518beaab7d9ec304a2d73f0e07d46d0"
     },
     {
       "path": "Clash/EducationRu/EducationRu_Domain.yaml",
-      "size": 690,
-      "sha256": "7a473224e8208006f8d55fed02e2b936b412cdcbfb29f742dfec46670015b0ea"
+      "size": 707,
+      "sha256": "b4562c05044b7593ebee4e65fc34561b6e090f96448bb227815e8a9a0c00a006"
     },
     {
       "path": "Clash/Eduhk/Eduhk.list",
@@ -39324,8 +39324,8 @@
     },
     {
       "path": "Egern/EducationRu/EducationRu.yaml",
-      "size": 616,
-      "sha256": "7dc229e3908eac96e6d2a9f73efb014d16ecb03a89bdd100ebc55653bd926737"
+      "size": 629,
+      "sha256": "8c4fa3d0d9e14f363bc9961151600a8b5c52ca2115698263e0aa171fb8ac883d"
     },
     {
       "path": "Egern/Eduhk/Eduhk.yaml",
@@ -48634,8 +48634,8 @@
     },
     {
       "path": "Loon/EducationRu/EducationRu.list",
-      "size": 807,
-      "sha256": "778886574b01a4a91dc3ec5aaf2663012a3f70606935e9c27e772691ee432b77"
+      "size": 830,
+      "sha256": "76e8b4011760932319c3b547d6f73c98917da3a0f43b8f18aea46193b6601553"
     },
     {
       "path": "Loon/Eduhk/Eduhk.list",
@@ -58124,8 +58124,8 @@
     },
     {
       "path": "QuantumultX/EducationRu/EducationRu.list",
-      "size": 1015,
-      "sha256": "966c97e50bb81aa724378072914ecfd7c9b734989d9b9d0af4d975a507b287a7"
+      "size": 1048,
+      "sha256": "c49ea17147bbcab44362d4f51254a23e78b1a37803922c1f7db7d9f0bec8501f"
     },
     {
       "path": "QuantumultX/Eduhk/Eduhk.list",
@@ -64790,7 +64790,7 @@
     {
       "path": "README.md",
       "size": 1233,
-      "sha256": "d53abb11bfaed0809aaf3946f26616dad21fc0b499105e7141e52e8f6ea9e990"
+      "sha256": "0109ffd784cbbc79409bf6927d7ba13c109f4bfdc0c2e4be388b389c9e5f01ef"
     },
     {
       "path": "Shadowrocket/115/115.list",
@@ -67439,8 +67439,8 @@
     },
     {
       "path": "Shadowrocket/EducationRu/EducationRu.list",
-      "size": 807,
-      "sha256": "778886574b01a4a91dc3ec5aaf2663012a3f70606935e9c27e772691ee432b77"
+      "size": 830,
+      "sha256": "76e8b4011760932319c3b547d6f73c98917da3a0f43b8f18aea46193b6601553"
     },
     {
       "path": "Shadowrocket/Eduhk/Eduhk.list",
@@ -79409,13 +79409,13 @@
     },
     {
       "path": "SingBox/EducationRu/EducationRu.json",
-      "size": 605,
-      "sha256": "b5fb921ceca0a569c31bf4feec907af72afdf87ca63f183cfd7d773a2fd5f506"
+      "size": 625,
+      "sha256": "e49e410f749b53b3005b76e4ac43924feba35cf144d66f9ae52ed1bfe517d455"
     },
     {
       "path": "SingBox/EducationRu/EducationRu.srs",
-      "size": 303,
-      "sha256": "d47a542ec99d3523a8fb9c592b8a8f9e00916f3b13d33de4fff70271c60fd7ba"
+      "size": 320,
+      "sha256": "a318ab2fd75814c370b7aa0551f8f0e23467c0fe8c7485bfa328aea9fcb2f2d1"
     },
     {
       "path": "SingBox/Eduhk/Eduhk.json",
@@ -95229,8 +95229,8 @@
     },
     {
       "path": "Stash/EducationRu/EducationRu.yaml",
-      "size": 900,
-      "sha256": "f6f46daf2564f205359f26d20a92484d1f4c46ea48d12b68c8fc0c515f16ce82"
+      "size": 927,
+      "sha256": "12cafc1458a10f87731c08a3820b982a9beff440532245839c032e99627071cf"
     },
     {
       "path": "Stash/Eduhk/Eduhk.yaml",
@@ -104544,8 +104544,8 @@
     },
     {
       "path": "Surge/EducationRu/EducationRu.list",
-      "size": 807,
-      "sha256": "778886574b01a4a91dc3ec5aaf2663012a3f70606935e9c27e772691ee432b77"
+      "size": 830,
+      "sha256": "76e8b4011760932319c3b547d6f73c98917da3a0f43b8f18aea46193b6601553"
     },
     {
       "path": "Surge/Eduhk/Eduhk.list",
@@ -111550,137 +111550,137 @@
     {
       "path": "index-0.md",
       "size": 32136,
-      "sha256": "65566646e4aa8792eba759b10576f803a409a6b3735a684996d0dd2ed3a4d6e8"
+      "sha256": "2e1162f711bd0bd8056eb32edf73047398c37a747346dfe815447c24336eca7b"
     },
     {
       "path": "index-A.md",
       "size": 126007,
-      "sha256": "53177827e80dc792eb22971f88ef75cd6907122bb680e9eeb5470c1b92de8c29"
+      "sha256": "18c06aa3957d6f738b2341ff3adb87c047902d16099df0dfe7215a1d36358d94"
     },
     {
       "path": "index-B.md",
       "size": 90295,
-      "sha256": "7a6f9a7ee0659113449c8a7b8b8e5254b6cb39edae79382f3e26299cc3a9e9cd"
+      "sha256": "749e13f2bddfa9c42da4e2c09d8bfe818ff233be79209ea4bd2a0fb6f10d496c"
     },
     {
       "path": "index-C.md",
       "size": 143518,
-      "sha256": "d32bfb911d4c1a9b0ea5f88656c469316bb0cb4d81619d144627889952fa09b2"
+      "sha256": "e3bf4705384a6d8a73f7805b135194d8169a1d19c0d0026bec96bb63324e0cc0"
     },
     {
       "path": "index-D.md",
       "size": 87216,
-      "sha256": "aaed23437986ab7be28d125fdab90e8b33e22e819dda37088ce8205d1d25146a"
+      "sha256": "c3c8af42524e1bdfe2804f23ad1e6eca14c213d86e8cac93536f55e81f5f6826"
     },
     {
       "path": "index-E.md",
       "size": 48734,
-      "sha256": "cb7db3484ea65c0c1e5c318cd1d8eda290c018c25005d37caa0689b9dd777baf"
+      "sha256": "28d2a6478e6b7866056a0f82f358fb373162e7ece8cf51e14c271c9a0380d078"
     },
     {
       "path": "index-F.md",
       "size": 74871,
-      "sha256": "f069819a8d7189e8461df65caba03af4637c39bdafee1aeaf2dc2e17e42afa9b"
+      "sha256": "6c8b546a5deb448d2997c4c2dcdd481cecd87de4ad76ee1935543c3b49bd781c"
     },
     {
       "path": "index-G.md",
       "size": 79948,
-      "sha256": "abec32f8857af90608f15e462e7e6d42d0a326557713a2377c82419bb4292e58"
+      "sha256": "9335173a7ed4a24653e1b508ccb5b5c9b4de164595d0825cbd76114aacbbcaa3"
     },
     {
       "path": "index-H.md",
       "size": 76050,
-      "sha256": "64f173575b73507b4403e3113f429e02ca5c983dabb410d7ae897985e2e21825"
+      "sha256": "c2643007ffebc9fb201142d0a17f87001c29b0fec621b700ee84c908564a8251"
     },
     {
       "path": "index-I.md",
       "size": 59024,
-      "sha256": "a11d4c779ed095475aaa58fc4a860fee961194bb5816442e60e87f2aa87f0b8b"
+      "sha256": "8b052f70a05c7fad28283d5d34cbd1ee2ea44e4494acc981f20b8a1394f5cc4c"
     },
     {
       "path": "index-J.md",
       "size": 32495,
-      "sha256": "d57e881956d04dca5e53071bbf154b391d0a6033a7865d27fda3be0b81497ef6"
+      "sha256": "8268a8b1445bbe2fb8407c1e047a060ef7b54bc09e258399220fd291cd433e11"
     },
     {
       "path": "index-K.md",
       "size": 44035,
-      "sha256": "ab7f3b914d8819c3fa31f1f0d66fbf2b6370beb48286b4ddfba5348452514f20"
+      "sha256": "484cf4c16b80a9848f83ce423cbd42324e0b67e983470dcb1587f35719cefe15"
     },
     {
       "path": "index-L.md",
       "size": 58378,
-      "sha256": "da397edbcc3702c12eb793fd5e0ff32dccf38607b0aaa11cb670a32104e63d21"
+      "sha256": "317e29bf1352bc425155bdd7aac3a6d57dc94d1ee1d1534afa108bcb67dabe63"
     },
     {
       "path": "index-M.md",
       "size": 106651,
-      "sha256": "faf65ce0a4babffe98327c72d05105c65bb0d14c98e6481b63009e64ca85fe46"
+      "sha256": "5992beca97fb7523e80ebb36814603fa0f08dcc36cccb3f547a9dc427608e433"
     },
     {
       "path": "index-N.md",
       "size": 64878,
-      "sha256": "2ede7faf9c36d8c8801e0c0789d2efc33f6f87bd193f446dd8aa3665d5e0f1a7"
+      "sha256": "b43a602e80916be75b0014f1b207ef7a1cf457bd923163e9edc63c76cb6b5846"
     },
     {
       "path": "index-O.md",
       "size": 42271,
-      "sha256": "c102ddbc130605434d8b60cc1c902d11172250109038ca014c0cc07c87e396ba"
+      "sha256": "0270ea5fc75815d49c763a104a66234606238a5e5e4245e5666eb829b549b29a"
     },
     {
       "path": "index-P.md",
       "size": 76326,
-      "sha256": "2d2e31adaaf01290203e0cf967a62e9a4331299bb0bc184c8698f045490d4709"
+      "sha256": "e3ac826dabc2224d925303636ceda13a74fef2aa0fc7e78299e3379691ddb279"
     },
     {
       "path": "index-Q.md",
       "size": 20623,
-      "sha256": "119263b18732d0c1ea0e1117a0995ff83fb856c22fb048f443e57d4954083c55"
+      "sha256": "fdf7bf4d5b175581e51923442c71369f982241b4d83b3c29c04ff8771f569e3b"
     },
     {
       "path": "index-R.md",
       "size": 43790,
-      "sha256": "de01a6d46cf66d2d5e254576257ee73dce14274b7fa457cd5652c179faca337e"
+      "sha256": "5c4a4903ca9c5bc7b56b02e8e74ab39a066cd434fb5ff461dc4190287acf31e8"
     },
     {
       "path": "index-S.md",
       "size": 145873,
-      "sha256": "5fe0467635f49eb9d774e3bf5082226b4e66a861ee2e20fcd396d41e5ae8b732"
+      "sha256": "fc523f35757da2f63ebcd33104d2ea0e12e853c74c965fc9456d5f50083b8ac9"
     },
     {
       "path": "index-T.md",
       "size": 109069,
-      "sha256": "6da7b2641e3d5c1987ad4c43e92781a738ce6e0feb1e98c13da4601f6f1205d3"
+      "sha256": "fd010bd222251202ce3b81de4a1455c9e8d3fea886f85d401ed47b2dd3a48296"
     },
     {
       "path": "index-U.md",
       "size": 25647,
-      "sha256": "5e8e62c153d36f5cf6af6009abf0484909353350dbff74384cd629634e1f4265"
+      "sha256": "45f42c701c22c1c7d7b01b574f96337ac87c20f24bfea03faa36226e0fd8adf7"
     },
     {
       "path": "index-V.md",
       "size": 38261,
-      "sha256": "25957653c738713681b1e1927fc98eb5ab3b5456d11f9cbb50b5e111a58f1e82"
+      "sha256": "d5fbff9629b047ed5a96d2c4736496535438cf65139c7c96cb98b57ea8024aef"
     },
     {
       "path": "index-W.md",
       "size": 56867,
-      "sha256": "a307ad03735648091660a8edd5e2bffa056a6b7a321e908c769e4a18cd469ace"
+      "sha256": "881e5e55b569fbdc4cc8b2c75fa0f62ac289c0fe054739ec622288e101eff37f"
     },
     {
       "path": "index-X.md",
       "size": 26704,
-      "sha256": "5fd8b56043fea6e99ded570fe5055121b4c18cb3f2709eeca1cdb8db8cd7aed4"
+      "sha256": "5d4f5b286da950a004ec7f6efbed1290575b60a9ef55d77fdc3f107a88d5c0a3"
     },
     {
       "path": "index-Y.md",
       "size": 30935,
-      "sha256": "26eed67677e7b2d4254a883af8cb44ec61f8f2791ccc7cc49f0c2c70a5e81496"
+      "sha256": "8f904e9c750685ff5e2458bb9da4573ad31bc69170d50771c3ccb71efa5faea0"
     },
     {
       "path": "index-Z.md",
       "size": 33924,
-      "sha256": "7f0dfd1c4ae6e7af412cd934e40bf6cffe2a15947b9615102615191969e493b7"
+      "sha256": "6ee921b6ac4c288cb6966ff98408859c0eea2ca5e630e44c5efc8b96a710bd9f"
     }
   ]
 }

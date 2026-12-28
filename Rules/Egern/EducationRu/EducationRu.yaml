@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯教育类域名
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
-# DOMAIN-SUFFIX: 21
-# TOTAL: 21
+# UPDATED: 2026-12-28
+# UPSTREAM: 2026-12-28
+# DOMAIN-SUFFIX: 22
+# TOTAL: 22
 # SOURCES: dlc
 
 domain_suffix_set:
@@ -18,6 +18,7 @@ domain_suffix_set:
   - mel.fm
   - melfm.ru
   - obr03.ru
+  - omgtu.ru
   - pishi-pravilno.ru
   - pravilno-pishem.ru
   - setevoygorodkrasnodar.ru
