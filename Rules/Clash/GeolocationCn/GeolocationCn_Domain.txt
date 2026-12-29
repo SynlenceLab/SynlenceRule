@@ -699,6 +699,12 @@
 +.allflow.cn
 +.allhistory.com
 +.alloyteam.com
++.allsaints.group
++.allsaints.site
++.allsaints.tv
++.allsaintsapp.cn
++.allsaintsm.com
++.allsaintsmusic.com
 +.allwinnertech.com
 +.allyes.com
 +.alookweb.com
@@ -813,6 +819,11 @@
 +.asklink.com
 +.asktug.com
 +.asmlink.cn
++.asofme.cn
++.asofme.com
++.asofone.cn
++.asofone.com
++.asofone.xyz
 +.astral-vector.com
 +.atatech.org
 +.atianqi.com
@@ -2448,6 +2459,7 @@
 +.doubanio.com
 +.doubao-dev.com
 +.doubao.com
++.doubao.link
 +.doubaoapps.com
 +.doubaocdn.com
 +.doubo03.com
@@ -4246,6 +4258,7 @@
 +.kcdnvip.com
 +.kcttpa.com
 +.kd100.com
++.kdgalaxy.com
 +.kdocs.cn
 +.kdslife.com
 +.ke.com
@@ -4925,6 +4938,7 @@
 +.mingyuanfund.com
 +.mingyuanyun.com
 +.minhangshi.com
++.minimax.cn
 +.minimaxi.com
 +.minitiao.com
 +.mioffice.cn
@@ -4970,6 +4984,7 @@
 +.modelarts-maas.cn
 +.modelarts-maas.com
 +.modelers.cn
++.modelscope.cn
 +.modernjs.cn
 +.modex.com.cn
 +.moedu.com
@@ -5589,6 +5604,7 @@
 +.qianuni.com
 +.qianwen.com
 +.qianwenai.com
++.qianwenaiapi.com
 +.qianxin.com
 +.qianxincdn.com
 +.qianxuecloud.com
@@ -6020,6 +6036,7 @@
 +.si12333.cn
 +.sichuanair.com
 +.sifou.com
++.siliconflow.cn
 +.simei8.com
 +.simuwang.com
 +.sina
@@ -6436,6 +6453,7 @@
 +.tencentcloudapi.com
 +.tencentcloudclub.com
 +.tencentcloudcr.com
++.tencentcloudmaas.com
 +.tencentcloudmarket.com
 +.tencentcloudns.com
 +.tencentcloudsec.com
@@ -6454,6 +6472,7 @@
 +.tencentelasticsearch.com
 +.tencentid.com
 +.tencentidentity.com
++.tencentmaas.com
 +.tencentmiying.com
 +.tencentmusic.com
 +.tencentproxy.com
@@ -7678,6 +7697,7 @@
 +.yinxiang.com
 +.yinyuetai.com
 +.yinzhaowang.com
++.yiqiaigc.com
 +.yiqianbao.com
 +.yiqifa.com
 +.yiqifa.org
@@ -8048,6 +8068,7 @@
 +.zjshulong.com
 +.zjstv.com
 +.zjxhedu.com
++.zjxingyun.xin
 +.zjytxd.cn
 +.zjytxp.cn
 +.zjzs.net

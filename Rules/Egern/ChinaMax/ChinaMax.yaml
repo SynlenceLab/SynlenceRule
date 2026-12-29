@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则全集（含 GeoIP）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108407
+# DOMAIN-SUFFIX: 108418
 # DOMAIN-WILDCARD: 1
 # IP-CIDR: 8018
 # IP-CIDR6: 7206
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 123677
+# TOTAL: 123688
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -10553,6 +10553,10 @@ domain_suffix_set:
   - allrace.com
   - allred.vip
   - allsafeip.com
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsm.com
   - allsaintsmusic.com
   - allschool.com
   - allschoolcdn.com
@@ -11798,6 +11802,9 @@ domain_suffix_set:
   - aso114.com
   - aso120.com
   - asoasm.com
+  - asofme.com
+  - asofone.com
+  - asofone.xyz
   - asosde.com
   - asosoaiid.com
   - asp168.com
@@ -28378,6 +28385,7 @@ domain_suffix_set:
   - doubanio.com
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubaozhidao.com
@@ -55177,6 +55185,7 @@ domain_suffix_set:
   - kdclub.net
   - kdcnu.com
   - kdf.ink
+  - kdgalaxy.com
   - kdgcsoft.com
   - kdhaf.com
   - kdhj-edu.net
@@ -71726,6 +71735,7 @@ domain_suffix_set:
   - qianwanku.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - qianxiangbank.com
   - qianxibj.net
   - qianximiye.com
@@ -85126,6 +85136,7 @@ domain_suffix_set:
   - tencentcloudipv6.com
   - tencentcloudlab.com
   - tencentcloudlive.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudmq.com
   - tencentcloudns.com

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-26
-# UPSTREAM: 2026-12-26
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8134
+# DOMAIN-SUFFIX: 8155
 # URL-REGEX: 3
-# TOTAL: 8151
+# TOTAL: 8172
 # SOURCES: dlc
 
 domain_set:
@@ -727,6 +727,12 @@ domain_suffix_set:
   - allflow.cn
   - allhistory.com
   - alloyteam.com
+  - allsaints.group
+  - allsaints.site
+  - allsaints.tv
+  - allsaintsapp.cn
+  - allsaintsm.com
+  - allsaintsmusic.com
   - allwinnertech.com
   - allyes.com
   - alookweb.com
@@ -841,6 +847,11 @@ domain_suffix_set:
   - asklink.com
   - asktug.com
   - asmlink.cn
+  - asofme.cn
+  - asofme.com
+  - asofone.cn
+  - asofone.com
+  - asofone.xyz
   - astral-vector.com
   - atatech.org
   - atianqi.com
@@ -2476,6 +2487,7 @@ domain_suffix_set:
   - doubanio.com
   - doubao-dev.com
   - doubao.com
+  - doubao.link
   - doubaoapps.com
   - doubaocdn.com
   - doubo03.com
@@ -4274,6 +4286,7 @@ domain_suffix_set:
   - kcdnvip.com
   - kcttpa.com
   - kd100.com
+  - kdgalaxy.com
   - kdocs.cn
   - kdslife.com
   - ke.com
@@ -4953,6 +4966,7 @@ domain_suffix_set:
   - mingyuanfund.com
   - mingyuanyun.com
   - minhangshi.com
+  - minimax.cn
   - minimaxi.com
   - minitiao.com
   - mioffice.cn
@@ -4998,6 +5012,7 @@ domain_suffix_set:
   - modelarts-maas.cn
   - modelarts-maas.com
   - modelers.cn
+  - modelscope.cn
   - modernjs.cn
   - modex.com.cn
   - moedu.com
@@ -5617,6 +5632,7 @@ domain_suffix_set:
   - qianuni.com
   - qianwen.com
   - qianwenai.com
+  - qianwenaiapi.com
   - qianxin.com
   - qianxincdn.com
   - qianxuecloud.com
@@ -6048,6 +6064,7 @@ domain_suffix_set:
   - si12333.cn
   - sichuanair.com
   - sifou.com
+  - siliconflow.cn
   - simei8.com
   - simuwang.com
   - sina
@@ -6464,6 +6481,7 @@ domain_suffix_set:
   - tencentcloudapi.com
   - tencentcloudclub.com
   - tencentcloudcr.com
+  - tencentcloudmaas.com
   - tencentcloudmarket.com
   - tencentcloudns.com
   - tencentcloudsec.com
@@ -6482,6 +6500,7 @@ domain_suffix_set:
   - tencentelasticsearch.com
   - tencentid.com
   - tencentidentity.com
+  - tencentmaas.com
   - tencentmiying.com
   - tencentmusic.com
   - tencentproxy.com
@@ -7706,6 +7725,7 @@ domain_suffix_set:
   - yinxiang.com
   - yinyuetai.com
   - yinzhaowang.com
+  - yiqiaigc.com
   - yiqianbao.com
   - yiqifa.com
   - yiqifa.org
@@ -8076,6 +8096,7 @@ domain_suffix_set:
   - zjshulong.com
   - zjstv.com
   - zjxhedu.com
+  - zjxingyun.xin
   - zjytxd.cn
   - zjytxp.cn
   - zjzs.net

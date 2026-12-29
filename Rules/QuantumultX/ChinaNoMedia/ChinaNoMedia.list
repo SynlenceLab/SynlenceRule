@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含流媒体）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 6
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108286
+# HOST-SUFFIX: 108297
 # HOST-WILDCARD: 1
 # IP-CIDR: 11
 # IP6-CIDR: 4
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 108343
+# TOTAL: 108354
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 HOST,api.blipsandchitz.me,ChinaNoMedia
@@ -10536,6 +10536,10 @@ HOST-SUFFIX,allptt.com,ChinaNoMedia
 HOST-SUFFIX,allrace.com,ChinaNoMedia
 HOST-SUFFIX,allred.vip,ChinaNoMedia
 HOST-SUFFIX,allsafeip.com,ChinaNoMedia
+HOST-SUFFIX,allsaints.group,ChinaNoMedia
+HOST-SUFFIX,allsaints.site,ChinaNoMedia
+HOST-SUFFIX,allsaints.tv,ChinaNoMedia
+HOST-SUFFIX,allsaintsm.com,ChinaNoMedia
 HOST-SUFFIX,allsaintsmusic.com,ChinaNoMedia
 HOST-SUFFIX,allschool.com,ChinaNoMedia
 HOST-SUFFIX,allschoolcdn.com,ChinaNoMedia
@@ -11779,6 +11783,9 @@ HOST-SUFFIX,aso100.com,ChinaNoMedia
 HOST-SUFFIX,aso114.com,ChinaNoMedia
 HOST-SUFFIX,aso120.com,ChinaNoMedia
 HOST-SUFFIX,asoasm.com,ChinaNoMedia
+HOST-SUFFIX,asofme.com,ChinaNoMedia
+HOST-SUFFIX,asofone.com,ChinaNoMedia
+HOST-SUFFIX,asofone.xyz,ChinaNoMedia
 HOST-SUFFIX,asosde.com,ChinaNoMedia
 HOST-SUFFIX,asosoaiid.com,ChinaNoMedia
 HOST-SUFFIX,asp168.com,ChinaNoMedia
@@ -28326,6 +28333,7 @@ HOST-SUFFIX,doubaninfo.com,ChinaNoMedia
 HOST-SUFFIX,doubanio.com,ChinaNoMedia
 HOST-SUFFIX,doubao-dev.com,ChinaNoMedia
 HOST-SUFFIX,doubao.com,ChinaNoMedia
+HOST-SUFFIX,doubao.link,ChinaNoMedia
 HOST-SUFFIX,doubaoapps.com,ChinaNoMedia
 HOST-SUFFIX,doubaocdn.com,ChinaNoMedia
 HOST-SUFFIX,doubaozhidao.com,ChinaNoMedia
@@ -55102,6 +55110,7 @@ HOST-SUFFIX,kdcloud.com,ChinaNoMedia
 HOST-SUFFIX,kdclub.net,ChinaNoMedia
 HOST-SUFFIX,kdcnu.com,ChinaNoMedia
 HOST-SUFFIX,kdf.ink,ChinaNoMedia
+HOST-SUFFIX,kdgalaxy.com,ChinaNoMedia
 HOST-SUFFIX,kdgcsoft.com,ChinaNoMedia
 HOST-SUFFIX,kdhaf.com,ChinaNoMedia
 HOST-SUFFIX,kdhj-edu.net,ChinaNoMedia
@@ -71631,6 +71640,7 @@ HOST-SUFFIX,qianwa.com,ChinaNoMedia
 HOST-SUFFIX,qianwanku.com,ChinaNoMedia
 HOST-SUFFIX,qianwen.com,ChinaNoMedia
 HOST-SUFFIX,qianwenai.com,ChinaNoMedia
+HOST-SUFFIX,qianwenaiapi.com,ChinaNoMedia
 HOST-SUFFIX,qianxiangbank.com,ChinaNoMedia
 HOST-SUFFIX,qianxibj.net,ChinaNoMedia
 HOST-SUFFIX,qianximiye.com,ChinaNoMedia
@@ -85021,6 +85031,7 @@ HOST-SUFFIX,tencentcloudga030.net,ChinaNoMedia
 HOST-SUFFIX,tencentcloudipv6.com,ChinaNoMedia
 HOST-SUFFIX,tencentcloudlab.com,ChinaNoMedia
 HOST-SUFFIX,tencentcloudlive.com,ChinaNoMedia
+HOST-SUFFIX,tencentcloudmaas.com,ChinaNoMedia
 HOST-SUFFIX,tencentcloudmarket.com,ChinaNoMedia
 HOST-SUFFIX,tencentcloudmq.com,ChinaNoMedia
 HOST-SUFFIX,tencentcloudns.com,ChinaNoMedia

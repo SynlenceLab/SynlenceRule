@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国AI类域名
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 2
-# HOST-SUFFIX: 138
-# TOTAL: 140
+# HOST-SUFFIX: 143
+# TOTAL: 145
 # SOURCES: dlc
 
 HOST,ai.zhaomi.cn,AiCn
@@ -52,6 +52,7 @@ HOST-SUFFIX,deepseeksvc.com,AiCn
 HOST-SUFFIX,diandianlife.top,AiCn
 HOST-SUFFIX,doubao-dev.com,AiCn
 HOST-SUFFIX,doubao.com,AiCn
+HOST-SUFFIX,doubao.link,AiCn
 HOST-SUFFIX,doubaoapps.com,AiCn
 HOST-SUFFIX,doubaocdn.com,AiCn
 HOST-SUFFIX,doudou.com,AiCn
@@ -94,7 +95,9 @@ HOST-SUFFIX,miaoda.cn,AiCn
 HOST-SUFFIX,miaoyanai.com,AiCn
 HOST-SUFFIX,mimo.mi.com,AiCn
 HOST-SUFFIX,mimo.xiaomi.com,AiCn
+HOST-SUFFIX,minimax.cn,AiCn
 HOST-SUFFIX,minimaxi.com,AiCn
+HOST-SUFFIX,modelscope.cn,AiCn
 HOST-SUFFIX,moonshot.cn,AiCn
 HOST-SUFFIX,myparallelstory.com,AiCn
 HOST-SUFFIX,n.cn,AiCn
@@ -108,6 +111,7 @@ HOST-SUFFIX,pixeldance.com,AiCn
 HOST-SUFFIX,qianwen.aliyun.com,AiCn
 HOST-SUFFIX,qianwen.com,AiCn
 HOST-SUFFIX,qianwenai.com,AiCn
+HOST-SUFFIX,qianwenaiapi.com,AiCn
 HOST-SUFFIX,rwkv.cn,AiCn
 HOST-SUFFIX,rwkv.com,AiCn
 HOST-SUFFIX,safeskill.cn,AiCn
@@ -118,6 +122,7 @@ HOST-SUFFIX,sensefoundry.cn,AiCn
 HOST-SUFFIX,sensenova.cn,AiCn
 HOST-SUFFIX,sensetime.com,AiCn
 HOST-SUFFIX,shunjing.xin,AiCn
+HOST-SUFFIX,siliconflow.cn,AiCn
 HOST-SUFFIX,skillhub.cn,AiCn
 HOST-SUFFIX,sleeplesshorizon.cn,AiCn
 HOST-SUFFIX,stepfun.com,AiCn

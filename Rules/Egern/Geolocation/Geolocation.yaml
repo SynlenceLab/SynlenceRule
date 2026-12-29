@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # DOMAIN: 139
-# DOMAIN-SUFFIX: 24164
-# URL-REGEX: 157
-# TOTAL: 24460
+# DOMAIN-SUFFIX: 24185
+# URL-REGEX: 158
+# TOTAL: 24482
 # SOURCES: dlc
 
 domain_set:
@@ -1453,6 +1453,7 @@ domain_suffix_set:
   - alienware.se
   - alienware.us
   - alive-project.com
+  - alive.bar
   - aliveipc.com
   - aliveitsm.com
   - aliveprofiler.com
@@ -15182,6 +15183,7 @@ domain_suffix_set:
   - namethatporn.com
   - namethatpornad.com
   - nan-net.com
+  - nano.org
   - nantobank.co.jp
   - naoconto.com
   - napiszex.com
@@ -18195,6 +18197,7 @@ domain_suffix_set:
   - regiongold.com
   - registerhulu.com
   - registeridm.com
+  - regprivate.ru
   - reiporno.com
   - relateiq.com
   - remirepo.net
@@ -19911,6 +19914,7 @@ domain_suffix_set:
   - starott.com
   - starp2p.com
   - starplus.com
+  - starrails.com
   - starship-ent.com
   - starsze.icu
   - start.com
@@ -19980,6 +19984,7 @@ domain_suffix_set:
   - steelbrick.com
   - steemit.com
   - steezylist.com
+  - stel.com
   - stellasora.global
   - stellasora.jp
   - stepdaughter.love
@@ -21426,6 +21431,7 @@ domain_suffix_set:
   - usvimosquito.com
   - usvimosquitoproject.com
   - utdstc.com
+  - utopia.cool
   - uug22.com
   - uug23.com
   - uug25.com
@@ -21466,6 +21472,7 @@ domain_suffix_set:
   - v0.dev
   - v2ex.co
   - v2ex.com
+  - v2ex.pro
   - v2fly.org
   - v2ph.com
   - v2ray.com
@@ -23960,11 +23967,16 @@ domain_suffix_set:
   - youtube.co.id
   - youtube.co.il
   - youtube.co.in
+  - youtube.co.it
   - youtube.co.jp
   - youtube.co.ke
   - youtube.co.kr
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.ni
+  - youtube.co.nl
   - youtube.co.nz
+  - youtube.co.rs
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -23982,6 +23994,7 @@ domain_suffix_set:
   - youtube.com.br
   - youtube.com.by
   - youtube.com.co
+  - youtube.com.cy
   - youtube.com.do
   - youtube.com.ec
   - youtube.com.ee
@@ -23995,6 +24008,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -24027,6 +24041,7 @@ domain_suffix_set:
   - youtube.cz
   - youtube.de
   - youtube.dk
+  - youtube.ec
   - youtube.ee
   - youtube.es
   - youtube.fi
@@ -24035,8 +24050,10 @@ domain_suffix_set:
   - youtube.gr
   - youtube.gt
   - youtube.hk
+  - youtube.hn
   - youtube.hr
   - youtube.hu
+  - youtube.id
   - youtube.ie
   - youtube.in
   - youtube.iq
@@ -24047,6 +24064,7 @@ domain_suffix_set:
   - youtube.kr
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -24088,6 +24106,7 @@ domain_suffix_set:
   - youtube.ug
   - youtube.uy
   - youtube.vn
+  - youtubebrandcast.com
   - youtubecisco.com
   - youtubeeducation.com
   - youtubefanfest.com
@@ -24100,6 +24119,8 @@ domain_suffix_set:
   - youtubego.in
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - youwuss.com
   - youx.xxx
   - youyu.services
@@ -24471,5 +24492,6 @@ url_regex_set:
   - "^https?://epicgames-download\\d\\.akamaized\\.net(?::\\d+)?(?:/|$)"
   - "^https?://ewcdn[0-9]+\\.nowe\\.com(?::\\d+)?(?:/|$)"
   - "^https?://hses[1-7]?\\.akamaized\\.net(?::\\d+)?(?:/|$)"
+  - "^https?://productionresultssa\\d+\\.blob\\.core\\.windows\\.net(?::\\d+)?(?:/|$)"
   - "^https?://r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.googlevideo\\.com(?::\\d+)?(?:/|$)"
   - "^https?://r+[0-9]+(---|\\.)sn-(2x3|ni5|j5o)\\w{5}\\.xn--ngstr-lra8j\\.com(?::\\d+)?(?:/|$)"
