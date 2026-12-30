@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 55
-# HOST-SUFFIX: 632
+# HOST-SUFFIX: 633
 # URL-REGEX: 2
-# TOTAL: 689
+# TOTAL: 690
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -99,6 +99,7 @@ HOST-SUFFIX,artixlinux.org,Dev
 HOST-SUFFIX,askubuntu.com,Dev
 HOST-SUFFIX,atom.io,Dev
 HOST-SUFFIX,atscaleconference.com,Dev
+HOST-SUFFIX,azurecr.cn,Dev
 HOST-SUFFIX,azurecr.io,Dev
 HOST-SUFFIX,badgen.net,Dev
 HOST-SUFFIX,bintray.com,Dev

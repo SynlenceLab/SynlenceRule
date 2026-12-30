@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 139
-# HOST-SUFFIX: 24185
+# HOST-SUFFIX: 24189
 # URL-REGEX: 158
-# TOTAL: 24482
+# TOTAL: 24486
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -9648,6 +9648,7 @@ HOST-SUFFIX,google-analytics.com,Geolocation
 HOST-SUFFIX,google-syndication.com,Geolocation
 HOST-SUFFIX,google.ad,Geolocation
 HOST-SUFFIX,google.ae,Geolocation
+HOST-SUFFIX,google.ai,Geolocation
 HOST-SUFFIX,google.al,Geolocation
 HOST-SUFFIX,google.am,Geolocation
 HOST-SUFFIX,google.as,Geolocation
@@ -11646,6 +11647,7 @@ HOST-SUFFIX,instawank.com,Geolocation
 HOST-SUFFIX,instgram.com,Geolocation
 HOST-SUFFIX,instituteofwar.org,Geolocation
 HOST-SUFFIX,insuyo.xyz,Geolocation
+HOST-SUFFIX,int-azure-api.net,Geolocation
 HOST-SUFFIX,intagram.com,Geolocation
 HOST-SUFFIX,intagrm.com,Geolocation
 HOST-SUFFIX,intc.com,Geolocation
@@ -22109,6 +22111,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Geolocation
 HOST-SUFFIX,vmwservices.com,Geolocation
 HOST-SUFFIX,vmwxw.com,Geolocation
 HOST-SUFFIX,vnanchoi.ca,Geolocation
+HOST-SUFFIX,vneshtbank.ru,Geolocation
 HOST-SUFFIX,vnware.net,Geolocation
 HOST-SUFFIX,voa.gov,Geolocation
 HOST-SUFFIX,voaafaanoromoo.com,Geolocation
@@ -22771,6 +22774,7 @@ HOST-SUFFIX,willyporn.com,Geolocation
 HOST-SUFFIX,wimpmusic.com,Geolocation
 HOST-SUFFIX,windows,Geolocation
 HOST-SUFFIX,windows-int.net,Geolocation
+HOST-SUFFIX,windows-ppe.net,Geolocation
 HOST-SUFFIX,windows.com,Geolocation
 HOST-SUFFIX,windows.net,Geolocation
 HOST-SUFFIX,windows.nl,Geolocation

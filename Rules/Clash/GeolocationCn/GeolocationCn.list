@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8155
-# TOTAL: 8169
+# DOMAIN-SUFFIX: 8163
+# TOTAL: 8177
 # SOURCES: dlc
 
 DOMAIN,account-cn.alibabacloud.com
@@ -594,6 +594,7 @@ DOMAIN-SUFFIX,aihst8.com
 DOMAIN-SUFFIX,aihuishou.com
 DOMAIN-SUFFIX,aiketour.com
 DOMAIN-SUFFIX,aiops.com
+DOMAIN-SUFFIX,aipage.cn
 DOMAIN-SUFFIX,aipage.com
 DOMAIN-SUFFIX,aipai.com
 DOMAIN-SUFFIX,aiqicha.cn
@@ -920,6 +921,7 @@ DOMAIN-SUFFIX,baidufree.com
 DOMAIN-SUFFIX,baidupan.com
 DOMAIN-SUFFIX,baidupcs.com
 DOMAIN-SUFFIX,baidustatic.com
+DOMAIN-SUFFIX,baiduyijian.com
 DOMAIN-SUFFIX,baiduyuncdn.cn
 DOMAIN-SUFFIX,baiduyuncdn.com
 DOMAIN-SUFFIX,baiduyuncdn.net
@@ -985,6 +987,7 @@ DOMAIN-SUFFIX,bce-cdn.cn
 DOMAIN-SUFFIX,bce-cdn.com
 DOMAIN-SUFFIX,bce-cdn.net
 DOMAIN-SUFFIX,bcebos.com
+DOMAIN-SUFFIX,bcehost.com
 DOMAIN-SUFFIX,bcelive.com
 DOMAIN-SUFFIX,bcfmglobal.com
 DOMAIN-SUFFIX,bcvbw.com
@@ -1446,6 +1449,7 @@ DOMAIN-SUFFIX,cczq.com
 DOMAIN-SUFFIX,cczq.net
 DOMAIN-SUFFIX,cd120.com
 DOMAIN-SUFFIX,cd120.info
+DOMAIN-SUFFIX,cddyjy.com
 DOMAIN-SUFFIX,cdkeynogap.com
 DOMAIN-SUFFIX,cdn-go.cn
 DOMAIN-SUFFIX,cdn20.com
@@ -1624,6 +1628,7 @@ DOMAIN-SUFFIX,cg3da.com
 DOMAIN-SUFFIX,cgames.com
 DOMAIN-SUFFIX,cgbchina.com.cn
 DOMAIN-SUFFIX,cgigc.com.cn
+DOMAIN-SUFFIX,cgsan.com
 DOMAIN-SUFFIX,cgws.com
 DOMAIN-SUFFIX,cgyouxi.com
 DOMAIN-SUFFIX,ch.com
@@ -1963,6 +1968,7 @@ DOMAIN-SUFFIX,cmpay.com
 DOMAIN-SUFFIX,cmread.com
 DOMAIN-SUFFIX,cmvideo.cn
 DOMAIN-SUFFIX,cn-beijing.aliyuncs.com
+DOMAIN-SUFFIX,cn-beijing.maas.aliyuncs.com
 DOMAIN-SUFFIX,cn-chengdu.aliyuncs.com
 DOMAIN-SUFFIX,cn-guangzhou.aliyuncs.com
 DOMAIN-SUFFIX,cn-hangzhou.aliyuncs.com
@@ -2216,6 +2222,7 @@ DOMAIN-SUFFIX,cyctapp.com
 DOMAIN-SUFFIX,cydiabc.top
 DOMAIN-SUFFIX,cyol.com
 DOMAIN-SUFFIX,cyol.net
+DOMAIN-SUFFIX,cysuo.com
 DOMAIN-SUFFIX,cyts.com
 DOMAIN-SUFFIX,cytxl.com.cn
 DOMAIN-SUFFIX,cyzone.cn
@@ -2254,6 +2261,7 @@ DOMAIN-SUFFIX,daogou.ai
 DOMAIN-SUFFIX,daojia.com
 DOMAIN-SUFFIX,daotudashi.com
 DOMAIN-SUFFIX,daovoice.io
+DOMAIN-SUFFIX,dashscope.aliyuncs.com
 DOMAIN-SUFFIX,datacon.org.cn
 DOMAIN-SUFFIX,dataeye.com
 DOMAIN-SUFFIX,datasea.cn

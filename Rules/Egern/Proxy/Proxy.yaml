@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 全部需代理的域名与 IP 规则
-# UPDATED: 2026-12-27
-# UPSTREAM: 2026-12-27
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 103
 # DOMAIN-KEYWORD: 22
-# DOMAIN-SUFFIX: 29271
+# DOMAIN-SUFFIX: 29294
 # IP-CIDR: 96
 # IP-CIDR6: 4
 # USER-AGENT: 8
-# TOTAL: 29504
+# TOTAL: 29527
 # SOURCES: fork, handmade, loyalsoldier, quixoticheart
 
 no_resolve: true
@@ -13779,6 +13779,7 @@ domain_suffix_set:
   - instituteofwar.org
   - instructables.com
   - insuyo.xyz
+  - int-azure-api.net
   - intagram.com
   - intagrm.com
   - intc.com
@@ -18029,6 +18030,7 @@ domain_suffix_set:
   - namgyalmonastery.org
   - namu.wiki
   - nan-net.com
+  - nano.org
   - nanopool.org
   - nantobank.co.jp
   - nanyang.com
@@ -21622,6 +21624,7 @@ domain_suffix_set:
   - regiongold.com
   - registerhulu.com
   - registeridm.com
+  - regprivate.ru
   - reimu.net
   - reiporno.com
   - relateiq.com
@@ -23723,6 +23726,7 @@ domain_suffix_set:
   - starott.com
   - starp2p.com
   - starplus.com
+  - starrails.com
   - starship-ent.com
   - starsze.icu
   - start.com
@@ -23799,6 +23803,7 @@ domain_suffix_set:
   - steezylist.com
   - steganos.com
   - steganos.net
+  - stel.com
   - stellasora.global
   - stellasora.jp
   - stepchina.com
@@ -25948,6 +25953,7 @@ domain_suffix_set:
   - usvimosquito.com
   - usvimosquitoproject.com
   - utdstc.com
+  - utopia.cool
   - utopianpal.com
   - uu-gg.com
   - uug22.com
@@ -26012,6 +26018,7 @@ domain_suffix_set:
   - v2.hysteria.network
   - v2ex.co
   - v2ex.com
+  - v2ex.pro
   - v2fly.org
   - v2mm.tech
   - v2ph.com
@@ -26698,6 +26705,7 @@ domain_suffix_set:
   - vmwservices.com
   - vmwxw.com
   - vnanchoi.ca
+  - vneshtbank.ru
   - vnet.link
   - vnware.net
   - voa.gov
@@ -27541,6 +27549,7 @@ domain_suffix_set:
   - wimpmusic.com
   - windows
   - windows-int.net
+  - windows-ppe.net
   - windows.com
   - windows.net
   - windows.nl
@@ -28937,11 +28946,16 @@ domain_suffix_set:
   - youtube.co.id
   - youtube.co.il
   - youtube.co.in
+  - youtube.co.it
   - youtube.co.jp
   - youtube.co.ke
   - youtube.co.kr
   - youtube.co.ma
+  - youtube.co.me
+  - youtube.co.ni
+  - youtube.co.nl
   - youtube.co.nz
+  - youtube.co.rs
   - youtube.co.th
   - youtube.co.tz
   - youtube.co.ug
@@ -28959,6 +28973,7 @@ domain_suffix_set:
   - youtube.com.br
   - youtube.com.by
   - youtube.com.co
+  - youtube.com.cy
   - youtube.com.do
   - youtube.com.ec
   - youtube.com.ee
@@ -28972,6 +28987,7 @@ domain_suffix_set:
   - youtube.com.hr
   - youtube.com.jm
   - youtube.com.jo
+  - youtube.com.kh
   - youtube.com.kw
   - youtube.com.lb
   - youtube.com.lv
@@ -29004,6 +29020,7 @@ domain_suffix_set:
   - youtube.cz
   - youtube.de
   - youtube.dk
+  - youtube.ec
   - youtube.ee
   - youtube.es
   - youtube.fi
@@ -29012,8 +29029,10 @@ domain_suffix_set:
   - youtube.gr
   - youtube.gt
   - youtube.hk
+  - youtube.hn
   - youtube.hr
   - youtube.hu
+  - youtube.id
   - youtube.ie
   - youtube.in
   - youtube.iq
@@ -29024,6 +29043,7 @@ domain_suffix_set:
   - youtube.kr
   - youtube.kz
   - youtube.la
+  - youtube.li
   - youtube.lk
   - youtube.lt
   - youtube.lu
@@ -29065,6 +29085,7 @@ domain_suffix_set:
   - youtube.ug
   - youtube.uy
   - youtube.vn
+  - youtubebrandcast.com
   - youtubecisco.com
   - youtubecn.com
   - youtubeeducation.com
@@ -29078,6 +29099,8 @@ domain_suffix_set:
   - youtubego.in
   - youtubekids.com
   - youtubemobilesupport.com
+  - youtubemusic.com
+  - youtubetv.com
   - youversion.com
   - youversionapi.com
   - youwin.com

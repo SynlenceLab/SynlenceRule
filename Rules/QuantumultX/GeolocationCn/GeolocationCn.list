@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 14
-# HOST-SUFFIX: 8155
+# HOST-SUFFIX: 8163
 # URL-REGEX: 3
-# TOTAL: 8172
+# TOTAL: 8180
 # SOURCES: dlc
 
 HOST,account-cn.alibabacloud.com,GeolocationCn
@@ -595,6 +595,7 @@ HOST-SUFFIX,aihst8.com,GeolocationCn
 HOST-SUFFIX,aihuishou.com,GeolocationCn
 HOST-SUFFIX,aiketour.com,GeolocationCn
 HOST-SUFFIX,aiops.com,GeolocationCn
+HOST-SUFFIX,aipage.cn,GeolocationCn
 HOST-SUFFIX,aipage.com,GeolocationCn
 HOST-SUFFIX,aipai.com,GeolocationCn
 HOST-SUFFIX,aiqicha.cn,GeolocationCn
@@ -921,6 +922,7 @@ HOST-SUFFIX,baidufree.com,GeolocationCn
 HOST-SUFFIX,baidupan.com,GeolocationCn
 HOST-SUFFIX,baidupcs.com,GeolocationCn
 HOST-SUFFIX,baidustatic.com,GeolocationCn
+HOST-SUFFIX,baiduyijian.com,GeolocationCn
 HOST-SUFFIX,baiduyuncdn.cn,GeolocationCn
 HOST-SUFFIX,baiduyuncdn.com,GeolocationCn
 HOST-SUFFIX,baiduyuncdn.net,GeolocationCn
@@ -986,6 +988,7 @@ HOST-SUFFIX,bce-cdn.cn,GeolocationCn
 HOST-SUFFIX,bce-cdn.com,GeolocationCn
 HOST-SUFFIX,bce-cdn.net,GeolocationCn
 HOST-SUFFIX,bcebos.com,GeolocationCn
+HOST-SUFFIX,bcehost.com,GeolocationCn
 HOST-SUFFIX,bcelive.com,GeolocationCn
 HOST-SUFFIX,bcfmglobal.com,GeolocationCn
 HOST-SUFFIX,bcvbw.com,GeolocationCn
@@ -1447,6 +1450,7 @@ HOST-SUFFIX,cczq.com,GeolocationCn
 HOST-SUFFIX,cczq.net,GeolocationCn
 HOST-SUFFIX,cd120.com,GeolocationCn
 HOST-SUFFIX,cd120.info,GeolocationCn
+HOST-SUFFIX,cddyjy.com,GeolocationCn
 HOST-SUFFIX,cdkeynogap.com,GeolocationCn
 HOST-SUFFIX,cdn-go.cn,GeolocationCn
 HOST-SUFFIX,cdn20.com,GeolocationCn
@@ -1625,6 +1629,7 @@ HOST-SUFFIX,cg3da.com,GeolocationCn
 HOST-SUFFIX,cgames.com,GeolocationCn
 HOST-SUFFIX,cgbchina.com.cn,GeolocationCn
 HOST-SUFFIX,cgigc.com.cn,GeolocationCn
+HOST-SUFFIX,cgsan.com,GeolocationCn
 HOST-SUFFIX,cgws.com,GeolocationCn
 HOST-SUFFIX,cgyouxi.com,GeolocationCn
 HOST-SUFFIX,ch.com,GeolocationCn
@@ -1964,6 +1969,7 @@ HOST-SUFFIX,cmpay.com,GeolocationCn
 HOST-SUFFIX,cmread.com,GeolocationCn
 HOST-SUFFIX,cmvideo.cn,GeolocationCn
 HOST-SUFFIX,cn-beijing.aliyuncs.com,GeolocationCn
+HOST-SUFFIX,cn-beijing.maas.aliyuncs.com,GeolocationCn
 HOST-SUFFIX,cn-chengdu.aliyuncs.com,GeolocationCn
 HOST-SUFFIX,cn-guangzhou.aliyuncs.com,GeolocationCn
 HOST-SUFFIX,cn-hangzhou.aliyuncs.com,GeolocationCn
@@ -2217,6 +2223,7 @@ HOST-SUFFIX,cyctapp.com,GeolocationCn
 HOST-SUFFIX,cydiabc.top,GeolocationCn
 HOST-SUFFIX,cyol.com,GeolocationCn
 HOST-SUFFIX,cyol.net,GeolocationCn
+HOST-SUFFIX,cysuo.com,GeolocationCn
 HOST-SUFFIX,cyts.com,GeolocationCn
 HOST-SUFFIX,cytxl.com.cn,GeolocationCn
 HOST-SUFFIX,cyzone.cn,GeolocationCn
@@ -2255,6 +2262,7 @@ HOST-SUFFIX,daogou.ai,GeolocationCn
 HOST-SUFFIX,daojia.com,GeolocationCn
 HOST-SUFFIX,daotudashi.com,GeolocationCn
 HOST-SUFFIX,daovoice.io,GeolocationCn
+HOST-SUFFIX,dashscope.aliyuncs.com,GeolocationCn
 HOST-SUFFIX,datacon.org.cn,GeolocationCn
 HOST-SUFFIX,dataeye.com,GeolocationCn
 HOST-SUFFIX,datasea.cn,GeolocationCn

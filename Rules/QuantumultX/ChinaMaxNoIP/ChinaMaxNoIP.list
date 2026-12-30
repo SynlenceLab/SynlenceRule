@@ -2,15 +2,15 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含 IP 规则）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 6
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108418
+# HOST-SUFFIX: 108425
 # HOST-WILDCARD: 1
 # URL-REGEX: 3
 # USER-AGENT: 31
-# TOTAL: 108464
+# TOTAL: 108471
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 HOST,api.blipsandchitz.me,ChinaMaxNoIP
@@ -12670,6 +12670,7 @@ HOST-SUFFIX,baiduwebgame.com,ChinaMaxNoIP
 HOST-SUFFIX,baiduxiaodai.com,ChinaMaxNoIP
 HOST-SUFFIX,baiduxiaoshuo.com,ChinaMaxNoIP
 HOST-SUFFIX,baiduyangguang.org,ChinaMaxNoIP
+HOST-SUFFIX,baiduyijian.com,ChinaMaxNoIP
 HOST-SUFFIX,baiduyun.com,ChinaMaxNoIP
 HOST-SUFFIX,baiduyun.wiki,ChinaMaxNoIP
 HOST-SUFFIX,baiduyuncdn.com,ChinaMaxNoIP
@@ -18043,6 +18044,7 @@ HOST-SUFFIX,cddq120.com,ChinaMaxNoIP
 HOST-SUFFIX,cddscj.com,ChinaMaxNoIP
 HOST-SUFFIX,cddsgk.com,ChinaMaxNoIP
 HOST-SUFFIX,cddwlkj.com,ChinaMaxNoIP
+HOST-SUFFIX,cddyjy.com,ChinaMaxNoIP
 HOST-SUFFIX,cdeaa.com,ChinaMaxNoIP
 HOST-SUFFIX,cdedu.com,ChinaMaxNoIP
 HOST-SUFFIX,cdeledu.com,ChinaMaxNoIP
@@ -18777,6 +18779,7 @@ HOST-SUFFIX,cgreentown.com,ChinaMaxNoIP
 HOST-SUFFIX,cgris.net,ChinaMaxNoIP
 HOST-SUFFIX,cgrpark.com,ChinaMaxNoIP
 HOST-SUFFIX,cgrzzl.com,ChinaMaxNoIP
+HOST-SUFFIX,cgsan.com,ChinaMaxNoIP
 HOST-SUFFIX,cgsec.com,ChinaMaxNoIP
 HOST-SUFFIX,cgsfusion.com,ChinaMaxNoIP
 HOST-SUFFIX,cgsoft.net,ChinaMaxNoIP
@@ -25219,6 +25222,7 @@ HOST-SUFFIX,cyrx.com,ChinaMaxNoIP
 HOST-SUFFIX,cys.world,ChinaMaxNoIP
 HOST-SUFFIX,cysq.com,ChinaMaxNoIP
 HOST-SUFFIX,cystool.com,ChinaMaxNoIP
+HOST-SUFFIX,cysuo.com,ChinaMaxNoIP
 HOST-SUFFIX,cyswkj.com,ChinaMaxNoIP
 HOST-SUFFIX,cyswxa.com,ChinaMaxNoIP
 HOST-SUFFIX,cysy-cn.com,ChinaMaxNoIP
@@ -59938,6 +59942,7 @@ HOST-SUFFIX,loushi.com,ChinaMaxNoIP
 HOST-SUFFIX,lousj.com,ChinaMaxNoIP
 HOST-SUFFIX,lousw.com,ChinaMaxNoIP
 HOST-SUFFIX,louyue.com,ChinaMaxNoIP
+HOST-SUFFIX,lovart.ai,ChinaMaxNoIP
 HOST-SUFFIX,lovcuty.com,ChinaMaxNoIP
 HOST-SUFFIX,love-freedom.com,ChinaMaxNoIP
 HOST-SUFFIX,love-math-edu.com,ChinaMaxNoIP
@@ -62565,6 +62570,7 @@ HOST-SUFFIX,mengsang.com,ChinaMaxNoIP
 HOST-SUFFIX,mengso.com,ChinaMaxNoIP
 HOST-SUFFIX,mengte.online,ChinaMaxNoIP
 HOST-SUFFIX,mengtian.com,ChinaMaxNoIP
+HOST-SUFFIX,mengtuoshi.wang,ChinaMaxNoIP
 HOST-SUFFIX,mengxiang.com,ChinaMaxNoIP
 HOST-SUFFIX,mengxiangeka.com,ChinaMaxNoIP
 HOST-SUFFIX,mengxintianxia.com,ChinaMaxNoIP
@@ -72650,6 +72656,7 @@ HOST-SUFFIX,qq.do,ChinaMaxNoIP
 HOST-SUFFIX,qq.md,ChinaMaxNoIP
 HOST-SUFFIX,qq.net,ChinaMaxNoIP
 HOST-SUFFIX,qq.travel,ChinaMaxNoIP
+HOST-SUFFIX,qq.wang,ChinaMaxNoIP
 HOST-SUFFIX,qq.zone,ChinaMaxNoIP
 HOST-SUFFIX,qq11999.com,ChinaMaxNoIP
 HOST-SUFFIX,qq123.xin,ChinaMaxNoIP
@@ -88112,6 +88119,7 @@ HOST-SUFFIX,txgirl1.com,ChinaMaxNoIP
 HOST-SUFFIX,txgirl2.com,ChinaMaxNoIP
 HOST-SUFFIX,txhttpdns.net,ChinaMaxNoIP
 HOST-SUFFIX,txhy1699.com,ChinaMaxNoIP
+HOST-SUFFIX,txidc.wang,ChinaMaxNoIP
 HOST-SUFFIX,txie.club,ChinaMaxNoIP
 HOST-SUFFIX,txitech.com,ChinaMaxNoIP
 HOST-SUFFIX,txjhqh.com,ChinaMaxNoIP
@@ -90799,7 +90807,6 @@ HOST-SUFFIX,wanfucc.com,ChinaMaxNoIP
 HOST-SUFFIX,wanfudaluye.com,ChinaMaxNoIP
 HOST-SUFFIX,wanfukang.cc,ChinaMaxNoIP
 HOST-SUFFIX,wanfuqianqiu.com,ChinaMaxNoIP
-HOST-SUFFIX,wang,ChinaMaxNoIP
 HOST-SUFFIX,wang-li.com,ChinaMaxNoIP
 HOST-SUFFIX,wang-nan.com,ChinaMaxNoIP
 HOST-SUFFIX,wang-russell.cc,ChinaMaxNoIP

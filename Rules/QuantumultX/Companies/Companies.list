@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 53
-# HOST-SUFFIX: 7537
+# HOST-SUFFIX: 7541
 # URL-REGEX: 7
-# TOTAL: 7597
+# TOTAL: 7601
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -1234,6 +1234,7 @@ HOST-SUFFIX,azurecosmosdb.info,Companies
 HOST-SUFFIX,azurecosmosdb.net,Companies
 HOST-SUFFIX,azurecr-test.cn,Companies
 HOST-SUFFIX,azurecr.cn,Companies
+HOST-SUFFIX,azurecr.io,Companies
 HOST-SUFFIX,azuredatabricks.net,Companies
 HOST-SUFFIX,azuredevopslaunch.com,Companies
 HOST-SUFFIX,azuredigitaltwin.com,Companies
@@ -3377,6 +3378,7 @@ HOST-SUFFIX,google-analytics.com,Companies
 HOST-SUFFIX,google-syndication.com,Companies
 HOST-SUFFIX,google.ad,Companies
 HOST-SUFFIX,google.ae,Companies
+HOST-SUFFIX,google.ai,Companies
 HOST-SUFFIX,google.al,Companies
 HOST-SUFFIX,google.am,Companies
 HOST-SUFFIX,google.as,Companies
@@ -4169,6 +4171,7 @@ HOST-SUFFIX,instanttelegram.com,Companies
 HOST-SUFFIX,instaplayer.net,Companies
 HOST-SUFFIX,instastyle.tv,Companies
 HOST-SUFFIX,instgram.com,Companies
+HOST-SUFFIX,int-azure-api.net,Companies
 HOST-SUFFIX,intagram.com,Companies
 HOST-SUFFIX,intagrm.com,Companies
 HOST-SUFFIX,intc.com,Companies
@@ -6967,6 +6970,7 @@ HOST-SUFFIX,wifi-mx.com,Companies
 HOST-SUFFIX,wifiman.com,Companies
 HOST-SUFFIX,windows,Companies
 HOST-SUFFIX,windows-int.net,Companies
+HOST-SUFFIX,windows-ppe.net,Companies
 HOST-SUFFIX,windows.com,Companies
 HOST-SUFFIX,windows.net,Companies
 HOST-SUFFIX,windows.nl,Companies

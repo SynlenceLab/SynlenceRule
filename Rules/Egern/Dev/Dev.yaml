@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 55
-# DOMAIN-SUFFIX: 632
+# DOMAIN-SUFFIX: 633
 # URL-REGEX: 2
-# TOTAL: 689
+# TOTAL: 690
 # SOURCES: dlc
 
 domain_set:
@@ -101,6 +101,7 @@ domain_suffix_set:
   - askubuntu.com
   - atom.io
   - atscaleconference.com
+  - azurecr.cn
   - azurecr.io
   - badgen.net
   - bintray.com

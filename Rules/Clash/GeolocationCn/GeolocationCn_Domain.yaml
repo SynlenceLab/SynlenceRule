@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国地理位置类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 14
-# DOMAIN-SUFFIX: 8155
-# TOTAL: 8169
+# DOMAIN-SUFFIX: 8163
+# TOTAL: 8177
 # SOURCES: dlc
 
 payload:
@@ -595,6 +595,7 @@ payload:
   - '+.aihuishou.com'
   - '+.aiketour.com'
   - '+.aiops.com'
+  - '+.aipage.cn'
   - '+.aipage.com'
   - '+.aipai.com'
   - '+.aiqicha.cn'
@@ -921,6 +922,7 @@ payload:
   - '+.baidupan.com'
   - '+.baidupcs.com'
   - '+.baidustatic.com'
+  - '+.baiduyijian.com'
   - '+.baiduyuncdn.cn'
   - '+.baiduyuncdn.com'
   - '+.baiduyuncdn.net'
@@ -986,6 +988,7 @@ payload:
   - '+.bce-cdn.com'
   - '+.bce-cdn.net'
   - '+.bcebos.com'
+  - '+.bcehost.com'
   - '+.bcelive.com'
   - '+.bcfmglobal.com'
   - '+.bcvbw.com'
@@ -1447,6 +1450,7 @@ payload:
   - '+.cczq.net'
   - '+.cd120.com'
   - '+.cd120.info'
+  - '+.cddyjy.com'
   - '+.cdkeynogap.com'
   - '+.cdn-go.cn'
   - '+.cdn20.com'
@@ -1625,6 +1629,7 @@ payload:
   - '+.cgames.com'
   - '+.cgbchina.com.cn'
   - '+.cgigc.com.cn'
+  - '+.cgsan.com'
   - '+.cgws.com'
   - '+.cgyouxi.com'
   - '+.ch.com'
@@ -1964,6 +1969,7 @@ payload:
   - '+.cmread.com'
   - '+.cmvideo.cn'
   - '+.cn-beijing.aliyuncs.com'
+  - '+.cn-beijing.maas.aliyuncs.com'
   - '+.cn-chengdu.aliyuncs.com'
   - '+.cn-guangzhou.aliyuncs.com'
   - '+.cn-hangzhou.aliyuncs.com'
@@ -2217,6 +2223,7 @@ payload:
   - '+.cydiabc.top'
   - '+.cyol.com'
   - '+.cyol.net'
+  - '+.cysuo.com'
   - '+.cyts.com'
   - '+.cytxl.com.cn'
   - '+.cyzone.cn'
@@ -2255,6 +2262,7 @@ payload:
   - '+.daojia.com'
   - '+.daotudashi.com'
   - '+.daovoice.io'
+  - '+.dashscope.aliyuncs.com'
   - '+.datacon.org.cn'
   - '+.dataeye.com'
   - '+.datasea.cn'

@@ -12649,6 +12649,7 @@
 +.baiduxiaodai.com
 +.baiduxiaoshuo.com
 +.baiduyangguang.org
++.baiduyijian.com
 +.baiduyun.com
 +.baiduyun.wiki
 +.baiduyuncdn.com
@@ -18022,6 +18023,7 @@
 +.cddscj.com
 +.cddsgk.com
 +.cddwlkj.com
++.cddyjy.com
 +.cdeaa.com
 +.cdedu.com
 +.cdeledu.com
@@ -18756,6 +18758,7 @@
 +.cgris.net
 +.cgrpark.com
 +.cgrzzl.com
++.cgsan.com
 +.cgsec.com
 +.cgsfusion.com
 +.cgsoft.net
@@ -25198,6 +25201,7 @@
 +.cys.world
 +.cysq.com
 +.cystool.com
++.cysuo.com
 +.cyswkj.com
 +.cyswxa.com
 +.cysy-cn.com
@@ -59917,6 +59921,7 @@
 +.lousj.com
 +.lousw.com
 +.louyue.com
++.lovart.ai
 +.lovcuty.com
 +.love-freedom.com
 +.love-math-edu.com
@@ -62544,6 +62549,7 @@
 +.mengso.com
 +.mengte.online
 +.mengtian.com
++.mengtuoshi.wang
 +.mengxiang.com
 +.mengxiangeka.com
 +.mengxintianxia.com
@@ -72629,6 +72635,7 @@
 +.qq.md
 +.qq.net
 +.qq.travel
++.qq.wang
 +.qq.zone
 +.qq11999.com
 +.qq123.xin
@@ -88091,6 +88098,7 @@
 +.txgirl2.com
 +.txhttpdns.net
 +.txhy1699.com
++.txidc.wang
 +.txie.club
 +.txitech.com
 +.txjhqh.com
@@ -90778,7 +90786,6 @@
 +.wanfudaluye.com
 +.wanfukang.cc
 +.wanfuqianqiu.com
-+.wang
 +.wang-li.com
 +.wang-nan.com
 +.wang-russell.cc

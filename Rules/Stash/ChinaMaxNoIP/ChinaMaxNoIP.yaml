@@ -2,14 +2,14 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名（不含 IP 规则）
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # DOMAIN: 6
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 108418
+# DOMAIN-SUFFIX: 108425
 # DOMAIN-WILDCARD: 1
 # USER-AGENT: 31
-# TOTAL: 108461
+# TOTAL: 108468
 # SOURCES: acl4ssr, dlc, fork, handmade, loyalsoldier, quixoticheart
 
 payload:
@@ -12670,6 +12670,7 @@ payload:
   - DOMAIN-SUFFIX,baiduxiaodai.com
   - DOMAIN-SUFFIX,baiduxiaoshuo.com
   - DOMAIN-SUFFIX,baiduyangguang.org
+  - DOMAIN-SUFFIX,baiduyijian.com
   - DOMAIN-SUFFIX,baiduyun.com
   - DOMAIN-SUFFIX,baiduyun.wiki
   - DOMAIN-SUFFIX,baiduyuncdn.com
@@ -18043,6 +18044,7 @@ payload:
   - DOMAIN-SUFFIX,cddscj.com
   - DOMAIN-SUFFIX,cddsgk.com
   - DOMAIN-SUFFIX,cddwlkj.com
+  - DOMAIN-SUFFIX,cddyjy.com
   - DOMAIN-SUFFIX,cdeaa.com
   - DOMAIN-SUFFIX,cdedu.com
   - DOMAIN-SUFFIX,cdeledu.com
@@ -18777,6 +18779,7 @@ payload:
   - DOMAIN-SUFFIX,cgris.net
   - DOMAIN-SUFFIX,cgrpark.com
   - DOMAIN-SUFFIX,cgrzzl.com
+  - DOMAIN-SUFFIX,cgsan.com
   - DOMAIN-SUFFIX,cgsec.com
   - DOMAIN-SUFFIX,cgsfusion.com
   - DOMAIN-SUFFIX,cgsoft.net
@@ -25219,6 +25222,7 @@ payload:
   - DOMAIN-SUFFIX,cys.world
   - DOMAIN-SUFFIX,cysq.com
   - DOMAIN-SUFFIX,cystool.com
+  - DOMAIN-SUFFIX,cysuo.com
   - DOMAIN-SUFFIX,cyswkj.com
   - DOMAIN-SUFFIX,cyswxa.com
   - DOMAIN-SUFFIX,cysy-cn.com
@@ -59938,6 +59942,7 @@ payload:
   - DOMAIN-SUFFIX,lousj.com
   - DOMAIN-SUFFIX,lousw.com
   - DOMAIN-SUFFIX,louyue.com
+  - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lovcuty.com
   - DOMAIN-SUFFIX,love-freedom.com
   - DOMAIN-SUFFIX,love-math-edu.com
@@ -62565,6 +62570,7 @@ payload:
   - DOMAIN-SUFFIX,mengso.com
   - DOMAIN-SUFFIX,mengte.online
   - DOMAIN-SUFFIX,mengtian.com
+  - DOMAIN-SUFFIX,mengtuoshi.wang
   - DOMAIN-SUFFIX,mengxiang.com
   - DOMAIN-SUFFIX,mengxiangeka.com
   - DOMAIN-SUFFIX,mengxintianxia.com
@@ -72650,6 +72656,7 @@ payload:
   - DOMAIN-SUFFIX,qq.md
   - DOMAIN-SUFFIX,qq.net
   - DOMAIN-SUFFIX,qq.travel
+  - DOMAIN-SUFFIX,qq.wang
   - DOMAIN-SUFFIX,qq.zone
   - DOMAIN-SUFFIX,qq11999.com
   - DOMAIN-SUFFIX,qq123.xin
@@ -88112,6 +88119,7 @@ payload:
   - DOMAIN-SUFFIX,txgirl2.com
   - DOMAIN-SUFFIX,txhttpdns.net
   - DOMAIN-SUFFIX,txhy1699.com
+  - DOMAIN-SUFFIX,txidc.wang
   - DOMAIN-SUFFIX,txie.club
   - DOMAIN-SUFFIX,txitech.com
   - DOMAIN-SUFFIX,txjhqh.com
@@ -90799,7 +90807,6 @@ payload:
   - DOMAIN-SUFFIX,wanfudaluye.com
   - DOMAIN-SUFFIX,wanfukang.cc
   - DOMAIN-SUFFIX,wanfuqianqiu.com
-  - DOMAIN-SUFFIX,wang
   - DOMAIN-SUFFIX,wang-li.com
   - DOMAIN-SUFFIX,wang-nan.com
   - DOMAIN-SUFFIX,wang-russell.cc
