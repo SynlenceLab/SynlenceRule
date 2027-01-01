@@ -1110,6 +1110,180 @@ def has_overlapping_host_quantifier(pattern):
     return bool(_OVERLAPPING_HOST_RE.search(pattern))
 
 
+_RULEGEN_URL_PREFIX = "^https?://"
+_RULEGEN_URL_SUFFIX = r"(?::\d+)?(?:/|$)"
+_LEAD_HOST_CLASS_RE = re.compile(
+    r"^(?:\((?:\?:)?\[\^/:\][+*]\)|\[\^/:\][+*])"
+)
+_TRAIL_HOST_CLASS_RE = re.compile(
+    r"(?:\((?:\?:)?\[\^/:\][+*]\)|\[\^/:\][+*])$"
+)
+_LEAD_OVERLAP_RE = re.compile(
+    r"^(?:\((?:\?:)?(?P<atom_g>\\w|\[[^\]]+\])[+*]\)"
+    r"|(?P<atom_b>\\w|\[[^\]]+\])[+*])"
+)
+
+
+def _replace_bare_dots_for_host(body):
+    """Replace unescaped bare `.` outside `[...]` character classes with
+    `[^/:]` so host regexes cannot match across `/` or `:` into URL paths."""
+    out = []
+    in_class = False
+    escaped = False
+    class_pos = 0
+    for ch in body:
+        if escaped:
+            out.append(ch)
+            escaped = False
+            if in_class:
+                class_pos += 1
+            continue
+        if ch == "\\":
+            out.append(ch)
+            escaped = True
+            if in_class:
+                class_pos += 1
+            continue
+        if in_class:
+            out.append(ch)
+            if ch == "]" and not (
+                class_pos == 0 or (class_pos == 1 and out[-2] == "^")
+            ):
+                in_class = False
+            else:
+                class_pos += 1
+            continue
+        if ch == "[":
+            in_class = True
+            class_pos = 0
+            out.append(ch)
+        elif ch == ".":
+            out.append("[^/:]")
+        else:
+            out.append(ch)
+    return "".join(out)
+
+
+def _charset_dot_dash_flags(atom):
+    """Return (has_dot, has_dash) for a leading `\\w` or `[...]` atom.
+    Negated classes return (True, True) conservatively. Handles ranges
+    like `[a-z]` without mistaking the range operator `-` for a literal."""
+    if atom == r"\w":
+        return False, False
+    inner = atom[1:-1]
+    if inner.startswith("^"):
+        return True, True
+    has_dot = False
+    has_dash = False
+    i = 0
+    n = len(inner)
+    while i < n:
+        if inner[i] == "\\" and i + 1 < n:
+            ch = inner[i + 1]
+            i += 2
+            if ch == ".":
+                has_dot = True
+            elif ch == "-":
+                has_dash = True
+            elif ch in ("d", "D", "s", "S", "w", "W"):
+                if ch.isupper():
+                    return True, True
+                continue
+            continue
+        ch = inner[i]
+        if i + 2 < n and inner[i + 1] == "-":
+            end_ch = inner[i + 2]
+            if end_ch == "\\" and i + 3 < n:
+                end_ch = inner[i + 3]
+                i += 4
+            else:
+                i += 3
+            lo, hi = ord(ch), ord(end_ch)
+            if lo <= ord(".") <= hi:
+                has_dot = True
+            if lo <= ord("-") <= hi:
+                has_dash = True
+            continue
+        if ch == ".":
+            has_dot = True
+        elif ch == "-":
+            has_dash = True
+        i += 1
+    return has_dot, has_dash
+
+
+def _has_unescaped_end_anchor(pattern):
+    """Return True if `pattern` ends with an unescaped `$`."""
+    if not pattern.endswith("$"):
+        return False
+    bs = 0
+    idx = len(pattern) - 2
+    while idx >= 0 and pattern[idx] == "\\":
+        bs += 1
+        idx -= 1
+    return (bs % 2) == 0
+
+
+def domain_regex_to_url_regex(pattern, start_anchored=None, end_anchored=None):
+    """Wrap a domain regex as an anchored HTTP(S) URL-REGEX without
+    introducing overlapping leading/trailing `[^/:]*` quantifiers."""
+    body = pattern.strip()
+    if start_anchored is None:
+        start_anchored = body.startswith("^")
+        if start_anchored:
+            body = body[1:]
+    if end_anchored is None:
+        end_anchored = _has_unescaped_end_anchor(body)
+        if end_anchored:
+            body = body[:-1]
+    body = _replace_bare_dots_for_host(body)
+
+    if start_anchored or _LEAD_HOST_CLASS_RE.match(body):
+        prefix = _RULEGEN_URL_PREFIX
+    else:
+        m = _LEAD_OVERLAP_RE.match(body)
+        if m:
+            atom = m.group("atom_g") or m.group("atom_b")
+            has_dot, has_dash = _charset_dot_dash_flags(atom)
+            if not has_dot and not has_dash:
+                prefix = "^https?://(?:[^/:]*[.-])?"
+            elif has_dash and not has_dot:
+                prefix = r"^https?://(?:[^/:]*\.)?"
+            else:
+                prefix = "^https?://[^/:]*"
+        else:
+            prefix = "^https?://[^/:]*"
+
+    if end_anchored or _TRAIL_HOST_CLASS_RE.search(body):
+        suffix = _RULEGEN_URL_SUFFIX
+    else:
+        suffix = "[^/:]*" + _RULEGEN_URL_SUFFIX
+    return prefix + body + suffix
+
+
+def normalize_domain_url_regex(pattern):
+    """Unwrap rulegen's `domainRegexToURLRegex` output (`^https?://...`
+    ending with `(?::\\d+)?(?:/|$)`) and re-wrap via
+    `domain_regex_to_url_regex` to fix overlapping quantifiers and bare `.`.
+    Non-matching URL-REGEX patterns are returned unchanged."""
+    if not (pattern.startswith(_RULEGEN_URL_PREFIX)
+            and pattern.endswith(_RULEGEN_URL_SUFFIX)):
+        return pattern
+    inner = pattern[len(_RULEGEN_URL_PREFIX):-len(_RULEGEN_URL_SUFFIX)]
+    if inner.startswith("[^/:]*"):
+        start_anchored = False
+        inner = inner[len("[^/:]*"):]
+    else:
+        start_anchored = True
+    if inner.endswith("[^/:]*"):
+        end_anchored = False
+        inner = inner[:-len("[^/:]*")]
+    else:
+        end_anchored = True
+    return domain_regex_to_url_regex(
+        inner, start_anchored=start_anchored, end_anchored=end_anchored)
+
+
 def make_rule(rtype, value):
     """Build a Rule, normalising the value. Returns None if invalid."""
     if value is None:
@@ -1166,8 +1340,11 @@ def make_rule(rtype, value):
     if rtype in ("USER-AGENT", "PROCESS-NAME"):
         return Rule(rtype, value)
     if rtype == "URL-REGEX":
-        # Regex patterns are case-sensitive; keep them verbatim, but drop
-        # uncompilable patterns and unanchored greedy prefixes (issue #2).
+        # Regex patterns are case-sensitive; keep them verbatim, except
+        # normalize rulegen-wrapped domain regexes to eliminate overlapping
+        # `[^/:]*` quantifiers and bare `.`, and drop uncompilable or
+        # unanchored greedy-prefix patterns (issue #2).
+        value = normalize_domain_url_regex(value)
         if check_url_regex(value) is not None:
             return None
         return Rule("URL-REGEX", value)

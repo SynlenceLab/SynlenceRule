@@ -50,24 +50,28 @@ URL_REGEX_PROBES = (
     ("long_path", "https://example.com/" + "a" * 780),
     ("many_dots", "https://" + "sub." * 195 + "example.org/p"),
     ("long_query", "https://example.com/search?" + "param=value&" * 64 + "z=1"),
+    ("long_host", "https://r" + "1" * 780 + "x.example.org/p"),
 )
 
 
 def check_url_regex_perf(pattern, max_ms=URL_REGEX_MAX_MS,
+                         warn_ms=URL_REGEX_WARN_MS,
                          probes=URL_REGEX_PROBES):
     """Benchmark a compiled URL-REGEX against non-matching ~800-char URLs.
     Returns (err_msg_or_None, worst_ms, worst_probe_name).
 
-    If a probe exceeds `max_ms`, it is re-run twice more and the minimum
-    elapsed time is kept to filter out transient scheduler jitter."""
+    If a probe exceeds `min(max_ms, warn_ms)`, it is re-run twice more and
+    the minimum elapsed time is kept to filter out transient scheduler jitter
+    before emitting either a hard failure or an advisory warning."""
     rx = re.compile(pattern)
+    retry_ms = min(max_ms, warn_ms)
     worst_ms = 0.0
     worst_probe = ""
     for name, url in probes:
         t0 = time.perf_counter()
         rx.search(url)
         dt = (time.perf_counter() - t0) * 1000.0
-        if dt > max_ms:
+        if dt > retry_ms:
             best = dt
             for _ in range(2):
                 t0 = time.perf_counter()
