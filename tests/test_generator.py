@@ -1076,9 +1076,11 @@ def test_download_denylist_and_url_regex_validation():
             "# NAME: Slow", "# TOTAL: 1",
             f"URL-REGEX,{slow_anchored}",
         ])
+        slow_host = r"^https?://r1{350}[^/:]*\w+\w+-static-0\.example\.org$"
+        assert gen.check_url_regex(slow_host) is None
         _write_lines(os.path.join(tmp, "Shadowrocket/Test/Test.list"), [
             "# NAME: Test", "# TOTAL: 1",
-            r"URL-REGEX,^https?://[^/:]*(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$)",
+            f"URL-REGEX,{slow_host}",
         ])
         _write_lines(os.path.join(tmp, "Shadowrocket/Warn/Warn.list"), [
             "# NAME: Warn", "# TOTAL: 1",
@@ -1189,6 +1191,7 @@ def test_domain_regex_to_url_regex():
     ), new_kino
     assert gen.normalize_domain_url_regex(new_kino) == new_kino
     assert gen.make_rule("URL-REGEX", old_kino) == gen.Rule("URL-REGEX", new_kino)
+    assert gen.has_overlapping_host_quantifier(old_kino)
     assert not gen.has_overlapping_host_quantifier(new_kino)
 
     old_aws = r"^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)"
@@ -1197,16 +1200,20 @@ def test_domain_regex_to_url_regex():
         r"^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$)"
     ), new_aws
     assert gen.normalize_domain_url_regex(new_aws) == new_aws
+    assert gen.has_overlapping_host_quantifier(old_aws)
     assert not gen.has_overlapping_host_quantifier(new_aws)
 
     # Non-rulegen patterns stay untouched.
     plain = r"assets\d+\.xboxlive\.(com|cn)"
     assert gen.normalize_domain_url_regex(plain) == plain
 
-    # 5. long_host probe catches old Kinopub (>5ms) and passes refactored (<1ms).
+    # 5. long_host probe deterministically catches a synthetic O(N^3) host
+    # regex (>5ms on any CPU), while the refactored Kinopub rule stays fast.
     assert any(name == "long_host" for name, _ in ver.URL_REGEX_PROBES)
-    err_old, ms_old, probe_old = ver.check_url_regex_perf(old_kino)
-    assert err_old and probe_old == "long_host", (err_old, ms_old, probe_old)
+    slow_host = r"^https?://r1{350}[^/:]*\w+\w+-static-0\.example\.org$"
+    assert gen.check_url_regex(slow_host) is None
+    err_host, ms_host, probe_host = ver.check_url_regex_perf(slow_host)
+    assert err_host and probe_host == "long_host", (err_host, ms_host, probe_host)
     err_new, ms_new, _ = ver.check_url_regex_perf(new_kino)
     assert err_new is None and ms_new < ver.URL_REGEX_WARN_MS, (err_new, ms_new)
 
