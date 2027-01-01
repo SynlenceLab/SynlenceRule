@@ -822,10 +822,24 @@ CHINA_DENY_KEYWORDS = frozenset({
     "beplay",
 })
 
+# Anti-pollution / performance guard for Download (issue #2):
+# strips the 6 legacy ACL4SSR Clash/Ruleset/Download.list URL-REGEX rules
+# (O(n^2) unanchored greedy prefixes, unescaped `.`/`?`, SMTP keywords,
+# and Baidu Maps domains). `assets\d+\.xboxlive\.(com|cn)` from the base
+# fork is kept; `sandai.net` is preserved via source/Download.list.
+DOWNLOAD_DENY_URL_REGEX = frozenset({
+    r"(.+.)?(torrent|announce.php?passkey=|tracker|BitTorrent|bt_key|ed2k|find_node|get_peers|info_hash|magnet:|peer_id=|xunlei)(..+)?",
+    r"(.+.|^)(360|so|qihoo|360safe|qhimg|360totalsecurity|yunpan).(cn|com)",
+    r"(.+\.|^)(360|so)\.(cn|com)",
+    r"(.?)(xunlei|sandai|Thunder|XLLiveUD)(.)",
+    r"(Subject|HELO|SMTP)",
+    r"(api|ps|sv|offnavi|newvector|ulog.imap|newloc)(.map|).(baidu|n.shifen).com",
+})
+
 
 def is_service_rule_denied(service, rule):
     """Return True if `rule` violates a service's anti-pollution guard
-    (enforced on AI and on the China family)."""
+    (enforced on AI, the China family, and Download)."""
     if not service:
         return False
     svc_lower = service.lower()
@@ -843,6 +857,10 @@ def is_service_rule_denied(service, rule):
         if rule.rtype == "DOMAIN-SUFFIX" and rule.value in CHINA_DENY_SUFFIXES:
             return True
         if rule.rtype == "DOMAIN-KEYWORD" and rule.value in CHINA_DENY_KEYWORDS:
+            return True
+        return False
+    if svc_lower == "download":
+        if rule.rtype == "URL-REGEX" and rule.value in DOWNLOAD_DENY_URL_REGEX:
             return True
         return False
     return False
@@ -1064,6 +1082,34 @@ def _strip_inline_comment(value):
     return re.sub(r"\s+#.*$", "", value).strip()
 
 
+# Unanchored greedy wildcard prefixes (e.g. `(.+.)?`, `(.+.|^)`, `(.+\.|^)`)
+# force O(n^2) backtracking on non-matching URLs in NFA engines like Surge iOS.
+_UNANCHORED_GREEDY_PREFIX_RE = re.compile(r"^(?:\((?:\?:)?)*\.(?:\+|\*)")
+# Anchored host quantifiers that overlap (e.g. `[^/:]*.+` or `[^/:]*(\w+)`)
+# also backtrack quadratically on long hostnames; surfaced as advisory warnings.
+_OVERLAPPING_HOST_RE = re.compile(
+    r"\[\^/:\]\*(?:\.\+|\.\*|\((?:\?:)?(?:\\w|\.)\+\))"
+)
+
+
+def check_url_regex(pattern):
+    """Validate a URL-REGEX pattern for compilation errors and unanchored
+    greedy wildcard prefixes (issue #2). Returns an error string or None."""
+    try:
+        re.compile(pattern)
+    except re.error as exc:
+        return f"invalid regex: {exc}"
+    if _UNANCHORED_GREEDY_PREFIX_RE.search(pattern):
+        return "unanchored greedy wildcard prefix"
+    return None
+
+
+def has_overlapping_host_quantifier(pattern):
+    """Return True if an anchored URL-REGEX has overlapping host quantifiers
+    (e.g. `[^/:]*.+` or `[^/:]*(\\w+)`) that may backtrack on long hosts."""
+    return bool(_OVERLAPPING_HOST_RE.search(pattern))
+
+
 def make_rule(rtype, value):
     """Build a Rule, normalising the value. Returns None if invalid."""
     if value is None:
@@ -1120,7 +1166,10 @@ def make_rule(rtype, value):
     if rtype in ("USER-AGENT", "PROCESS-NAME"):
         return Rule(rtype, value)
     if rtype == "URL-REGEX":
-        # Regex patterns are case-sensitive; keep them verbatim.
+        # Regex patterns are case-sensitive; keep them verbatim, but drop
+        # uncompilable patterns and unanchored greedy prefixes (issue #2).
+        if check_url_regex(value) is not None:
+            return None
         return Rule("URL-REGEX", value)
     return None
 
@@ -1307,6 +1356,8 @@ def parse_list_text(text, source, stats):
                 rules.add(rule)
             else:
                 stats["skipped"] += 1
+                if rtype == "URL-REGEX":
+                    stats["skipped_regex"] += 1
             continue
         # DOMAIN-REGEX and anything else is not expressible in the
         # canonical model; skip it rather than mistranslating it.
@@ -1346,15 +1397,12 @@ def parse_qx_text(text, source, stats):
             value = ",".join(parts[1:-1])
         else:
             value = ",".join(parts[1:])
-        if rtype == "URL-REGEX":
-            # Pre-validate the pattern: an invalid regex is dropped
-            # instead of being emitted verbatim into every platform.
-            try:
-                re.compile(value)
-            except re.error:
-                stats["skipped"] += 1
-                stats["skipped_regex"] += 1
-                continue
+        if rtype == "URL-REGEX" and check_url_regex(value) is not None:
+            # Drop invalid or backtracking-prone patterns instead of
+            # emitting them verbatim into every platform.
+            stats["skipped"] += 1
+            stats["skipped_regex"] += 1
+            continue
         rule = make_rule(rtype, value)
         if rule:
             rules.add(rule)
@@ -1406,6 +1454,8 @@ def parse_clash_yaml_text(text, source, stats):
                 rules.add(rule)
             else:
                 stats["skipped"] += 1
+                if rtype == "URL-REGEX":
+                    stats["skipped_regex"] += 1
         else:
             # Domain behaviour: 'example.com' -> DOMAIN,
             # '+.example.com' / '.example.com' -> DOMAIN-SUFFIX,
@@ -1562,6 +1612,8 @@ def parse_domainset_text(text, source, stats):
                     rules.add(rule)
                 else:
                     stats["skipped"] += 1
+                    if rtype == "URL-REGEX":
+                        stats["skipped_regex"] += 1
             elif rtype in ("URL-REGEX", "DOMAIN-REGEX"):
                 stats["skipped_regex"] += 1
             else:
